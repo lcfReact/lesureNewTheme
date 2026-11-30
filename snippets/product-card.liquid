@@ -368,7 +368,7 @@
       endif
     -%}
 
-    <div class="price" style="order:99; display:flex; flex-wrap:wrap; align-items:baseline; justify-content:center; gap:0.25em 0.75em;">
+   <div class="price" style="order:99; display:grid; grid-template-columns:max-content max-content; justify-content:center; align-items:baseline; column-gap:0.75em; white-space:nowrap;">
       <s class="price-item price-item--regular" dir="ltr" style="opacity:0.7;">
         {{- original_price -}}
       </s>
