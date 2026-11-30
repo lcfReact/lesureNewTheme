@@ -1,0 +1,595 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image-parallax-with-text": {
+      "type": "image-parallax-with-text",
+      "blocks": {
+        "block_1": {
+          "type": "image",
+          "settings": {
+            "image_width": 140,
+            "aspect_ratio": "square",
+            "enable_mobile_positioning": false,
+            "position_x": 15,
+            "position_x_mobile": 50,
+            "position_y": 12,
+            "position_y_mobile": 50,
+            "image_rotate": 0,
+            "parallax_direction": "down",
+            "image_border_radius": "rounded"
+          }
+        },
+        "block_2": {
+          "type": "image",
+          "settings": {
+            "image_width": 144,
+            "aspect_ratio": "square",
+            "enable_mobile_positioning": false,
+            "position_x": 2,
+            "position_x_mobile": 50,
+            "position_y": 55,
+            "position_y_mobile": 50,
+            "image_rotate": 0,
+            "parallax_direction": "down",
+            "image_border_radius": "rounded"
+          }
+        },
+        "block_3": {
+          "type": "image",
+          "settings": {
+            "image_width": 144,
+            "aspect_ratio": "square",
+            "enable_mobile_positioning": false,
+            "position_x": 85,
+            "position_x_mobile": 50,
+            "position_y": 18,
+            "position_y_mobile": 50,
+            "image_rotate": 0,
+            "parallax_direction": "up",
+            "image_border_radius": "rounded"
+          }
+        },
+        "block_4": {
+          "type": "image",
+          "settings": {
+            "image_width": 144,
+            "aspect_ratio": "square",
+            "enable_mobile_positioning": false,
+            "position_x": 93,
+            "position_x_mobile": 50,
+            "position_y": 75,
+            "position_y_mobile": 50,
+            "image_rotate": 0,
+            "parallax_direction": "up",
+            "image_border_radius": "rounded"
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-7ddb7b8a-ad46-48db-b445-c234e65e7229",
+        "show_border_top": false,
+        "show_border_bottom": true,
+        "show_background_media": false,
+        "overlay_opacity": 0,
+        "enable_parallax": true,
+        "enable_image_animation": true,
+        "subheading_text": "",
+        "subheading_size": "body-xl",
+        "show_subheading_underline": true,
+        "subheading_underline_style": "type-1",
+        "subheading_underline_color": "#000000",
+        "subheading_stroke_width": 3,
+        "enable_subheading_text_animation": true,
+        "main_text": "Human Standards.Made for Pets.",
+        "main_text_size": "h1",
+        "main_text_level": "h2",
+        "enable_main_text_animation": true,
+        "description": "Welcome to Lesure! Here, pets live like we do — because they're family, and family deserves the same comfort, care, and quality we'd choose for ourselves.&nbsp;",
+        "description_text_size": "body-xl",
+        "show_button": false,
+        "button_label": "Shop Now",
+        "button_link": "",
+        "button_style": "primary",
+        "padding_top": "xl",
+        "padding_bottom": "xl",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "hero_qmchMx": {
+      "type": "hero",
+      "disabled": true,
+      "name": "t:sections.hero.name",
+      "settings": {
+        "banner_link": "",
+        "color_scheme": "",
+        "show_background_media": true,
+        "background_image": "shopify://shop_images/1_68c8b1b5-27b1-406e-a196-0ed099c098bd.jpg",
+        "image_ratio_desktop": "full_height",
+        "image_ratio_mobile": "full_height",
+        "overlay_opacity": 0,
+        "overlay_as_gradient": false,
+        "section_heading": "",
+        "heading_tag": "h2",
+        "section_heading_size": "h2",
+        "hero_description": "",
+        "content_align": "center",
+        "enable_content_animation": true,
+        "show_logo": false,
+        "logo_width": 580,
+        "hero_text": "",
+        "hero_text_font_weight": "600",
+        "hero_text_line_height": 0.7,
+        "hero_text_align": "right",
+        "content_order": "column-reverse",
+        "show_button": false,
+        "button_style": "primary",
+        "button_label": "Shop Now",
+        "button_link": "",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "hero_image_nmRx6N": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/banner_4e028723-aad7-437a-80da-2da1598e6cde.png",
+        "image_mobile": "shopify://shop_images/banner_a3081740-c73d-4f6a-9112-9cf0fa6f1501.png",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "shopify://collections/all",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "hero_image_GqwigN": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/2..png",
+        "image_mobile": "shopify://shop_images/2._379843d2-b4e0-4939-a2db-9b3c056016a3.png",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "shopify://collections/all",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "collections_list_wrHQ7D": {
+      "type": "collections-list",
+      "blocks": {
+        "collection_item_GQwNRU": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "cat",
+            "title": "",
+            "card_url": "",
+            "image": "shopify://shop_images/3.cats.png",
+            "image_position": "center",
+            "button_label": "View Collection"
+          }
+        },
+        "collection_item_MMzjhY": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "dog",
+            "title": "",
+            "card_url": "",
+            "image": "shopify://shop_images/4.dogs.png",
+            "image_position": "center",
+            "button_label": "View Collection"
+          }
+        }
+      },
+      "block_order": [
+        "collection_item_GQwNRU",
+        "collection_item_MMzjhY"
+      ],
+      "name": "t:sections.collections-list.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "animate_section_header_on_scroll": true,
+        "heading": "",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "description": "",
+        "text_align": "center",
+        "heading_color": "#111111",
+        "heading_font_size": 32,
+        "heading_font_size_mobile": 24,
+        "heading_gap": 36,
+        "heading_gap_mobile": 20,
+        "background_color": "#FFFFFF",
+        "button_color": "#F5D400",
+        "button_text_color": "#171717",
+        "card_radius": 4,
+        "card_gap": 20,
+        "card_gap_mobile": 12,
+        "collections_column_count": "2",
+        "card_color_scheme": "",
+        "card_type": "secondary",
+        "aspect_ratio": "adapt",
+        "object_fit": "contain",
+        "collections_titles_size": "h4",
+        "padding_top_desktop": 72,
+        "padding_bottom_desktop": 64,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 32,
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "rich_text_bHwB3m": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_wVdX8V": {
+          "type": "heading",
+          "settings": {
+            "heading": "&nbsp;Better Together. Cozier for Less.&nbsp;",
+            "heading_tag": "h2",
+            "heading_size": "h3"
+          }
+        },
+        "text_gRMXEQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Their comfort essentials, bundled for less.<br/></p>"
+          }
+        },
+        "button_g4mafJ": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP BUNDLES",
+            "button_link": "shopify://collections/bundle-sale",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_wVdX8V",
+        "text_gRMXEQ",
+        "button_g4mafJ"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "full_width": true,
+        "alignment": "center",
+        "padding_top": "xs",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "multicolumn_cyemLw": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_XdbfHa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Lesure-Bundle-01-Sharp.png",
+            "link": "shopify://products/the-cozy-rest-set-1",
+            "title": ""
+          }
+        },
+        "column_apq9EE": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Lesure-Bundle-02-Sharp.png",
+            "link": "shopify://products/the-sofa-companion-set",
+            "title": ""
+          }
+        },
+        "column_Kr3MwN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Lesure-Bundle-03-Sharp.png",
+            "link": "shopify://products/the-cat-hideaway-set",
+            "title": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_XdbfHa",
+        "column_apq9EE",
+        "column_Kr3MwN"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "subtitle": "",
+        "heading_alignment": "center",
+        "heading_color": "#1A1A1A",
+        "subtitle_color": "#8A8A8A",
+        "heading_font_size": 3.2,
+        "heading_font_size_mobile": 2.4,
+        "subtitle_size": 1.5,
+        "subtitle_size_mobile": 1.3,
+        "heading_gap": 12,
+        "heading_gap_mobile": 8,
+        "header_gap": 32,
+        "header_gap_mobile": 24,
+        "columns_desktop": 3,
+        "image_ratio": "adapt",
+        "column_gap": 16,
+        "column_gap_mobile": 12,
+        "caption_color": "#6E6E6E",
+        "caption_size": 1.4,
+        "caption_size_mobile": 1.2,
+        "caption_gap": 12,
+        "caption_gap_mobile": 12,
+        "arrow_color": "#F5C518",
+        "background_color": "#FFFFFF",
+        "section_width": "page",
+        "padding_top": 36,
+        "padding_bottom": 72
+      }
+    },
+    "hero_image_FFyWqc": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/banner_b6b0bb9c-675d-4023-8562-49b8dc36e25b.png",
+        "image_mobile": "shopify://shop_images/banner_5d06c32f-5b6c-4c85-8293-b5731622c3bb.png",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "image_with_text_KefdjJ": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_YiBgUq": {
+          "type": "text",
+          "settings": {
+            "heading": "The Lesure RealOrtho™ Standard",
+            "heading_tag": "h3",
+            "heading_size": "h3",
+            "description": "The science behind the support. The difference in their rest.",
+            "show_button": true,
+            "button_label": "EXPLORE THE SCIENCE",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "text_YiBgUq"
+      ],
+      "name": "t:sections.image-with-text.name",
+      "settings": {
+        "color_scheme": "scheme-7ddb7b8a-ad46-48db-b445-c234e65e7229",
+        "enable_border_top": true,
+        "enable_border_bottom": true,
+        "animate_section_header_on_scroll": true,
+        "subheading": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "description": "",
+        "text_align": "left",
+        "image": "shopify://shop_images/Lesure-RealOrtho-Shopify-1804x1036_1.png",
+        "img_position": "left",
+        "aspect_ratio": "adapt",
+        "object_fit": "contain",
+        "enable_parallax": true,
+        "rotating_text": "",
+        "color_scheme_rotating_text": "scheme-7ddb7b8a-ad46-48db-b445-c234e65e7229",
+        "rotating_text_letter_spacing": 10.8,
+        "inner_content_align": "center",
+        "vertical_inner_content_align": "center",
+        "content_width": "medium",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "popular_products_FJYkpq": {
+      "type": "popular-products",
+      "name": "t:sections.popular-products.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "animate_section_header_on_scroll": true,
+        "subheading": "",
+        "heading": "",
+        "heading_size": "h3",
+        "heading_level": "h2",
+        "description": "",
+        "text_align": "left",
+        "product_list": [],
+        "desktop_layout": "slider",
+        "show_nav_buttons_desktop": true,
+        "mobile_layout": "slider",
+        "show_nav_buttons_mobile": false,
+        "enable_loop": false,
+        "centered_slides": false,
+        "products_to_show": 3,
+        "image_ratio": "portrait",
+        "image_fit": "cover",
+        "show_vendor": false,
+        "show_desc": true,
+        "button_show": false,
+        "button_label": "View all",
+        "button_style": "primary",
+        "button_link": "",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "image-carousel": {
+      "type": "image-carousel",
+      "blocks": {
+        "block_1": {
+          "type": "image-carousel-slide",
+          "settings": {
+            "overlay_opacity": 0
+          }
+        },
+        "block_2": {
+          "type": "image-carousel-slide",
+          "settings": {
+            "overlay_opacity": 0
+          }
+        },
+        "block_3": {
+          "type": "image-carousel-slide",
+          "settings": {
+            "overlay_opacity": 0
+          }
+        },
+        "block_4": {
+          "type": "image-carousel-slide",
+          "settings": {
+            "overlay_opacity": 0
+          }
+        },
+        "block_5": {
+          "type": "image-carousel-slide",
+          "settings": {
+            "overlay_opacity": 0
+          }
+        },
+        "block_6": {
+          "type": "image-carousel-slide",
+          "settings": {
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "block_5",
+        "block_6"
+      ],
+      "disabled": true,
+      "settings": {
+        "main_color_scheme": "",
+        "show_border_top": true,
+        "show_border_bottom": false,
+        "animate_section_header_on_scroll": true,
+        "subheading": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "description": "",
+        "text_align": "center",
+        "image_width": 216,
+        "mobile_image_ratio": "adapt",
+        "desktop_image_ratio": "adapt",
+        "speed_slider": 6,
+        "padding_top": "s",
+        "padding_bottom": "s",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    }
+  },
+  "order": [
+    "image-parallax-with-text",
+    "hero_qmchMx",
+    "hero_image_nmRx6N",
+    "hero_image_GqwigN",
+    "collections_list_wrHQ7D",
+    "rich_text_bHwB3m",
+    "multicolumn_cyemLw",
+    "hero_image_FFyWqc",
+    "image_with_text_KefdjJ",
+    "popular_products_FJYkpq",
+    "image-carousel"
+  ]
+}
