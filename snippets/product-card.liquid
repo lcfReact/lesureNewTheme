@@ -334,7 +334,47 @@
             </a>
           </h3>
 
- {% render 'price', product: product_card_product, price_class: '', display_mode_variant_prices: settings.display_mode_variant_prices %}
+ {%- liquid
+  assign card_price = product_card_product.price_min
+  assign card_price_mode = settings.display_mode_variant_prices
+
+  if card_price_mode == 'max_price'
+    assign card_price = product_card_product.price_max
+  endif
+
+  assign card_variant = product_card_product.selected_or_first_available_variant
+  if card_variant.price != card_price
+    assign card_variant = product_card_product.variants | where: 'price', card_price | where: 'available', true | first
+  endif
+-%}
+
+{%- if card_variant != blank and card_variant.compare_at_price > card_variant.price -%}
+  <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:center; gap:0.25em 0.75em;">
+    <s style="opacity:0.7;">
+      {%- if settings.currency_code_enabled -%}
+        {{ card_variant.compare_at_price | money_with_currency }}
+      {%- else -%}
+        {{ card_variant.compare_at_price | money }}
+      {%- endif -%}
+    </s>
+    <span>
+      {% if product_card_product.price_varies %}
+        {% if card_price_mode == 'max_price' %}
+          {{ 'products.product.price.max_price_label' | t }}
+        {% else %}
+          {{ 'products.product.price.min_price_label' | t }}
+        {% endif %}
+      {% endif %}
+      {% if settings.currency_code_enabled %}
+        {{ card_variant.price | money_with_currency }}
+      {% else %}
+        {{ card_variant.price | money }}
+      {% endif %}
+    </span>
+  </div>
+{%- else -%}
+  {% render 'price', product: product_card_product, price_class: '', display_mode_variant_prices: card_price_mode %}
+{%- endif -%}
         </div>
 
         {%- if show_desc and product_card_product.description != blank -%}
