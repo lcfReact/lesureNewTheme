@@ -223,6 +223,83 @@
         "anchor_id": ""
       }
     },
+    "image_with_text_gkc4x8": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_KF7Ckm": {
+          "type": "text",
+          "settings": {
+            "heading": "200+ Tests",
+            "heading_tag": "h3",
+            "heading_size": "h3",
+            "description": "Density, firmness & thickness fine-tunedlayer by layer",
+            "show_button": false,
+            "button_label": "Learn More",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        },
+        "text_pLpVbq": {
+          "type": "text",
+          "settings": {
+            "heading": "13+ Month R&D",
+            "heading_tag": "h3",
+            "heading_size": "h3",
+            "description": "3-layer construction with a calibrated ratio for the ideal balance of softness and support",
+            "show_button": false,
+            "button_label": "Learn More",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        },
+        "text_RdUwe4": {
+          "type": "text",
+          "settings": {
+            "heading": "6+ Month Trial",
+            "heading_tag": "h3",
+            "heading_size": "h3",
+            "description": "Support tested by large and senior dogs",
+            "show_button": false,
+            "button_label": "Learn More",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "text_KF7Ckm",
+        "text_pLpVbq",
+        "text_RdUwe4"
+      ],
+      "name": "t:sections.image-with-text.name",
+      "settings": {
+        "color_scheme": "",
+        "enable_border_top": true,
+        "enable_border_bottom": true,
+        "animate_section_header_on_scroll": true,
+        "subheading": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "description": "",
+        "text_align": "center",
+        "image": "shopify://shop_images/a7c86bbf0ab6dbc6e4377f7184e75cd5_236462c5-ce20-4ae9-af8d-d22eeb39780d.gif",
+        "img_position": "left",
+        "aspect_ratio": "adapt",
+        "object_fit": "contain",
+        "enable_parallax": true,
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_letter_spacing": 10.8,
+        "inner_content_align": "center",
+        "vertical_inner_content_align": "stretch",
+        "content_width": "small",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
     "slideshow_qDgJya": {
       "type": "slideshow",
       "blocks": {
@@ -648,6 +725,7 @@
     "hero_image_nkm4Vq",
     "featured_product_9qVgb7",
     "hero_image_8CeTWE",
+    "image_with_text_gkc4x8",
     "slideshow_qDgJya",
     "media_banner_slider_CmMqJd",
     "image_collage_BPaBUM",
