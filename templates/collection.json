@@ -18,7 +18,7 @@
         "show_collection_image": true,
         "image": "shopify://shop_images/pc_1920x375_364ae796-72e5-491d-97e3-2ac85b2e5dbb.png",
         "image_ratio": "adapt",
-        "overlay_opacity": 20,
+        "overlay_opacity": 0,
         "enable_collection_list": true,
         "collection_list": [],
         "show_collections_image": true,
