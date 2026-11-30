@@ -16,8 +16,8 @@
         "change_banner_background": true,
         "show_collection_description": true,
         "show_collection_image": true,
-        "image": "shopify://shop_images/A_831-18.jpg",
-        "image_ratio": "adapt_content",
+        "image": "shopify://shop_images/pc_1920x375_364ae796-72e5-491d-97e3-2ac85b2e5dbb.png",
+        "image_ratio": "adapt",
         "overlay_opacity": 20,
         "enable_collection_list": true,
         "collection_list": [],
@@ -103,6 +103,7 @@
         "text_H3ePKf",
         "text_KfFw7J"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.name",
       "settings": {
         "color_scheme": "scheme-7ddb7b8a-ad46-48db-b445-c234e65e7229",
