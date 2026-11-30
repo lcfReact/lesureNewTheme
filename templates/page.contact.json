@@ -75,22 +75,32 @@
           "settings": {
             "heading": "Email us:",
             "heading_tag": "h6",
-            "description": "<p>&nbsp;<a href=\"mailto:customerservice@lesurepet.com\" target=\"_blank\"><strong>customerservice@lesurepet.com</strong></a></p>",
+            "description": "<p>&nbsp;<a href=\"mailto:customerservice@lesurepet.com\" target=\"_blank\">customerservice@lesurepet.com</a></p>",
+            "text_align": "left"
+          }
+        },
+        "info_QdDkAM": {
+          "type": "info",
+          "settings": {
+            "heading": "Telephone:",
+            "heading_tag": "h6",
+            "description": "<p>（833）562-2265</p>",
             "text_align": "left"
           }
         },
         "block_3": {
           "type": "info",
           "settings": {
-            "heading": "Address:",
+            "heading": "Phone and Chat support available ",
             "heading_tag": "h6",
-            "description": "<p>Use this space to add your contact information</p>",
+            "description": "<p>Mon-Fri: 9AM-6PM EST</p>",
             "text_align": "left"
           }
         }
       },
       "block_order": [
         "block_1",
+        "info_QdDkAM",
         "block_3"
       ],
       "settings": {
