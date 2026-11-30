@@ -9,146 +9,48 @@
  */
 {
   "sections": {
-    "image-parallax-with-text": {
-      "type": "image-parallax-with-text",
-      "blocks": {
-        "block_1": {
-          "type": "image",
-          "settings": {
-            "image_width": 140,
-            "aspect_ratio": "square",
-            "enable_mobile_positioning": false,
-            "position_x": 15,
-            "position_x_mobile": 50,
-            "position_y": 12,
-            "position_y_mobile": 50,
-            "image_rotate": 0,
-            "parallax_direction": "down",
-            "image_border_radius": "rounded"
-          }
-        },
-        "block_2": {
-          "type": "image",
-          "settings": {
-            "image_width": 144,
-            "aspect_ratio": "square",
-            "enable_mobile_positioning": false,
-            "position_x": 2,
-            "position_x_mobile": 50,
-            "position_y": 55,
-            "position_y_mobile": 50,
-            "image_rotate": 0,
-            "parallax_direction": "down",
-            "image_border_radius": "rounded"
-          }
-        },
-        "block_3": {
-          "type": "image",
-          "settings": {
-            "image_width": 144,
-            "aspect_ratio": "square",
-            "enable_mobile_positioning": false,
-            "position_x": 85,
-            "position_x_mobile": 50,
-            "position_y": 18,
-            "position_y_mobile": 50,
-            "image_rotate": 0,
-            "parallax_direction": "up",
-            "image_border_radius": "rounded"
-          }
-        },
-        "block_4": {
-          "type": "image",
-          "settings": {
-            "image_width": 144,
-            "aspect_ratio": "square",
-            "enable_mobile_positioning": false,
-            "position_x": 93,
-            "position_x_mobile": 50,
-            "position_y": 75,
-            "position_y_mobile": 50,
-            "image_rotate": 0,
-            "parallax_direction": "up",
-            "image_border_radius": "rounded"
-          }
-        }
-      },
-      "block_order": [
-        "block_1",
-        "block_2",
-        "block_3",
-        "block_4"
-      ],
-      "disabled": true,
-      "settings": {
-        "color_scheme": "scheme-7ddb7b8a-ad46-48db-b445-c234e65e7229",
-        "show_border_top": false,
-        "show_border_bottom": true,
-        "show_background_media": false,
-        "overlay_opacity": 0,
-        "enable_parallax": true,
-        "enable_image_animation": true,
-        "subheading_text": "",
-        "subheading_size": "body-xl",
-        "show_subheading_underline": true,
-        "subheading_underline_style": "type-1",
-        "subheading_underline_color": "#000000",
-        "subheading_stroke_width": 3,
-        "enable_subheading_text_animation": true,
-        "main_text": "Human Standards.Made for Pets.",
-        "main_text_size": "h1",
-        "main_text_level": "h2",
-        "enable_main_text_animation": true,
-        "description": "Welcome to Lesure! Here, pets live like we do — because they're family, and family deserves the same comfort, care, and quality we'd choose for ourselves.&nbsp;",
-        "description_text_size": "body-xl",
-        "show_button": false,
-        "button_label": "Shop Now",
-        "button_link": "",
-        "button_style": "primary",
-        "padding_top": "xl",
-        "padding_bottom": "xl",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "hero_qmchMx": {
-      "type": "hero",
-      "disabled": true,
-      "name": "t:sections.hero.name",
-      "settings": {
-        "color_scheme": "",
-        "show_background_media": true,
-        "background_image": "shopify://shop_images/1_68c8b1b5-27b1-406e-a196-0ed099c098bd.jpg",
-        "image_ratio_desktop": "full_height",
-        "image_ratio_mobile": "full_height",
-        "overlay_opacity": 0,
-        "overlay_as_gradient": false,
-        "section_heading": "",
-        "heading_tag": "h2",
-        "section_heading_size": "h2",
-        "hero_description": "",
-        "content_align": "center",
-        "enable_content_animation": true,
-        "show_logo": false,
-        "logo_width": 580,
-        "hero_text": "",
-        "hero_text_font_weight": "600",
-        "hero_text_line_height": 0.7,
-        "hero_text_align": "right",
-        "content_order": "column-reverse",
-        "show_button": false,
-        "button_style": "primary",
-        "button_label": "Shop Now",
-        "button_link": "",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
     "hero_image_nmRx6N": {
       "type": "hero-image",
       "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "image": "shopify://shop_images/RealOrtho_1.png",
+        "image": "shopify://shop_images/1_901af2a8-0087-4795-9b6f-212acaa1cf3c.png",
+        "image_mobile": "shopify://shop_images/20260630-161211.png",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "RealOrtho™Dog Bed",
+        "heading_color": "#000000",
+        "heading_size": 6.8,
+        "heading_size_mobile": 2.8,
+        "text": "A New Standard in Orthopedic Dog Beds",
+        "text_color": "#000000",
+        "text_size": 3,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "top",
+        "desktop_horizontal": "left",
+        "mobile_vertical": "bottom",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "hero_image_nkm4Vq": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/DTC_AWARDS.gif",
+        "background_color": "",
         "desktop_height": "adapt",
         "mobile_height": "adapt",
         "image_fit": "contain",
@@ -156,11 +58,11 @@
         "image_position_mobile": "center",
         "overlay_opacity": 0,
         "heading": "",
-        "heading_color": "#ffffff",
+        "heading_color": "#FFFFFF",
         "heading_size": 5.6,
         "heading_size_mobile": 2.8,
         "text": "",
-        "text_color": "#ffffff",
+        "text_color": "#FFFFFF",
         "text_size": 1.8,
         "text_size_mobile": 1.4,
         "text_gap": 16,
@@ -171,10 +73,118 @@
         "mobile_horizontal": "center",
         "button_label": "",
         "link": "",
-        "button_background": "#f5d400",
+        "button_background": "#F5D400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
-        "autoplay_speed": 5
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "featured_product_9qVgb7": {
+      "type": "featured-product",
+      "blocks": {
+        "text_yBzyqf": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product_item.vendor }}"
+          }
+        },
+        "title_7jxfKD": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h3",
+            "heading_tag": "h2"
+          }
+        },
+        "price_nRBcfx": {
+          "type": "price",
+          "settings": {
+            "show_tax_info": true
+          }
+        },
+        "feature_Rfyn3g": {
+          "type": "feature",
+          "settings": {
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "feature_RKDW7b": {
+          "type": "feature",
+          "settings": {
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "feature_epnX6x": {
+          "type": "feature",
+          "settings": {
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "description_hgmDE4": {
+          "type": "description",
+          "settings": {
+            "description": "Here can be a description of the product, its key features and benefits."
+          }
+        },
+        "variant_picker_kDAtPP": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "pills",
+            "swatch_type": "variant_image",
+            "variant_image_size": "square",
+            "unavailable_options_clickable": true
+          }
+        },
+        "buy_buttons_zL34U8": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_quantity": true,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "text_yBzyqf",
+        "title_7jxfKD",
+        "price_nRBcfx",
+        "feature_Rfyn3g",
+        "feature_RKDW7b",
+        "feature_epnX6x",
+        "description_hgmDE4",
+        "variant_picker_kDAtPP",
+        "buy_buttons_zL34U8"
+      ],
+      "name": "t:sections.featured-product.name",
+      "settings": {
+        "product_item": "realortho",
+        "color_scheme": "",
+        "desktop_alignment": "left",
+        "mobile_alignment": "before",
+        "aspect_ratio": "square",
+        "image_fit": "cover",
+        "thumbs_direction": "vertical",
+        "thumbs_aspect_ratio": "square",
+        "thumbs_image_fit": "cover",
+        "enable_video_looping": false,
+        "enable_video_autoplay": false,
+        "show_arrows_desktop": true,
+        "show_arrows_mobile": false,
+        "arrow_color_scheme": "",
+        "badge_sale_show": true,
+        "badge_sale_type": "percentage",
+        "badge_soldout_show": true,
+        "badge_new_show": false,
+        "badge_custom_show": true,
+        "enable_full_details": true,
+        "padding_top": "xl",
+        "padding_bottom": "xl"
       }
     },
     "slideshow_qDgJya": {
@@ -598,9 +608,9 @@
     }
   },
   "order": [
-    "image-parallax-with-text",
-    "hero_qmchMx",
     "hero_image_nmRx6N",
+    "hero_image_nkm4Vq",
+    "featured_product_9qVgb7",
     "slideshow_qDgJya",
     "media_banner_slider_CmMqJd",
     "image_collage_BPaBUM",
