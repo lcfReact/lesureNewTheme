@@ -334,7 +334,31 @@
             </a>
           </h3>
 
-          {% render 'price', product: product_card_product, price_class: '', display_mode_variant_prices: settings.display_mode_variant_prices %}
+          {%- for variant in product_card_product.variants -%}
+  <div class="card__variant-price">
+    {%- unless product_card_product.has_only_default_variant -%}
+      <span>{{ variant.title | escape }}</span>
+    {%- endunless -%}
+
+    {%- if variant.compare_at_price > variant.price -%}
+      <s>
+        {%- if settings.currency_code_enabled -%}
+          {{ variant.compare_at_price | money_with_currency }}
+        {%- else -%}
+          {{ variant.compare_at_price | money }}
+        {%- endif -%}
+      </s>
+    {%- endif -%}
+
+    <span>
+      {%- if settings.currency_code_enabled -%}
+        {{ variant.price | money_with_currency }}
+      {%- else -%}
+        {{ variant.price | money }}
+      {%- endif -%}
+    </span>
+  </div>
+{%- endfor -%}
         </div>
 
         {%- if show_desc and product_card_product.description != blank -%}
