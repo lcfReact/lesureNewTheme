@@ -303,12 +303,12 @@
         "text_YiBgUq": {
           "type": "text",
           "settings": {
-            "heading": "The Lesure RealOrtho™ Standard",
+            "heading": "A Soft Place for Every New Beginning.",
             "heading_tag": "h3",
             "heading_size": "h3",
-            "description": "The science behind the support. The difference in their rest.",
+            "description": "This September, Lesure Bond continues with Korean K9 Rescue to support dogs on their journey home. Throughout the month, every eligible dog adopted through Korean K9 Rescue will be welcomed home with a complimentary Lesure Caterpillar Bed — a soft place of their own as they settle into a new life.",
             "show_button": true,
-            "button_label": "EXPLORE THE SCIENCE",
+            "button_label": "",
             "button_link": "",
             "button_style": "primary"
           }
@@ -352,12 +352,12 @@
         "text_YPUWjD": {
           "type": "text",
           "settings": {
-            "heading": "The Lesure RealOrtho™ Standard",
+            "heading": "A Day of New Connections in New York",
             "heading_tag": "h3",
             "heading_size": "h3",
-            "description": "The science behind the support. The difference in their rest.",
+            "description": "A special day that brought dogs and people together — creating new connections and meaningful moments along the way.",
             "show_button": true,
-            "button_label": "EXPLORE THE SCIENCE",
+            "button_label": "",
             "button_link": "",
             "button_style": "primary"
           }
@@ -378,7 +378,7 @@
         "heading_level": "h2",
         "description": "",
         "text_align": "left",
-        "image": "shopify://shop_images/Korean_K9_DTC.png",
+        "image": "shopify://shop_images/Lesure-Tails-and-Tacos-Shopify.png",
         "img_position": "right",
         "aspect_ratio": "4/3",
         "object_fit": "cover",
