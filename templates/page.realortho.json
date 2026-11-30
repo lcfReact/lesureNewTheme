@@ -187,6 +187,42 @@
         "padding_bottom": "xl"
       }
     },
+    "hero_image_8CeTWE": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Lesure-RealOrtho-Desktop_1.png",
+        "image_mobile": "shopify://shop_images/Lesure-RealOrtho-Mobile_1.png",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
     "slideshow_qDgJya": {
       "type": "slideshow",
       "blocks": {
@@ -611,6 +647,7 @@
     "hero_image_nmRx6N",
     "hero_image_nkm4Vq",
     "featured_product_9qVgb7",
+    "hero_image_8CeTWE",
     "slideshow_qDgJya",
     "media_banner_slider_CmMqJd",
     "image_collage_BPaBUM",
