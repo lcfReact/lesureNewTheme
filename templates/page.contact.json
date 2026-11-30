@@ -73,25 +73,16 @@
         "block_1": {
           "type": "info",
           "settings": {
-            "heading": "Contact information",
+            "heading": "Email us:",
             "heading_tag": "h6",
-            "description": "<p>Use this space to add your contact information</p>",
-            "text_align": "left"
-          }
-        },
-        "block_2": {
-          "type": "info",
-          "settings": {
-            "heading": "Contact information",
-            "heading_tag": "h6",
-            "description": "<p>Use this space to add your contact information</p>",
+            "description": "<p>&nbsp;<a href=\"mailto:customerservice@lesurepet.com\" target=\"_blank\"><strong>customerservice@lesurepet.com</strong></a></p>",
             "text_align": "left"
           }
         },
         "block_3": {
           "type": "info",
           "settings": {
-            "heading": "Contact information",
+            "heading": "Address:",
             "heading_tag": "h6",
             "description": "<p>Use this space to add your contact information</p>",
             "text_align": "left"
@@ -100,7 +91,6 @@
       },
       "block_order": [
         "block_1",
-        "block_2",
         "block_3"
       ],
       "settings": {
