@@ -83,6 +83,7 @@
         "image_n8Yj6E",
         "image_7GMHa4"
       ],
+      "disabled": true,
       "name": "t:sections.social-media.presets.name",
       "settings": {
         "show_border_top": true,
