@@ -504,7 +504,13 @@
         "heading_level": "h2",
         "description": "",
         "text_align": "left",
-        "product_list": [],
+        "product_list": [
+          "realortho",
+          "lesure-cat-litter-box",
+          "lesure-waterproof-puppy-blanket-for-dog-cat",
+          "lesure-3-in-1-foldable-human-dog-bed-1",
+          "lesure-calming-donut-bed-for-dog-cat-cozy-clouds-blue"
+        ],
         "desktop_layout": "slider",
         "show_nav_buttons_desktop": true,
         "mobile_layout": "slider",
