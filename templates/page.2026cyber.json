@@ -173,7 +173,7 @@
         "mobile_vertical": "middle",
         "mobile_horizontal": "center",
         "button_label": "",
-        "link": "",
+        "link": "shopify://collections/all",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -209,7 +209,7 @@
         "mobile_vertical": "middle",
         "mobile_horizontal": "center",
         "button_label": "",
-        "link": "",
+        "link": "shopify://collections/all",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -302,7 +302,7 @@
           "type": "button",
           "settings": {
             "button_label": "SHOP BUNDLES",
-            "button_link": "",
+            "button_link": "shopify://collections/bundle-sale",
             "button_style": "primary"
           }
         }
@@ -329,7 +329,7 @@
         "column_XdbfHa": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/5.bundle-1.png",
+            "image": "shopify://shop_images/Lesure-Bundle-01-Sharp.png",
             "link": "shopify://products/the-cozy-rest-set-1",
             "title": ""
           }
@@ -337,7 +337,7 @@
         "column_apq9EE": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/6.bundle-2.png",
+            "image": "shopify://shop_images/Lesure-Bundle-02-Sharp.png",
             "link": "shopify://products/the-sofa-companion-set",
             "title": ""
           }
@@ -345,7 +345,7 @@
         "column_Kr3MwN": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/7.bundle-3.png",
+            "image": "shopify://shop_images/Lesure-Bundle-03-Sharp.png",
             "link": "shopify://products/the-cat-hideaway-set",
             "title": ""
           }
@@ -433,7 +433,7 @@
             "heading_tag": "h3",
             "heading_size": "h3",
             "description": "The science behind the support. The difference in their rest.",
-            "show_button": false,
+            "show_button": true,
             "button_label": "EXPLORE THE SCIENCE",
             "button_link": "",
             "button_style": "primary"
@@ -445,7 +445,7 @@
       ],
       "name": "t:sections.image-with-text.name",
       "settings": {
-        "color_scheme": "scheme-652738e3-68fe-40cb-9a16-cda6bb5e2cc7",
+        "color_scheme": "scheme-7ddb7b8a-ad46-48db-b445-c234e65e7229",
         "enable_border_top": true,
         "enable_border_bottom": true,
         "animate_section_header_on_scroll": true,
@@ -466,6 +466,42 @@
         "inner_content_align": "center",
         "vertical_inner_content_align": "center",
         "content_width": "medium",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "popular_products_FJYkpq": {
+      "type": "popular-products",
+      "name": "t:sections.popular-products.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "animate_section_header_on_scroll": true,
+        "subheading": "",
+        "heading": "",
+        "heading_size": "h3",
+        "heading_level": "h2",
+        "description": "",
+        "text_align": "left",
+        "product_list": [],
+        "desktop_layout": "slider",
+        "show_nav_buttons_desktop": true,
+        "mobile_layout": "slider",
+        "show_nav_buttons_mobile": false,
+        "enable_loop": false,
+        "centered_slides": false,
+        "products_to_show": 3,
+        "image_ratio": "portrait",
+        "image_fit": "cover",
+        "show_vendor": false,
+        "show_desc": true,
+        "button_show": false,
+        "button_label": "View all",
+        "button_style": "primary",
+        "button_link": "",
         "padding_top": "l",
         "padding_bottom": "l",
         "margin_top": "no-indent",
@@ -553,6 +589,7 @@
     "multicolumn_cyemLw",
     "hero_image_FFyWqc",
     "image_with_text_KefdjJ",
+    "popular_products_FJYkpq",
     "image-carousel"
   ]
 }
