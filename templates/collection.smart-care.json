@@ -33,7 +33,7 @@
       "name": "t:sections.hero-image.presets.name",
       "settings": {
         "image": "shopify://shop_images/pc_1920x375_364ae796-72e5-491d-97e3-2ac85b2e5dbb.png",
-        "image_mobile": "shopify://shop_images/2._379843d2-b4e0-4939-a2db-9b3c056016a3.png",
+        "image_mobile": "shopify://shop_images/mobile_375x260_c7babb86-bff0-4d8f-8e09-93bcee385509.png",
         "background_color": "",
         "desktop_height": "adapt",
         "desktop_custom_height": 0,
