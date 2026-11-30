@@ -11,139 +11,352 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "padding_top": "no-indent",
         "padding_bottom": "m"
       }
     },
-    "image-carousel": {
-      "type": "image-carousel",
+    "hero_image_6jkC8Q": {
+      "type": "hero-image",
       "blocks": {
-        "block_1": {
-          "type": "image-carousel-slide",
+        "slide_TL7xtH": {
+          "type": "slide",
           "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_2": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_3": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_4": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_5": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_6": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
+            "image": "shopify://shop_images/1_56380cf1-4cc6-47b9-af97-cdb262adf0a7.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": ""
           }
         }
       },
       "block_order": [
-        "block_1",
-        "block_2",
-        "block_3",
-        "block_4",
-        "block_5",
-        "block_6"
+        "slide_TL7xtH"
       ],
+      "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "main_color_scheme": "",
-        "show_border_top": true,
-        "show_border_bottom": false,
-        "subheading": "",
-        "heading": "",
-        "heading_size": "h2",
-        "heading_level": "h2",
-        "description": "",
-        "text_align": "center",
-        "image_width": 216,
-        "mobile_image_ratio": "adapt",
-        "desktop_image_ratio": "adapt",
-        "speed_slider": 6,
-        "padding_top": "s",
-        "padding_bottom": "s",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "A softer place\nto land",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
       }
     },
-    "social-media": {
-      "type": "social-media",
+    "featured_product_i9Rx7G": {
+      "type": "featured-product",
       "blocks": {
-        "block_1": {
-          "type": "image",
+        "text_LbYFTm": {
+          "type": "text",
           "settings": {
-            "image_border_radius": "pill"
+            "text": "{{ section.settings.product_item.vendor }}"
           }
         },
-        "block_2": {
-          "type": "image",
+        "title_VAgp4L": {
+          "type": "title",
           "settings": {
-            "image_border_radius": "pill"
+            "heading_size": "h3",
+            "heading_tag": "h2"
           }
         },
-        "block_3": {
-          "type": "image",
+        "price_89K6b8": {
+          "type": "price",
           "settings": {
-            "image_border_radius": "pill"
+            "show_tax_info": true
           }
         },
-        "block_4": {
-          "type": "image",
+        "feature_9WgF6w": {
+          "type": "feature",
           "settings": {
-            "image_border_radius": "pill"
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "feature_iNpijj": {
+          "type": "feature",
+          "settings": {
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "feature_WTDWjF": {
+          "type": "feature",
+          "settings": {
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "description_LB9pzX": {
+          "type": "description",
+          "settings": {
+            "description": "Here can be a description of the product, its key features and benefits."
+          }
+        },
+        "variant_picker_qrFzwY": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "pills",
+            "swatch_type": "variant_image",
+            "variant_image_size": "square",
+            "unavailable_options_clickable": true
+          }
+        },
+        "buy_buttons_ALj7Xp": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_quantity": true,
+            "show_gift_card_recipient": true
           }
         }
       },
       "block_order": [
-        "block_1",
-        "block_2",
-        "block_3",
-        "block_4"
+        "text_LbYFTm",
+        "title_VAgp4L",
+        "price_89K6b8",
+        "feature_9WgF6w",
+        "feature_iNpijj",
+        "feature_WTDWjF",
+        "description_LB9pzX",
+        "variant_picker_qrFzwY",
+        "buy_buttons_ALj7Xp"
       ],
+      "name": "t:sections.featured-product.name",
       "settings": {
-        "show_border_top": true,
-        "show_border_bottom": true,
+        "product_item": "lesure-3-in-1-foldable-human-dog-bed-1",
         "color_scheme": "",
-        "layout": "socials-right",
-        "media_block_color_scheme": "",
-        "show_social_media": true,
-        "socials_img_size": "big",
-        "image_blocks_border_radius": "pill",
-        "socials_img_align": "center",
-        "main_text_font": "heading",
-        "main_text_size": "h3",
-        "text_align": "center",
-        "show_text_underline": true,
-        "enable_text_animation": true,
-        "text_underline_color": "#fedc2d",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
+        "desktop_alignment": "left",
+        "mobile_alignment": "before",
+        "aspect_ratio": "square",
+        "image_fit": "cover",
+        "thumbs_direction": "vertical",
+        "thumbs_aspect_ratio": "square",
+        "thumbs_image_fit": "cover",
+        "enable_video_looping": false,
+        "enable_video_autoplay": false,
+        "show_arrows_desktop": true,
+        "show_arrows_mobile": false,
+        "arrow_color_scheme": "",
+        "badge_sale_show": true,
+        "badge_sale_type": "percentage",
+        "badge_soldout_show": true,
+        "badge_new_show": false,
+        "badge_custom_show": true,
+        "enable_full_details": true,
+        "padding_top": "xl",
+        "padding_bottom": "xl"
+      }
+    },
+    "hero_image_JcPYXL": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/2_373c09f3-8991-48c4-ad6d-7b079a29ee50.jpg",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "hero_image_dqbCie": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/3_0cd503f0-470a-461e-9737-aab772a2ea12.jpg",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "hero_image_zyMDPE": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/4_294afc7d-b349-4c51-a36b-13d2a05e7a0b.jpg",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "hero_image_YeiED8": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/5_82142231-bdcd-48fa-9b5d-39844fc8a253.jpg",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "hero_image_Mcfb4W": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/6_0edbed54-fd3e-4821-84bc-34b4d219cd3b.jpg",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
       }
     }
   },
   "order": [
     "main",
-    "image-carousel",
-    "social-media"
+    "hero_image_6jkC8Q",
+    "featured_product_i9Rx7G",
+    "hero_image_JcPYXL",
+    "hero_image_dqbCie",
+    "hero_image_zyMDPE",
+    "hero_image_YeiED8",
+    "hero_image_Mcfb4W"
   ]
 }
