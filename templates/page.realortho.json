@@ -300,6 +300,67 @@
         "margin_bottom": "no-indent"
       }
     },
+    "collapsible_content_jny9An": {
+      "type": "collapsible-content",
+      "blocks": {
+        "accordion_drkmKi": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q1: How do I choose the right size?",
+            "answer": "<p>A: Consider your dog's breed, weight, sleeping style, and length from the nose to the base of the tail. If your dog is between sizes, has a larger build, or likes to stretch out, size up.</p>",
+            "opened": true
+          }
+        },
+        "accordion_Jnxndm": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q2: Why does the bed look flat and wrinkled after unpacking?",
+            "answer": "<p>A: This is normal because the bed is vacuum-packed for shipping. Open the bottom zipper, gently pat and shake the bed, and allow up to 48 hours to fully expand.</p>",
+            "opened": false
+          }
+        },
+        "accordion_GYX7hT": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q3: Can the fabric handle my dog's digging?",
+            "answer": "<p>A: The cover is designed for normal daily use but is not scratch-or chew-proof. If your dog likes to dig or nest before lying down, place a blanket over the bed for extra protection.</p>",
+            "opened": false
+          }
+        },
+        "accordion_jhBeNV": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q4: How should I clean the dog bed?",
+            "answer": "<p>For small messes, spot-clean with a damp cloth. For a full wash, remove the foam insert first, then machine-wash the rest of the bed in a large-capacity washer (4.5 cu. ft. or larger). Always wash cold and tumble dry low. Drying may take longer than a regular dog bed, so make sure it is fully dry before use.</p><p>&nbsp;</p>",
+            "opened": false
+          }
+        }
+      },
+      "block_order": [
+        "accordion_drkmKi",
+        "accordion_Jnxndm",
+        "accordion_GYX7hT",
+        "accordion_jhBeNV"
+      ],
+      "name": "t:sections.collapsible-content.name",
+      "settings": {
+        "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
+        "show_border_top": false,
+        "show_border_bottom": false,
+        "content_align": "center",
+        "animate_section_header_on_scroll": true,
+        "heading": "Frequently Asked Questions",
+        "heading_level": "h2",
+        "heading_size": "h2",
+        "description": "",
+        "question_size": "h6",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent",
+        "anchor_id": ""
+      }
+    },
     "slideshow_qDgJya": {
       "type": "slideshow",
       "blocks": {
@@ -369,134 +430,6 @@
         "mobile_image_ratio": "landscape",
         "object_fit": "cover",
         "enable_slide_animation": false,
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "media_banner_slider_CmMqJd": {
-      "type": "media-banner-slider",
-      "blocks": {
-        "slide_fDYdXE": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/2_2640152f-37f4-48dd-aa9f-c199e25af39c.jpg",
-            "mobile_image": "shopify://shop_images/2.1.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_T7YQ3J": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/3_356ac663-a9e6-492b-9b10-5bd521cef4bd.jpg",
-            "mobile_image": "shopify://shop_images/2.2_2f98925f-514f-4471-893c-396a5ef4ccae.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "",
-            "label_count": 1,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_Kapp3p": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/4_8064517c-aa4d-4848-9171-bd61e5326aff.jpg",
-            "mobile_image": "shopify://shop_images/2.3.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_ycR9zB": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/5_5af9ab87-a656-42d9-bca7-8e5d65e3ddf6.jpg",
-            "mobile_image": "shopify://shop_images/2.4.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_fDYdXE",
-        "slide_T7YQ3J",
-        "slide_Kapp3p",
-        "slide_ycR9zB"
-      ],
-      "name": "t:sections.media-banner-slider.presets.name",
-      "settings": {
-        "full_width": true,
-        "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 1,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
         "margin_top": "no-indent",
         "margin_bottom": "no-indent"
       }
@@ -726,8 +659,8 @@
     "featured_product_9qVgb7",
     "hero_image_8CeTWE",
     "image_with_text_gkc4x8",
+    "collapsible_content_jny9An",
     "slideshow_qDgJya",
-    "media_banner_slider_CmMqJd",
     "image_collage_BPaBUM",
     "multicolumn_xjTjMJ"
   ]
