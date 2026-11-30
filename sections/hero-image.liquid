@@ -50,6 +50,11 @@
     assign image_fit = 'contain'
   endif
 
+  assign mobile_fit = section.settings.image_fit_mobile | default: 'inherit'
+  if mobile_fit == 'inherit'
+    assign mobile_fit = image_fit
+  endif
+
   case section.settings.image_position
     when 'top'
       assign desktop_pos = 'center top'
@@ -80,6 +85,9 @@
 
 {% style %}
   #HeroImage-{{ section.id }} {
+    {% if section.settings.mobile_custom_height > 0 %}
+      --hi-custom-height: {{ section.settings.mobile_custom_height }}px;
+    {% endif %}
     --hi-heading-color: {{ section.settings.heading_color }};
     --hi-text-color: {{ section.settings.text_color }};
     --hi-heading-size: {{ section.settings.heading_size_mobile }}rem;
@@ -87,7 +95,7 @@
     --hi-gap: {{ section.settings.text_gap_mobile }}px;
     --hi-ratio-desktop: {{ desktop_ratio }};
     --hi-ratio-mobile: {{ mobile_ratio }};
-    --hi-fit: {{ image_fit }};
+    --hi-fit: {{ mobile_fit }};
     --hi-pos-desktop: {{ desktop_pos }};
     --hi-pos-mobile: {{ mobile_pos }};
     --hi-overlay: {{ section.settings.overlay_opacity | divided_by: 100.0 }};
@@ -97,6 +105,8 @@
 
   @media screen and (min-width: 750px) {
     #HeroImage-{{ section.id }} {
+      --hi-custom-height: {% if section.settings.desktop_custom_height > 0 %}{{ section.settings.desktop_custom_height }}px{% else %}initial{% endif %};
+      --hi-fit: {{ image_fit }};
       --hi-heading-size: {{ section.settings.heading_size }}rem;
       --hi-text-size: {{ section.settings.text_size }}rem;
       --hi-gap: {{ section.settings.text_gap }}px;
@@ -117,7 +127,7 @@
 {%- endif -%}
 
 {%- liquid
-  assign hero_heading_id = 'HeroImageHeading-' | append: section.id
+  assign slide_count = section.blocks.size | at_least: 1
   assign hero_content_class = 'hero-image__content hero-image__content--desktop-v-' | append: section.settings.desktop_vertical | append: ' hero-image__content--desktop-h-' | append: section.settings.desktop_horizontal | append: ' hero-image__content--mobile-v-' | append: section.settings.mobile_vertical | append: ' hero-image__content--mobile-h-' | append: section.settings.mobile_horizontal
   assign hero_show_overlay = false
   if section.settings.overlay_opacity > 0
@@ -142,59 +152,90 @@
     {% endif %}
   >
     <div class="{% if hero_carousel %}swiper-wrapper{% endif %}">
-      {%- if section.blocks.size > 0 -%}
-        {%- for block in section.blocks -%}
-          {%- liquid
-            assign slide_desktop = block.settings.image
-            assign slide_mobile = block.settings.image_mobile
-            if slide_desktop == blank
-              assign slide_desktop = slide_mobile
-            endif
-            if slide_mobile == blank
-              assign slide_mobile = slide_desktop
-            endif
-            assign slide_button = block.settings.button_label | default: section.settings.button_label
-            assign slide_link = block.settings.link | default: section.settings.link
-            assign slide_loading = 'lazy'
-            assign slide_priority = 'auto'
-            if forloop.first
-              assign slide_loading = hero_loading
-              assign slide_priority = hero_fetchpriority
-            endif
-          -%}
-          {% render 'hero-image-slide',
-            desktop_image: slide_desktop,
-            mobile_image: slide_mobile,
-            loading: slide_loading,
-            fetchpriority: slide_priority,
-            heading: block.settings.heading,
-            text: block.settings.text,
-            button_label: slide_button,
-            link: slide_link,
-            content_class: hero_content_class,
-            show_overlay: hero_show_overlay,
-            carousel: hero_carousel,
-            heading_id: blank,
-            shopify_attributes: block.shopify_attributes
-          %}
-        {%- endfor -%}
-      {%- else -%}
-        {% render 'hero-image-slide',
-          desktop_image: desktop_image,
-          mobile_image: mobile_image,
-          loading: hero_loading,
-          fetchpriority: hero_fetchpriority,
-          heading: section.settings.heading,
-          text: section.settings.text,
-          button_label: section.settings.button_label,
-          link: section.settings.link,
-          content_class: hero_content_class,
-          show_overlay: hero_show_overlay,
-          carousel: false,
-          heading_id: hero_heading_id,
-          shopify_attributes: blank
-        %}
-      {%- endif -%}
+      {%- for slide_number in (1..slide_count) -%}
+        {%- liquid
+          assign slide_settings = section.settings
+          assign editor_attributes = blank
+          if section.blocks.size > 0
+            assign slide_index = forloop.index0
+            assign slide_block = section.blocks[slide_index]
+            assign slide_settings = slide_block.settings
+            assign editor_attributes = slide_block.shopify_attributes
+          endif
+
+          assign slide_desktop = slide_settings.image | default: slide_settings.image_mobile
+          assign slide_mobile = slide_settings.image_mobile
+          assign button_label = slide_settings.button_label | default: section.settings.button_label
+          assign button_url = slide_settings.link | default: section.settings.link
+          assign image_url = slide_settings.image_link | default: section.settings.image_link | default: button_url
+          assign button_url = button_url | default: image_url
+          assign image_label = slide_settings.image_link_label | default: section.settings.image_link_label | default: button_label | default: slide_settings.heading | default: slide_desktop.alt | default: 'Shop banner' | strip_html
+          assign slide_loading = 'lazy'
+          assign slide_priority = 'auto'
+          if forloop.first
+            assign slide_loading = hero_loading
+            assign slide_priority = hero_fetchpriority
+          endif
+        -%}
+        <div class="hero-image__slide{% if hero_carousel %} swiper-slide{% endif %}" {{ editor_attributes }}>
+          <div class="hero-image__media">
+            {%- if slide_desktop != blank -%}
+              <picture class="hero-image__picture">
+                {%- if slide_mobile != blank and slide_settings.image != blank -%}
+                  {%- assign mobile_widths = '375,550,750,1100,1500' | split: ',' -%}
+                  {%- capture mobile_srcset -%}
+                    {%- for width in mobile_widths -%}
+                      {%- assign candidate = width | plus: 0 -%}
+                      {%- if candidate < slide_mobile.width -%}
+                        {{ slide_mobile | image_url: width: candidate }} {{ candidate }}w,
+                      {%- endif -%}
+                    {%- endfor -%}
+                    {%- assign mobile_max = slide_mobile.width | at_most: 1600 -%}
+                    {{ slide_mobile | image_url: width: mobile_max }} {{ mobile_max }}w
+                  {%- endcapture -%}
+                  <source media="(max-width: 749px)" sizes="100vw" srcset="{{ mobile_srcset | strip | escape }}">
+                {%- endif -%}
+                {{ slide_desktop | image_url: width: 3840 | image_tag: class: 'hero-image__img', widths: '375, 550, 750, 1100, 1500, 1800, 2200, 2880, 3840', sizes: '100vw', loading: slide_loading, fetchpriority: slide_priority }}
+              </picture>
+            {%- else -%}
+              {{ 'lifestyle-1' | placeholder_svg_tag: 'hero-image__placeholder' }}
+            {%- endif -%}
+
+            {%- if hero_show_overlay -%}
+              <div class="hero-image__overlay" aria-hidden="true"></div>
+            {%- endif -%}
+
+            {%- if slide_settings.heading != blank or slide_settings.text != blank -%}
+              <div class="{{ hero_content_class }}">
+                <div class="hero-image__copy">
+                  {%- if slide_settings.heading != blank -%}
+                    <h2 class="hero-image__heading">{{ slide_settings.heading | escape | newline_to_br }}</h2>
+                  {%- endif -%}
+                  {%- if slide_settings.text != blank -%}
+                    <p class="hero-image__text">{{ slide_settings.text | escape | newline_to_br }}</p>
+                  {%- endif -%}
+                </div>
+              </div>
+            {%- endif -%}
+
+            {%- if section.settings.enable_image_link and image_url != blank -%}
+              <a class="hero-image__image-link" href="{{ image_url | escape }}" aria-label="{{ image_label | escape }}">
+                {%- if button_label != blank and button_url == image_url -%}
+                  <span class="hero-image__button">{{ button_label | escape }}</span>
+                {%- endif -%}
+              </a>
+            {%- endif -%}
+
+            {%- if button_label != blank and button_url != blank -%}
+              {%- unless section.settings.enable_image_link and button_url == image_url -%}
+                <div class="hero-image__button-row">
+                  <a class="hero-image__button" href="{{ button_url | escape }}">{{ button_label | escape }}</a>
+                </div>
+              {%- endunless -%}
+            {%- endif -%}
+          </div>
+        </div>
+      {%- endfor -%}
     </div>
     {%- if hero_carousel -%}
       <div class="hero-image__pagination swiper-pagination"></div>
@@ -227,46 +268,47 @@
     overflow: hidden;
     background: var(--hi-bg, #f4f1ec);
     aspect-ratio: var(--hi-ratio-mobile);
+    height: var(--hi-custom-height, auto);
   }
 
   .hero-image--mobile-small .hero-image__media {
     aspect-ratio: auto;
-    height: 36rem;
+    height: var(--hi-custom-height, 36rem);
   }
 
   .hero-image--mobile-medium .hero-image__media {
     aspect-ratio: auto;
-    height: 48rem;
+    height: var(--hi-custom-height, 48rem);
   }
 
   .hero-image--mobile-large .hero-image__media {
     aspect-ratio: auto;
-    height: 64rem;
+    height: var(--hi-custom-height, 64rem);
   }
 
   @media screen and (min-width: 750px) {
     .hero-image__media {
       aspect-ratio: var(--hi-ratio-desktop);
-      height: auto;
+      height: var(--hi-custom-height, auto);
     }
 
     .hero-image--desktop-small .hero-image__media {
       aspect-ratio: auto;
-      height: 48rem;
+      height: var(--hi-custom-height, 48rem);
     }
 
     .hero-image--desktop-medium .hero-image__media {
       aspect-ratio: auto;
-      height: 64rem;
+      height: var(--hi-custom-height, 64rem);
     }
 
     .hero-image--desktop-large .hero-image__media {
       aspect-ratio: auto;
-      height: 84rem;
+      height: var(--hi-custom-height, 84rem);
     }
 
     .hero-image--desktop-adapt .hero-image__media {
-      height: auto;
+      height: var(--hi-custom-height, auto);
       aspect-ratio: var(--hi-ratio-desktop);
     }
   }
@@ -403,22 +445,39 @@
     position: relative;
   }
 
-  .hero-image__hit {
+  .hero-image__image-link,
+  .hero-image__button-row {
     position: absolute;
     inset: 0;
     z-index: 3;
     display: flex;
     align-items: flex-end;
     justify-content: center;
+    box-sizing: border-box;
     padding: 0 1.6rem 10%;
     text-decoration: none;
     color: inherit;
   }
 
   @media screen and (min-width: 750px) {
-    .hero-image__hit {
+    .hero-image__image-link,
+    .hero-image__button-row {
       padding-bottom: 16%;
     }
+  }
+
+  .hero-image__image-link {
+    cursor: pointer;
+  }
+
+  .hero-image__image-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -4px;
+  }
+
+  .hero-image__button-row {
+    z-index: 4;
+    pointer-events: none;
   }
 
   .hero-image__button {
@@ -435,7 +494,7 @@
     letter-spacing: 0.04em;
     line-height: 1;
     text-transform: uppercase;
-    pointer-events: none;
+    text-decoration: none;
   }
 
   @media screen and (min-width: 750px) {
@@ -444,6 +503,10 @@
       padding: 0 2.2rem;
       font-size: 1.4rem;
     }
+  }
+
+  .hero-image__button-row .hero-image__button {
+    pointer-events: auto;
   }
 
   .hero-image__pagination {
@@ -455,9 +518,11 @@
     display: flex;
     justify-content: center;
     gap: 0.6rem;
+    pointer-events: none;
   }
 
   .hero-image__pagination .swiper-pagination-bullet {
+    pointer-events: auto;
     width: 0.8rem;
     height: 0.8rem;
     margin: 0 !important;
@@ -507,24 +572,70 @@
       "label": "t:sections.hero-image.settings.desktop_height.label",
       "info": "t:sections.hero-image.settings.desktop_height.info",
       "options": [
-        { "value": "adapt", "label": "t:sections.hero-image.settings.desktop_height.options__1.label" },
-        { "value": "small", "label": "t:sections.hero-image.settings.desktop_height.options__2.label" },
-        { "value": "medium", "label": "t:sections.hero-image.settings.desktop_height.options__3.label" },
-        { "value": "large", "label": "t:sections.hero-image.settings.desktop_height.options__4.label" }
+        {
+          "value": "adapt",
+          "label": "t:sections.hero-image.settings.desktop_height.options__1.label"
+        },
+        {
+          "value": "small",
+          "label": "t:sections.hero-image.settings.desktop_height.options__2.label"
+        },
+        {
+          "value": "medium",
+          "label": "t:sections.hero-image.settings.desktop_height.options__3.label"
+        },
+        {
+          "value": "large",
+          "label": "t:sections.hero-image.settings.desktop_height.options__4.label"
+        }
       ],
       "default": "adapt"
+    },
+    {
+      "type": "range",
+      "id": "desktop_custom_height",
+      "label": "桌面自定义高度",
+      "info": "0 表示沿用上方的高度选项。",
+      "min": 0,
+      "max": 1000,
+      "step": 10,
+      "default": 0,
+      "unit": "px"
     },
     {
       "type": "select",
       "id": "mobile_height",
       "label": "t:sections.hero-image.settings.mobile_height.label",
       "options": [
-        { "value": "adapt", "label": "t:sections.hero-image.settings.mobile_height.options__1.label" },
-        { "value": "small", "label": "t:sections.hero-image.settings.mobile_height.options__2.label" },
-        { "value": "medium", "label": "t:sections.hero-image.settings.mobile_height.options__3.label" },
-        { "value": "large", "label": "t:sections.hero-image.settings.mobile_height.options__4.label" }
+        {
+          "value": "adapt",
+          "label": "t:sections.hero-image.settings.mobile_height.options__1.label"
+        },
+        {
+          "value": "small",
+          "label": "t:sections.hero-image.settings.mobile_height.options__2.label"
+        },
+        {
+          "value": "medium",
+          "label": "t:sections.hero-image.settings.mobile_height.options__3.label"
+        },
+        {
+          "value": "large",
+          "label": "t:sections.hero-image.settings.mobile_height.options__4.label"
+        }
       ],
       "default": "adapt"
+    },
+    {
+      "type": "range",
+      "id": "mobile_custom_height",
+      "label": "移动端自定义高度",
+      "info": "0 表示沿用上方的高度选项。",
+      "min": 0,
+      "max": 1000,
+      "step": 10,
+      "default": 0,
+      "unit": "px"
     },
     {
       "type": "select",
@@ -532,11 +643,37 @@
       "label": "t:sections.hero-image.settings.image_fit.label",
       "info": "t:sections.hero-image.settings.image_fit.info",
       "options": [
-        { "value": "cover", "label": "t:sections.hero-image.settings.image_fit.options__1.label" },
-        { "value": "contain", "label": "t:sections.hero-image.settings.image_fit.options__2.label" }
+        {
+          "value": "cover",
+          "label": "t:sections.hero-image.settings.image_fit.options__1.label"
+        },
+        {
+          "value": "contain",
+          "label": "t:sections.hero-image.settings.image_fit.options__2.label"
+        }
       ],
       "default": "contain",
       "visible_if": "{{ section.settings.desktop_height != 'adapt' or section.settings.mobile_height != 'adapt' }}"
+    },
+    {
+      "type": "select",
+      "id": "image_fit_mobile",
+      "label": "移动端图片填充",
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": "跟随桌面"
+        },
+        {
+          "value": "cover",
+          "label": "铺满，可能裁切"
+        },
+        {
+          "value": "contain",
+          "label": "完整显示图片"
+        }
+      ]
     },
     {
       "type": "select",
@@ -544,28 +681,56 @@
       "label": "t:sections.hero-image.settings.image_position.label",
       "info": "t:sections.hero-image.settings.image_position.info",
       "options": [
-        { "value": "center", "label": "t:sections.hero-image.settings.image_position.options__1.label" },
-        { "value": "top", "label": "t:sections.hero-image.settings.image_position.options__2.label" },
-        { "value": "bottom", "label": "t:sections.hero-image.settings.image_position.options__3.label" },
-        { "value": "left", "label": "t:sections.hero-image.settings.image_position.options__4.label" },
-        { "value": "right", "label": "t:sections.hero-image.settings.image_position.options__5.label" }
+        {
+          "value": "center",
+          "label": "t:sections.hero-image.settings.image_position.options__1.label"
+        },
+        {
+          "value": "top",
+          "label": "t:sections.hero-image.settings.image_position.options__2.label"
+        },
+        {
+          "value": "bottom",
+          "label": "t:sections.hero-image.settings.image_position.options__3.label"
+        },
+        {
+          "value": "left",
+          "label": "t:sections.hero-image.settings.image_position.options__4.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.hero-image.settings.image_position.options__5.label"
+        }
       ],
-      "default": "center",
-      "visible_if": "{{ section.settings.desktop_height != 'adapt' }}"
+      "default": "center"
     },
     {
       "type": "select",
       "id": "image_position_mobile",
       "label": "t:sections.hero-image.settings.image_position_mobile.label",
       "options": [
-        { "value": "center", "label": "t:sections.hero-image.settings.image_position.options__1.label" },
-        { "value": "top", "label": "t:sections.hero-image.settings.image_position.options__2.label" },
-        { "value": "bottom", "label": "t:sections.hero-image.settings.image_position.options__3.label" },
-        { "value": "left", "label": "t:sections.hero-image.settings.image_position.options__4.label" },
-        { "value": "right", "label": "t:sections.hero-image.settings.image_position.options__5.label" }
+        {
+          "value": "center",
+          "label": "t:sections.hero-image.settings.image_position.options__1.label"
+        },
+        {
+          "value": "top",
+          "label": "t:sections.hero-image.settings.image_position.options__2.label"
+        },
+        {
+          "value": "bottom",
+          "label": "t:sections.hero-image.settings.image_position.options__3.label"
+        },
+        {
+          "value": "left",
+          "label": "t:sections.hero-image.settings.image_position.options__4.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.hero-image.settings.image_position.options__5.label"
+        }
       ],
-      "default": "center",
-      "visible_if": "{{ section.settings.mobile_height != 'adapt' }}"
+      "default": "center"
     },
     {
       "type": "range",
@@ -672,9 +837,18 @@
       "id": "desktop_vertical",
       "label": "t:sections.hero-image.settings.desktop_vertical.label",
       "options": [
-        { "value": "top", "label": "t:sections.hero-image.settings.desktop_vertical.options__1.label" },
-        { "value": "middle", "label": "t:sections.hero-image.settings.desktop_vertical.options__2.label" },
-        { "value": "bottom", "label": "t:sections.hero-image.settings.desktop_vertical.options__3.label" }
+        {
+          "value": "top",
+          "label": "t:sections.hero-image.settings.desktop_vertical.options__1.label"
+        },
+        {
+          "value": "middle",
+          "label": "t:sections.hero-image.settings.desktop_vertical.options__2.label"
+        },
+        {
+          "value": "bottom",
+          "label": "t:sections.hero-image.settings.desktop_vertical.options__3.label"
+        }
       ],
       "default": "middle"
     },
@@ -683,9 +857,18 @@
       "id": "desktop_horizontal",
       "label": "t:sections.hero-image.settings.desktop_horizontal.label",
       "options": [
-        { "value": "left", "label": "t:sections.hero-image.settings.desktop_horizontal.options__1.label" },
-        { "value": "center", "label": "t:sections.hero-image.settings.desktop_horizontal.options__2.label" },
-        { "value": "right", "label": "t:sections.hero-image.settings.desktop_horizontal.options__3.label" }
+        {
+          "value": "left",
+          "label": "t:sections.hero-image.settings.desktop_horizontal.options__1.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.hero-image.settings.desktop_horizontal.options__2.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.hero-image.settings.desktop_horizontal.options__3.label"
+        }
       ],
       "default": "center"
     },
@@ -694,9 +877,18 @@
       "id": "mobile_vertical",
       "label": "t:sections.hero-image.settings.mobile_vertical.label",
       "options": [
-        { "value": "top", "label": "t:sections.hero-image.settings.desktop_vertical.options__1.label" },
-        { "value": "middle", "label": "t:sections.hero-image.settings.desktop_vertical.options__2.label" },
-        { "value": "bottom", "label": "t:sections.hero-image.settings.desktop_vertical.options__3.label" }
+        {
+          "value": "top",
+          "label": "t:sections.hero-image.settings.desktop_vertical.options__1.label"
+        },
+        {
+          "value": "middle",
+          "label": "t:sections.hero-image.settings.desktop_vertical.options__2.label"
+        },
+        {
+          "value": "bottom",
+          "label": "t:sections.hero-image.settings.desktop_vertical.options__3.label"
+        }
       ],
       "default": "middle"
     },
@@ -705,9 +897,18 @@
       "id": "mobile_horizontal",
       "label": "t:sections.hero-image.settings.mobile_horizontal.label",
       "options": [
-        { "value": "left", "label": "t:sections.hero-image.settings.desktop_horizontal.options__1.label" },
-        { "value": "center", "label": "t:sections.hero-image.settings.desktop_horizontal.options__2.label" },
-        { "value": "right", "label": "t:sections.hero-image.settings.desktop_horizontal.options__3.label" }
+        {
+          "value": "left",
+          "label": "t:sections.hero-image.settings.desktop_horizontal.options__1.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.hero-image.settings.desktop_horizontal.options__2.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.hero-image.settings.desktop_horizontal.options__3.label"
+        }
       ],
       "default": "center"
     },
@@ -724,8 +925,26 @@
     {
       "type": "url",
       "id": "link",
-      "label": "跳转链接",
-      "info": "点击图片任意区域都会跳转到这个链接。"
+      "label": "按钮链接",
+      "info": "整图链接留空时，整图点击沿用此链接。"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_image_link",
+      "label": "启用整图点击",
+      "default": true
+    },
+    {
+      "type": "url",
+      "id": "image_link",
+      "label": "整图链接",
+      "info": "可与按钮使用不同链接。"
+    },
+    {
+      "type": "text",
+      "id": "image_link_label",
+      "label": "整图链接说明",
+      "info": "供屏幕阅读器使用，例如「选购情人节好物」。"
     },
     {
       "type": "color",
@@ -805,8 +1024,19 @@
         {
           "type": "url",
           "id": "link",
-          "label": "跳转链接",
-          "info": "留空则使用区块的跳转链接。整张幻灯片都可以点击。"
+          "label": "本张按钮链接",
+          "info": "留空则沿用区块的按钮链接。"
+        },
+        {
+          "type": "url",
+          "id": "image_link",
+          "label": "本张整图链接",
+          "info": "优先使用此链接，留空时沿用区块整图链接，再沿用按钮链接。"
+        },
+        {
+          "type": "text",
+          "id": "image_link_label",
+          "label": "整图链接说明"
         }
       ]
     }
@@ -816,8 +1046,12 @@
     {
       "name": "t:sections.hero-image.presets.name",
       "blocks": [
-        { "type": "slide" },
-        { "type": "slide" }
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        }
       ]
     }
   ]
