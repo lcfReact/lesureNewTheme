@@ -227,8 +227,8 @@
         "slide_knW96X": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/slogan__1_8_7172e09b-2ee0-4413-914d-dedc5f3569c1.jpg",
-            "image_mobile": "shopify://shop_images/A____M1.jpg",
+            "image": "shopify://shop_images/logo___1_13_d6110d50-8677-4d34-b38b-0b5277d92b45.jpg",
+            "image_mobile": "shopify://shop_images/logo_-24_ff2438cf-37a5-4f2c-9609-dd6468a7b5ab.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -345,6 +345,7 @@
           "settings": {
             "show_background_media": true,
             "image": "shopify://shop_images/A_-07_5773c490-40e7-4887-bea7-461f6a50244a.jpg",
+            "mobile_image": "shopify://shop_images/A_-14_504e5c9d-7f24-48a8-9d02-53e95fc5ac85.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -365,7 +366,8 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/A_-09_1bccb3f0-c984-46ff-964d-818291b13683.jpg",
+            "image": "shopify://shop_images/413-21_e506fb36-e8b3-45a6-9f1a-432958571ec9.jpg",
+            "mobile_image": "shopify://shop_images/413-06_d865b395-7c8e-42ec-9cdb-096ca78a519b.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -382,11 +384,12 @@
             "button_link": ""
           }
         },
-        "slide_a8RkXr": {
+        "slide_z6UNwm": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/A_-10_f440ace8-abc3-4c9e-975d-964b7cfe0b27.jpg",
+            "image": "shopify://shop_images/A_-09_7cb7fb94-8c6a-40f3-8f1b-eb3b7a64e1cf.jpg",
+            "mobile_image": "shopify://shop_images/A_-16_c301d88b-a895-4933-a979-0b06c0f501a2.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -403,11 +406,12 @@
             "button_link": ""
           }
         },
-        "slide_z6UNwm": {
+        "slide_a8RkXr": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/A_-11_5d2a1d08-1f32-42a8-9fc6-a63b9739f838.jpg",
+            "image": "shopify://shop_images/A_-10_f440ace8-abc3-4c9e-975d-964b7cfe0b27.jpg",
+            "mobile_image": "shopify://shop_images/A_-17_0369850a-a25a-4b3b-8582-4745e2f750c5.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -428,8 +432,126 @@
       "block_order": [
         "slide_cpM7XY",
         "slide_n6mEBt",
-        "slide_a8RkXr",
-        "slide_z6UNwm"
+        "slide_z6UNwm",
+        "slide_a8RkXr"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_bLHtjz": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_GwEQDQ": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_-05_4dc4a947-584c-4425-b1fd-29ac7d8aca85.jpg",
+            "mobile_image": "shopify://shop_images/A_-15_9b4571fa-d2ab-426a-b564-46523fb7f7b0.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_GwEQDQ"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_GFBecr": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_3J3LFj": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_93074135-b9b1-4046-bfc7-c75f3cd64f4a.jpg",
+            "mobile_image": "shopify://shop_images/123.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_3J3LFj"
       ],
       "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
@@ -1331,6 +1453,8 @@
     "hero_image_ebGrpw",
     "media_banner_slider_w4G84x",
     "media_banner_slider_PKk7JC",
+    "media_banner_slider_bLHtjz",
+    "media_banner_slider_GFBecr",
     "hero_image_zWKtMN",
     "features_table_yyErzP",
     "collapsible_content_QWr3Hx",
