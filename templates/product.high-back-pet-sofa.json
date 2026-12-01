@@ -228,7 +228,6 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/slogan__1_4.jpg",
-            "image_mobile": "shopify://shop_images/413-18.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -452,6 +451,122 @@
         "slide_bXmWeA",
         "slide_EAkqyr",
         "slide_GtW8Dy"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_Kzf9CH": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_pNjWpb": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/06_9a0a28b6-7155-4105-a7a1-db78299f48d2.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_pNjWpb"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_Lk8Lqx": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_LUFL69": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/07_9c16a701-b65c-4b32-abb0-084588dcabac.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_LUFL69"
       ],
       "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
@@ -1414,6 +1529,8 @@
     "hero_image_ebGrpw",
     "media_banner_slider_BNjj6m",
     "media_banner_slider_meMBGe",
+    "media_banner_slider_Kzf9CH",
+    "media_banner_slider_Lk8Lqx",
     "hero_image_9QtV4t",
     "hero_image_zWKtMN",
     "features_table_yyErzP",
