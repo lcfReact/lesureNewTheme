@@ -229,8 +229,8 @@
         "slide_knW96X": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/logo___1_4.jpg",
-            "image_mobile": "shopify://shop_images/logo_-34.jpg",
+            "image": "shopify://shop_images/logo_-42_ece3db3a-3ed2-4641-8e97-008b178b579e.jpg",
+            "image_mobile": "shopify://shop_images/logo_-43.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -286,10 +286,10 @@
       "blocks": {
         "slide_cpwiYG": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/02_d8e7516c-996f-4b68-a1dc-78801dd1c719.jpg",
-            "mobile_image": "shopify://shop_images/03_7d476900-ba37-49fd-8eb5-f4491e251049.jpg",
+            "image": "shopify://shop_images/Lesure-Cat-Scratching-Post.png",
             "overlay_opacity": 0,
             "show_video": false,
             "video": "shopify://files/videos/20260831_LS_ US-宠物床-素色-人宠折叠三合一_VID-MI（EN版）_FINAL_张季倩茜_e81c2ff2-c540-49cc-8a4a-897aba0b56cc.mp4",
@@ -311,6 +311,7 @@
       "block_order": [
         "slide_cpwiYG"
       ],
+      "disabled": true,
       "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
         "full_width": true,
@@ -348,8 +349,8 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/15_e7486738-b13e-4416-9698-10ec1f663641.jpg",
-            "mobile_image": "shopify://shop_images/16_85e26e07-ba4a-48b2-a7a7-1628fa384121.jpg",
+            "image": "shopify://shop_images/UK_A_-05_aaad3411-beb2-40cc-9025-e3217ceb96d3.jpg",
+            "mobile_image": "shopify://shop_images/UK_A_-15.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -370,8 +371,8 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/a_-05_b1e45c74-10fc-4642-af9b-3ff069b8e6ac.jpg",
-            "mobile_image": "shopify://shop_images/a_-17_1a89f5fd-7d51-406d-95a2-ab70bfe65d67.jpg",
+            "image": "shopify://shop_images/UK_A_-11_6eed01d3-b405-4220-8453-7bc6a6bbd94b.jpg",
+            "mobile_image": "shopify://shop_images/UK_A_-17.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -392,19 +393,41 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/a_-06_b2c71af0-dbd3-4d89-843c-64d382363455.jpg",
-            "mobile_image": "shopify://shop_images/a_-18_a27dd572-91b3-40cc-8d4d-148191c797d3.jpg",
+            "image": "shopify://shop_images/UK_A_-10_e02d97bd-60d7-4e0d-bf06-e1b2e1f414c6.jpg",
+            "mobile_image": "shopify://shop_images/UK_A_-16.jpg",
             "overlay_opacity": 0,
             "show_video": false,
-            "heading": "Slide title here",
+            "heading": "",
             "heading_tag": "h2",
             "heading_size": "h2",
-            "description": "Use this space to provide details about what’s being featured in this slide, whether it’s a new launch, a trending product, or an exclusive deal.",
-            "show_label": true,
+            "description": "",
+            "show_label": false,
             "label_border_radius": "pill",
             "label_text": "Label",
             "label_count": 5,
-            "show_button": true,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_8JYtCn": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/UK_A_-08_de9367b5-1386-4e01-8dc7-ff5fda7257e4.jpg",
+            "mobile_image": "shopify://shop_images/UK_A_-14.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
             "button_style": "primary",
             "button_label": "Shop Now",
             "button_link": ""
@@ -414,7 +437,128 @@
       "block_order": [
         "slide_gpUKmj",
         "slide_c6GC3j",
-        "slide_q4fKmL"
+        "slide_q4fKmL",
+        "slide_8JYtCn"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_f3ixgr": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_GUUFE4": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/UK_A_-06_9634118c-e157-4f02-a446-5d1361265965.jpg",
+            "mobile_image": "shopify://shop_images/UK_A_-18.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "video": "shopify://files/videos/20260831_LS_ US-宠物床-素色-人宠折叠三合一_VID-MI（EN版）_FINAL_张季倩茜_e81c2ff2-c540-49cc-8a4a-897aba0b56cc.mp4",
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_GUUFE4"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_cJ6Q4g": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_K97jc3": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/UK_A_-07_33c483cf-1a32-4203-905b-4f01fcd17b6e.jpg",
+            "mobile_image": "shopify://shop_images/UK_A_-22.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "video": "shopify://files/videos/20260831_LS_ US-宠物床-素色-人宠折叠三合一_VID-MI（EN版）_FINAL_张季倩茜_e81c2ff2-c540-49cc-8a4a-897aba0b56cc.mp4",
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_K97jc3"
       ],
       "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
@@ -667,6 +811,8 @@
     "hero_image_ebGrpw",
     "media_banner_slider_RP6zWw",
     "media_banner_slider_qMrhgD",
+    "media_banner_slider_f3ixgr",
+    "media_banner_slider_cJ6Q4g",
     "collapsible_content_QWr3Hx",
     "collections_list_dbR3nV",
     "social-media"
