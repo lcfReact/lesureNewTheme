@@ -60,41 +60,42 @@
         "dropdown_information_kn4a3k": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Stylish Pet Haven",
+            "heading": "Natural Sisal for Daily Scratching",
             "heading_tag": "h3",
-            "description": "<p>Upgrade your pet's sleeping area with our chic pet mattress, available in multiple adorable patterns. It's a stylish home decor addition and a perfect gift for pet lovers or as a birthday treat for your cat or dog.<br/><br/></p>",
+            "description": "<p>Made from sisal twine, this post provides a safe and natural surface for your kitty to scratch and sharpen their claws.</p>",
             "default_open": true
           }
         },
         "dropdown_information_kgUQkG": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Luxurious Support with Premium Materials",
+            "heading": "Wide, Plush-Covered Wooden Base",
             "heading_tag": "h3",
-            "description": "<p>Our pet mattress is made with a 2:1 blend of chopped foam and polyfill for optimal support and pain relief. With a cozy jacquard shaggy sherpa cover for extra comfort, this bed makes an ideal warm and safe resting place for your pet.</p>",
+            "description": "<p>The wide, thick wooden base is covered in soft plush, creating a comfortable and sturdy foundation.</p>",
             "default_open": false
           }
         },
         "dropdown_information_fN8k8c": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Easy-Care Removable & Washable Cover",
+            "heading": "Climb, Stretch & Play",
             "heading_tag": "h3",
-            "description": "<p>The removable, machine-washable cover is made of durable, soft polyester with a non-slip bottom, designed for convenience.<br/><br/></p>",
+            "description": "<p>With layered textures, a tall climbing post, and 2 interactive pom-poms, this post is designed for full-body enrichment.</p>",
             "default_open": false
           }
         },
         "dropdown_information_wbgYrB": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Ultimate Comfort",
+            "heading": "Quick & Easy Assembly",
             "heading_tag": "h3",
-            "description": "<p>Waterproof inner liner for spill and accident protection. Note: The outer cover isn't waterproof, but it's designed for easy cleaning and absolute comfort.</p>",
+            "description": "<p>With simple construction, you can set up this customized scratching post quickly and easily.</p>",
             "default_open": false
           }
         },
         "dropdown_information_tYfaye": {
           "type": "dropdown_information",
+          "disabled": true,
           "settings": {
             "heading": "Safe Comfort, Guaranteed",
             "heading_tag": "h3",
@@ -108,7 +109,7 @@
             "heading": "You May Also Like",
             "products": [
               "lesure-waterproof-puppy-blanket-for-dog-cat",
-              "realortho"
+              "lesure-2-in-1-cat-tunnel-bed"
             ]
           }
         },
