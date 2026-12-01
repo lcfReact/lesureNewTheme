@@ -1,0 +1,667 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_image_nmRx6N": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/1_901af2a8-0087-4795-9b6f-212acaa1cf3c.png",
+        "image_mobile": "shopify://shop_images/20260630-161211.png",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "RealOrtho™Dog Bed",
+        "heading_color": "#000000",
+        "heading_size": 6.8,
+        "heading_size_mobile": 2.8,
+        "text": "A New Standard in Orthopedic Dog Beds",
+        "text_color": "#000000",
+        "text_size": 3,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "top",
+        "desktop_horizontal": "left",
+        "mobile_vertical": "bottom",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "hero_image_nkm4Vq": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/DTC_AWARDS.gif",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "featured_product_9qVgb7": {
+      "type": "featured-product",
+      "blocks": {
+        "text_yBzyqf": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product_item.vendor }}"
+          }
+        },
+        "title_7jxfKD": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h3",
+            "heading_tag": "h2"
+          }
+        },
+        "price_nRBcfx": {
+          "type": "price",
+          "settings": {
+            "show_tax_info": true
+          }
+        },
+        "feature_Rfyn3g": {
+          "type": "feature",
+          "settings": {
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "feature_RKDW7b": {
+          "type": "feature",
+          "settings": {
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "feature_epnX6x": {
+          "type": "feature",
+          "settings": {
+            "text": "Feature text",
+            "font_weight": "bold",
+            "show_icon": true
+          }
+        },
+        "description_hgmDE4": {
+          "type": "description",
+          "settings": {
+            "description": "Here can be a description of the product, its key features and benefits."
+          }
+        },
+        "variant_picker_kDAtPP": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "pills",
+            "swatch_type": "variant_image",
+            "variant_image_size": "square",
+            "unavailable_options_clickable": true
+          }
+        },
+        "buy_buttons_zL34U8": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_quantity": true,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "text_yBzyqf",
+        "title_7jxfKD",
+        "price_nRBcfx",
+        "feature_Rfyn3g",
+        "feature_RKDW7b",
+        "feature_epnX6x",
+        "description_hgmDE4",
+        "variant_picker_kDAtPP",
+        "buy_buttons_zL34U8"
+      ],
+      "name": "t:sections.featured-product.name",
+      "settings": {
+        "product_item": "realortho",
+        "color_scheme": "",
+        "desktop_alignment": "left",
+        "mobile_alignment": "before",
+        "aspect_ratio": "square",
+        "image_fit": "cover",
+        "thumbs_direction": "vertical",
+        "thumbs_aspect_ratio": "square",
+        "thumbs_image_fit": "cover",
+        "enable_video_looping": false,
+        "enable_video_autoplay": false,
+        "show_arrows_desktop": true,
+        "show_arrows_mobile": false,
+        "arrow_color_scheme": "",
+        "badge_sale_show": true,
+        "badge_sale_type": "percentage",
+        "badge_soldout_show": true,
+        "badge_new_show": false,
+        "badge_custom_show": true,
+        "enable_full_details": true,
+        "padding_top": "xl",
+        "padding_bottom": "xl"
+      }
+    },
+    "hero_image_8CeTWE": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Lesure-RealOrtho-Desktop_1.png",
+        "image_mobile": "shopify://shop_images/Lesure-RealOrtho-Mobile_1.png",
+        "background_color": "",
+        "desktop_height": "adapt",
+        "mobile_height": "adapt",
+        "image_fit": "contain",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "",
+        "heading_color": "#FFFFFF",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "",
+        "text_color": "#FFFFFF",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "button_background": "#F5D400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "image_with_text_gkc4x8": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_KF7Ckm": {
+          "type": "text",
+          "settings": {
+            "heading": "200+ Tests",
+            "heading_tag": "h3",
+            "heading_size": "h3",
+            "description": "Density, firmness & thickness fine-tunedlayer by layer",
+            "show_button": false,
+            "button_label": "Learn More",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        },
+        "text_pLpVbq": {
+          "type": "text",
+          "settings": {
+            "heading": "13+ Month R&D",
+            "heading_tag": "h3",
+            "heading_size": "h3",
+            "description": "3-layer construction with a calibrated ratio for the ideal balance of softness and support",
+            "show_button": false,
+            "button_label": "Learn More",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        },
+        "text_RdUwe4": {
+          "type": "text",
+          "settings": {
+            "heading": "6+ Month Trial",
+            "heading_tag": "h3",
+            "heading_size": "h3",
+            "description": "Support tested by large and senior dogs",
+            "show_button": false,
+            "button_label": "Learn More",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "text_KF7Ckm",
+        "text_pLpVbq",
+        "text_RdUwe4"
+      ],
+      "name": "t:sections.image-with-text.name",
+      "settings": {
+        "color_scheme": "",
+        "enable_border_top": true,
+        "enable_border_bottom": true,
+        "animate_section_header_on_scroll": true,
+        "subheading": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "description": "",
+        "text_align": "center",
+        "image": "shopify://shop_images/Lesure-RealOrtho-Science-HD_2.gif",
+        "img_position": "left",
+        "aspect_ratio": "adapt",
+        "object_fit": "contain",
+        "enable_parallax": true,
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_letter_spacing": 10.8,
+        "inner_content_align": "center",
+        "vertical_inner_content_align": "stretch",
+        "content_width": "small",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "collapsible_content_jny9An": {
+      "type": "collapsible-content",
+      "blocks": {
+        "accordion_drkmKi": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q1: How do I choose the right size?",
+            "answer": "<p>A: Consider your dog's breed, weight, sleeping style, and length from the nose to the base of the tail. If your dog is between sizes, has a larger build, or likes to stretch out, size up.</p>",
+            "opened": true
+          }
+        },
+        "accordion_Jnxndm": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q2: Why does the bed look flat and wrinkled after unpacking?",
+            "answer": "<p>A: This is normal because the bed is vacuum-packed for shipping. Open the bottom zipper, gently pat and shake the bed, and allow up to 48 hours to fully expand.</p>",
+            "opened": false
+          }
+        },
+        "accordion_GYX7hT": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q3: Can the fabric handle my dog's digging?",
+            "answer": "<p>A: The cover is designed for normal daily use but is not scratch-or chew-proof. If your dog likes to dig or nest before lying down, place a blanket over the bed for extra protection.</p>",
+            "opened": false
+          }
+        },
+        "accordion_jhBeNV": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q4: How should I clean the dog bed?",
+            "answer": "<p>For small messes, spot-clean with a damp cloth. For a full wash, remove the foam insert first, then machine-wash the rest of the bed in a large-capacity washer (4.5 cu. ft. or larger). Always wash cold and tumble dry low. Drying may take longer than a regular dog bed, so make sure it is fully dry before use.</p><p>&nbsp;</p>",
+            "opened": false
+          }
+        }
+      },
+      "block_order": [
+        "accordion_drkmKi",
+        "accordion_Jnxndm",
+        "accordion_GYX7hT",
+        "accordion_jhBeNV"
+      ],
+      "name": "t:sections.collapsible-content.name",
+      "settings": {
+        "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
+        "show_border_top": false,
+        "show_border_bottom": false,
+        "content_align": "center",
+        "animate_section_header_on_scroll": true,
+        "heading": "Frequently Asked Questions",
+        "heading_level": "h2",
+        "heading_size": "h2",
+        "description": "",
+        "question_size": "h6",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent",
+        "anchor_id": ""
+      }
+    },
+    "slideshow_qDgJya": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_dpMjNd": {
+          "type": "slide",
+          "settings": {
+            "show_slide_image": false,
+            "image": "shopify://shop_images/1_3c4fce9b-51f0-4512-be04-a17ec1cdb7f8.png",
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "heading_line_height": 0.8,
+            "description": "Use this space to provide details about what’s being featured in this slide.",
+            "show_button": true,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_QgtBTC": {
+          "type": "slide",
+          "settings": {
+            "show_slide_image": true,
+            "heading": "Slide title",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "heading_line_height": 0.8,
+            "description": "Use this space to provide details about what’s being featured in this slide.",
+            "show_button": true,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_dpMjNd",
+        "slide_QgtBTC"
+      ],
+      "disabled": true,
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "show_background_media": true,
+        "background_image": "shopify://shop_images/1_3c4fce9b-51f0-4512-be04-a17ec1cdb7f8.png",
+        "image_ratio_desktop": "full_height",
+        "image_ratio_mobile": "16/9",
+        "overlay_opacity": 0,
+        "enable_background_media_animation": false,
+        "duration_background_media_animation": 1.5,
+        "rotating_text": "ADD YOUR MESSAGE",
+        "color_scheme_rotating_text": "",
+        "rotating_text_position_x": 80,
+        "rotating_text_position_y": 75,
+        "rotating_text_letter_spacing": 10.8,
+        "overwrite_slideshow_text": false,
+        "overwrite_slideshow_image_width": 1860,
+        "slideshow_text": "SLIDESHOW",
+        "slideshow_text_font_weight": "600",
+        "slideshow_text_line_height": 0.7,
+        "slideshow_text_align": "center",
+        "slider_type": "type-2",
+        "enable_loop": true,
+        "enable_autoplay": false,
+        "slide_duration": 5,
+        "image_ratio": "portrait",
+        "mobile_image_ratio": "landscape",
+        "object_fit": "cover",
+        "enable_slide_animation": false,
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "image_collage_BPaBUM": {
+      "type": "image-collage",
+      "blocks": {
+        "image_collage_column_LhkeHM": {
+          "type": "_image_collage_column",
+          "settings": {
+            "column_padding_top": 0
+          },
+          "blocks": {
+            "image_collage_block_PHQXH9": {
+              "type": "_image_collage_block",
+              "settings": {
+                "aspect_ratio": "adapt",
+                "object_fit": "cover",
+                "image_padding_left": 5,
+                "image_padding_right": 0,
+                "border_top_left_radius": true,
+                "border_bottom_left_radius": true,
+                "border_top_right_radius": true,
+                "border_bottom_right_radius": true
+              },
+              "blocks": {}
+            },
+            "image_collage_block_wmGFgk": {
+              "type": "_image_collage_block",
+              "settings": {
+                "aspect_ratio": "adapt",
+                "object_fit": "cover",
+                "image_padding_left": 0,
+                "image_padding_right": 0,
+                "border_top_left_radius": false,
+                "border_bottom_left_radius": false,
+                "border_top_right_radius": true,
+                "border_bottom_right_radius": true
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_collage_block_PHQXH9",
+            "image_collage_block_wmGFgk"
+          ]
+        },
+        "image_collage_column_nmLRaR": {
+          "type": "_image_collage_column",
+          "settings": {
+            "column_padding_top": 15
+          },
+          "blocks": {
+            "image_collage_block_Bgtzzg": {
+              "type": "_image_collage_block",
+              "settings": {
+                "aspect_ratio": "adapt",
+                "object_fit": "cover",
+                "image_padding_left": 0,
+                "image_padding_right": 0,
+                "border_top_left_radius": true,
+                "border_bottom_left_radius": true,
+                "border_top_right_radius": true,
+                "border_bottom_right_radius": true
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_collage_block_Bgtzzg"
+          ]
+        },
+        "image_collage_column_jPbxah": {
+          "type": "_image_collage_column",
+          "settings": {
+            "column_padding_top": 0
+          },
+          "blocks": {
+            "image_collage_block_jbfiQN": {
+              "type": "_image_collage_block",
+              "settings": {
+                "aspect_ratio": "adapt",
+                "object_fit": "cover",
+                "image_padding_left": 0,
+                "image_padding_right": 0,
+                "border_top_left_radius": true,
+                "border_bottom_left_radius": true,
+                "border_top_right_radius": false,
+                "border_bottom_right_radius": false
+              },
+              "blocks": {}
+            },
+            "image_collage_block_3yQEJJ": {
+              "type": "_image_collage_block",
+              "settings": {
+                "aspect_ratio": "adapt",
+                "object_fit": "cover",
+                "image_padding_left": 0,
+                "image_padding_right": 5,
+                "border_top_left_radius": true,
+                "border_bottom_left_radius": true,
+                "border_top_right_radius": true,
+                "border_bottom_right_radius": true
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_collage_block_jbfiQN",
+            "image_collage_block_3yQEJJ"
+          ]
+        }
+      },
+      "block_order": [
+        "image_collage_column_LhkeHM",
+        "image_collage_column_nmLRaR",
+        "image_collage_column_jPbxah"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-collage.name",
+      "settings": {
+        "main_color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": true,
+        "enable_parallax": true,
+        "animate_section_header_on_scroll": true,
+        "heading": "Section heading",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "subheading": "This is where your subtitle goes",
+        "heading_tag": "h2",
+        "description": "<p>Use this space to describe the purpose of this block</p>",
+        "text_align": "center",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "multicolumn_xjTjMJ": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_8bebLc": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/7_9e8ec9a8-e0ec-4df9-a81a-e51eb5682f98.jpg",
+            "link": "",
+            "title": "2026 Pet Innovation Awards"
+          }
+        },
+        "column_wTFwzQ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/8_d8e225aa-23ac-4cb5-86f2-b3bb214c4a91.jpg",
+            "link": "",
+            "title": "2026 WIRED Recommends"
+          }
+        },
+        "column_MWejQd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/9_283fc188-07a7-4c9b-b8f2-96642dfca189.jpg",
+            "link": "",
+            "title": "2026 Parade Pets Best in Show Awards"
+          }
+        },
+        "column_CpyP73": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/10_c0eb2be5-d466-49a8-895f-eb7f7a434a83.jpg",
+            "link": "",
+            "title": "&nbsp;2026 Good Housekeeping Travel Awards&nbsp;"
+          }
+        },
+        "column_HBGpYi": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/11_7643eca3-4905-459a-87a0-9cdda2445740.jpg",
+            "link": "",
+            "title": "2026 Apartment Therapy Best in Home Awards &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;"
+          }
+        }
+      },
+      "block_order": [
+        "column_8bebLc",
+        "column_wTFwzQ",
+        "column_MWejQd",
+        "column_CpyP73",
+        "column_HBGpYi"
+      ],
+      "disabled": true,
+      "name": "t:sections.multicolumn.name",
+      "settings": {
+        "title": "Recognized for Better Pet Living",
+        "subtitle": "Thoughtful details make a difference in everyday life with pets— and they haven’t gone unnoticed.",
+        "heading_alignment": "center",
+        "heading_color": "#1a1a1a",
+        "subtitle_color": "#5c5c5c",
+        "heading_font_size": 3.2,
+        "heading_font_size_mobile": 2.4,
+        "subtitle_size": 1.5,
+        "subtitle_size_mobile": 1.3,
+        "heading_gap": 12,
+        "heading_gap_mobile": 8,
+        "header_gap": 32,
+        "header_gap_mobile": 24,
+        "columns_desktop": 5,
+        "image_ratio": "award",
+        "column_gap": 24,
+        "column_gap_mobile": 12,
+        "caption_color": "#1a1a1a",
+        "caption_size": 1.4,
+        "caption_size_mobile": 1.2,
+        "caption_gap": 12,
+        "caption_gap_mobile": 12,
+        "arrow_color": "#ffd73c",
+        "background_color": "#ecebed",
+        "section_width": "page",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": [
+    "hero_image_nmRx6N",
+    "hero_image_nkm4Vq",
+    "featured_product_9qVgb7",
+    "hero_image_8CeTWE",
+    "image_with_text_gkc4x8",
+    "collapsible_content_jny9An",
+    "slideshow_qDgJya",
+    "image_collage_BPaBUM",
+    "multicolumn_xjTjMJ"
+  ]
+}
