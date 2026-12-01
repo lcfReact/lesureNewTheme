@@ -458,7 +458,29 @@
     "media_banner_slider_qMrhgD": {
       "type": "media-banner-slider",
       "blocks": {
-        "slide_c6GC3j": {
+        "slide_dWMCjH": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_-29_d1ff2528-0521-4203-98ac-affc97c9ee87.jpg",
+            "mobile_image": "shopify://shop_images/A_-27_32369384-1d77-45e2-8ff5-fd8c7af28dfa.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_gpUKmj": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
@@ -480,7 +502,68 @@
             "button_link": ""
           }
         },
-        "slide_PhmxEb": {
+        "slide_c6GC3j": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_-31_7113690e-145d-485f-b443-155fbfe2b193.jpg",
+            "mobile_image": "shopify://shop_images/A_-34.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_dWMCjH",
+        "slide_gpUKmj",
+        "slide_c6GC3j"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_JcDhND": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_YbbPUw": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
@@ -502,7 +585,7 @@
             "button_link": ""
           }
         },
-        "slide_dWMCjH": {
+        "slide_AQg7Yt": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
@@ -524,7 +607,7 @@
             "button_link": ""
           }
         },
-        "slide_gpUKmj": {
+        "slide_VHz3tg": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
@@ -548,10 +631,9 @@
         }
       },
       "block_order": [
-        "slide_c6GC3j",
-        "slide_PhmxEb",
-        "slide_dWMCjH",
-        "slide_gpUKmj"
+        "slide_YbbPUw",
+        "slide_AQg7Yt",
+        "slide_VHz3tg"
       ],
       "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
@@ -969,6 +1051,7 @@
     "media_banner_slider_U9W96m",
     "media_banner_slider_MCfjBw",
     "media_banner_slider_qMrhgD",
+    "media_banner_slider_JcDhND",
     "media_banner_slider_fjmnBr",
     "media_banner_slider_dUTX9h",
     "collapsible_content_QWr3Hx",
