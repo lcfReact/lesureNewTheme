@@ -228,8 +228,8 @@
         "slide_knW96X": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/logo___1-33_aa7f4251-81f0-42b0-b2bf-a7a267f8ca19.jpg",
-            "image_mobile": "shopify://shop_images/logo___2-34_4282a50f-2e39-459d-a53a-2af3b35286a4.jpg",
+            "image": "shopify://shop_images/logo___1_4.jpg",
+            "image_mobile": "shopify://shop_images/logo_-34.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -287,8 +287,10 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
+            "image": "shopify://shop_images/02_d8e7516c-996f-4b68-a1dc-78801dd1c719.jpg",
+            "mobile_image": "shopify://shop_images/03_7d476900-ba37-49fd-8eb5-f4491e251049.jpg",
             "overlay_opacity": 0,
-            "show_video": true,
+            "show_video": false,
             "video": "shopify://files/videos/20260831_LS_ US-宠物床-素色-人宠折叠三合一_VID-MI（EN版）_FINAL_张季倩茜_e81c2ff2-c540-49cc-8a4a-897aba0b56cc.mp4",
             "heading": "",
             "heading_tag": "h2",
@@ -338,124 +340,6 @@
         "margin_bottom": "no-indent"
       }
     },
-    "media_banner_slider_U9W96m": {
-      "type": "media-banner-slider",
-      "blocks": {
-        "slide_acwCNm": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_-02_6bec902c-1aeb-4284-b972-c092d7d87112.jpg",
-            "mobile_image": "shopify://shop_images/A_-13_3bc4f343-511d-4a7f-b3b7-3b59937ef80b.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_acwCNm"
-      ],
-      "name": "t:sections.media-banner-slider.presets.name",
-      "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "media_banner_slider_MCfjBw": {
-      "type": "media-banner-slider",
-      "blocks": {
-        "slide_jwqVpb": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_-03_6cc49278-bbfb-4af1-ad56-975330b989fa.jpg",
-            "mobile_image": "shopify://shop_images/A_-14_0598bf82-98be-420b-9514-5e9da2aefeef.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_jwqVpb"
-      ],
-      "name": "t:sections.media-banner-slider.presets.name",
-      "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
     "media_banner_slider_qMrhgD": {
       "type": "media-banner-slider",
       "blocks": {
@@ -463,8 +347,8 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/A_-32_893c2a6f-7613-4113-81ef-ba7851d35e8d.jpg",
-            "mobile_image": "shopify://shop_images/A_-18_68c858d9-364f-4ef3-9e9c-1025a267cf20.jpg",
+            "image": "shopify://shop_images/15_e7486738-b13e-4416-9698-10ec1f663641.jpg",
+            "mobile_image": "shopify://shop_images/16_85e26e07-ba4a-48b2-a7a7-1628fa384121.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -817,8 +701,6 @@
     "product_anchor_nav",
     "hero_image_ebGrpw",
     "media_banner_slider_RP6zWw",
-    "media_banner_slider_U9W96m",
-    "media_banner_slider_MCfjBw",
     "media_banner_slider_qMrhgD",
     "media_banner_slider_eECqnP",
     "collapsible_content_QWr3Hx",
