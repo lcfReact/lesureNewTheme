@@ -231,7 +231,9 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": ""
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
@@ -240,10 +242,13 @@
       ],
       "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "desktop_height": "adapt",
+        "desktop_custom_height": 0,
         "mobile_height": "adapt",
+        "mobile_custom_height": 0,
         "image_fit": "contain",
+        "image_fit_mobile": "inherit",
         "image_position": "center",
         "image_position_mobile": "center",
         "overlay_opacity": 0,
@@ -263,6 +268,9 @@
         "mobile_horizontal": "center",
         "button_label": "",
         "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -281,7 +289,9 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": ""
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
@@ -290,10 +300,13 @@
       ],
       "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "desktop_height": "adapt",
+        "desktop_custom_height": 0,
         "mobile_height": "adapt",
+        "mobile_custom_height": 0,
         "image_fit": "contain",
+        "image_fit_mobile": "inherit",
         "image_position": "center",
         "image_position_mobile": "center",
         "overlay_opacity": 0,
@@ -313,6 +326,9 @@
         "mobile_horizontal": "center",
         "button_label": "",
         "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -346,7 +362,7 @@
         "heading_gap": 16,
         "heading_gap_mobile": 12,
         "text_background": "#f6f3ee",
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "section_width": "page",
         "module_radius": 4,
         "text_padding": 48,
@@ -382,7 +398,7 @@
         "heading_gap": 16,
         "heading_gap_mobile": 12,
         "text_background": "#f6f3ee",
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "section_width": "page",
         "module_radius": 4,
         "text_padding": 48,
@@ -418,7 +434,7 @@
         "heading_gap": 16,
         "heading_gap_mobile": 12,
         "text_background": "#f6f3ee",
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "section_width": "page",
         "module_radius": 4,
         "text_padding": 48,
@@ -454,7 +470,7 @@
         "heading_gap": 16,
         "heading_gap_mobile": 12,
         "text_background": "#f6f3ee",
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "section_width": "page",
         "module_radius": 4,
         "text_padding": 48,
@@ -475,7 +491,9 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": ""
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
@@ -486,10 +504,13 @@
       "settings": {
         "image": "shopify://shop_images/US_A_0629-05_74b462d2-b24a-4ca3-a668-476354d3ae1c.jpg",
         "image_mobile": "shopify://shop_images/US_A_0622-21_a449847b-d6ff-4caa-bf11-548d78256f7e.jpg",
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "desktop_height": "adapt",
+        "desktop_custom_height": 0,
         "mobile_height": "adapt",
+        "mobile_custom_height": 0,
         "image_fit": "contain",
+        "image_fit_mobile": "inherit",
         "image_position": "center",
         "image_position_mobile": "center",
         "overlay_opacity": 0,
@@ -509,6 +530,9 @@
         "mobile_horizontal": "center",
         "button_label": "",
         "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -527,7 +551,9 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": ""
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
@@ -541,8 +567,11 @@
         "image_mobile": "shopify://shop_images/US_A_0622-20.jpg",
         "background_color": "#f9f9f9",
         "desktop_height": "adapt",
+        "desktop_custom_height": 0,
         "mobile_height": "adapt",
+        "mobile_custom_height": 0,
         "image_fit": "contain",
+        "image_fit_mobile": "inherit",
         "image_position": "center",
         "image_position_mobile": "center",
         "overlay_opacity": 0,
@@ -562,6 +591,9 @@
         "mobile_horizontal": "center",
         "button_label": "",
         "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -580,7 +612,9 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": ""
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
@@ -594,8 +628,11 @@
         "image_mobile": "shopify://shop_images/US_A_0622-21_a449847b-d6ff-4caa-bf11-548d78256f7e.jpg",
         "background_color": "#f9f9f9",
         "desktop_height": "adapt",
+        "desktop_custom_height": 0,
         "mobile_height": "adapt",
+        "mobile_custom_height": 0,
         "image_fit": "contain",
+        "image_fit_mobile": "inherit",
         "image_position": "center",
         "image_position_mobile": "center",
         "overlay_opacity": 0,
@@ -615,6 +652,9 @@
         "mobile_horizontal": "center",
         "button_label": "",
         "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -633,7 +673,9 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": ""
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         },
         "slide_8QB4Kk": {
@@ -644,7 +686,9 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": ""
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
@@ -657,8 +701,11 @@
       "settings": {
         "background_color": "#f9f9f9",
         "desktop_height": "adapt",
+        "desktop_custom_height": 0,
         "mobile_height": "adapt",
+        "mobile_custom_height": 0,
         "image_fit": "contain",
+        "image_fit_mobile": "inherit",
         "image_position": "center",
         "image_position_mobile": "center",
         "overlay_opacity": 0,
@@ -678,6 +725,9 @@
         "mobile_horizontal": "center",
         "button_label": "",
         "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -1302,6 +1352,7 @@
         "accordion_W9TKJ8",
         "accordion_J8WUh9"
       ],
+      "disabled": true,
       "name": "t:sections.collapsible-content.name",
       "settings": {
         "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
