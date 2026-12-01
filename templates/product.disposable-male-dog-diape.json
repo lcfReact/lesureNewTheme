@@ -418,7 +418,122 @@
         "image_ratio_desktop": "adapt",
         "image_ratio_mobile": "adapt",
         "vertical_align_content": "top",
-        "rotating_text": "ADD YOUR MESSAGE",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "hero_image_yYyfec": {
+      "type": "hero-image",
+      "blocks": {
+        "slide_LfzpWg": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/A_831-19.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_LfzpWg"
+      ],
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "background_color": "#f9f9f9",
+        "desktop_height": "adapt",
+        "desktop_custom_height": 0,
+        "mobile_height": "adapt",
+        "mobile_custom_height": 0,
+        "image_fit": "contain",
+        "image_fit_mobile": "inherit",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "A softer place\nto land",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "media_banner_slider_GRC6gi": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_bRQ7rA": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_831-16.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_bRQ7rA"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
         "color_scheme_rotating_text": "",
         "rotating_text_vertical_align": "top",
         "rotating_text_letter_spacing": 10.8,
@@ -1020,32 +1135,32 @@
         "accordion_j47PCH": {
           "type": "accordion",
           "settings": {
-            "question": "Is there a weight limit for Lesure litter box?",
-            "answer": "<p>Must be used with cats weighing at least 3.3 lbs (1.5 kg) and taller than 6 inches.<br/><br/></p>",
+            "question": "Q1: These diapers look very thin. Are they absorbent enough?",
+            "answer": "<p>A: These diapers look very thin. Are they absorbent enough?<br/><br/></p>",
             "opened": true
           }
         },
         "accordion_8Qax64": {
           "type": "accordion",
           "settings": {
-            "question": "How does it keep my cat safe?",
-            "answer": "<p>Equipped with 6 sweeping infrared sensors for instant safety, day or night. The Pinch-Free Rotation System keeps gear movement within a safe angle, preventing pinching for a worry-free cat experience.</p>",
+            "question": "Q2: Why does the absorption look different from other diapers I’ve used?",
+            "answer": "<p>A: Our layered core pulls wetness below the surface and locks it in, keeping the top layer drier and reducing skin contact—unlike traditional diapers that let moisture spread and linger.</p>",
             "opened": false
           }
         },
         "accordion_W9TKJ8": {
           "type": "accordion",
           "settings": {
-            "question": "What types of cat litter should I use for Lesure litter box?",
-            "answer": "<p>Comes with two litter sifters: Vertical Strip Mesh for tofu/mixed litter, Butterfly Mesh for mineral/bentonite litter.</p>",
+            "question": "Q3: Why does the bottom of the diaper sometimes gather when my dog runs or jumps?",
+            "answer": "<p>A: Mild gathering is normal—it means the diaper moves with your dog. The soft, flexible core bends with their body, not against it, for easier running and playing. For best results, fasten the tabs snugly, then gently smooth the leg leak guards outward.</p>",
             "opened": false
           }
         },
         "accordion_J8WUh9": {
           "type": "accordion",
           "settings": {
-            "question": "How do I train my cat to use Lesure litter box?",
-            "answer": "<p>Most cats adapt easily, but some may need time to get used to the new litter box. Follow these tips to help your cat transition smoothly:</p><ol><li><strong>Place Side by Side: </strong>Keep the new litter box next to the old one. Allow your cat to use both for at least a week (longer if needed, depending on temperament).</li><li><strong>Mix in Familiar Litter: </strong>Add a small amount of old litter to the new box to create a familiar scent.</li><li><strong>Adjust Cleaning Frequency: </strong>Reduce cleaning of the old litter box, since cats prefer clean litter.</li><li><strong>Remove the Old Box: </strong>Once your cat consistently uses the new box, remove the old one.<br/><br/></li></ol>",
+            "question": "Q4: How do I choose the best dog diapers size for my pet?",
+            "answer": "<p>A:</p><ul><li>XS:21×8.5 inch, dog waist between 6 in 13 inch.</li><li>S:23×9.5 inch, dog waist between 12 in 19 inch.</li><li>M:27×9.5 inch, dog waist between 18 in 25 inch.</li></ul><p>Choose size based on breed, weight, sleep habits, and nose-to-tail-base length. If between sizes, go up</p>",
             "opened": false
           }
         }
@@ -1056,7 +1171,6 @@
         "accordion_W9TKJ8",
         "accordion_J8WUh9"
       ],
-      "disabled": true,
       "name": "t:sections.collapsible-content.name",
       "settings": {
         "color_scheme": "scheme-652738e3-68fe-40cb-9a16-cda6bb5e2cc7",
@@ -1235,6 +1349,8 @@
     "hero_image_ebGrpw",
     "media_banner_slider_jLR3hh",
     "media_banner_slider_C8PzP4",
+    "hero_image_yYyfec",
+    "media_banner_slider_GRC6gi",
     "features_table_yyErzP",
     "collapsible_content_QWr3Hx",
     "collections_list_dbR3nV",
