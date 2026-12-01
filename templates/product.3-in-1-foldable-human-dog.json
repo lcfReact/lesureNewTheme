@@ -60,45 +60,45 @@
         "dropdown_information_kn4a3k": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Spacious Open-Top Design",
+            "heading": "3-in-1 Flexibility",
             "heading_tag": "h3",
-            "description": "<p>Safety and comfort go hand in hand. For active protection, built-in infrared sensors and an anti-pinch design continuously monitor for contact, automatically pausing operation if a cat is inside or touching the unit, ensuring complete peace of mind. The open-top layout meets your cat's instincts with clear visibility and multiple exit points, creating a more open space where cats feel safer and more in control, ideal for large breeds transitioning from traditional boxes.</p>",
+            "description": "<p>Switch up your lounging game with our 3-in-1 Folding Human Dog Bed! Seamlessly transform between a cozy Classic Bed, a laid-back Lounge Bed, and a chic Sofa. Perfect for naps, cuddling, reading, or gaming in any room. It’s the ultimate spot for comfort and versatility, fitting right into your living room, bedroom, or office<br/><br/></p>",
             "default_open": true
           }
         },
         "dropdown_information_kgUQkG": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Multi-Cat Friendly",
+            "heading": "Double the Bolster",
             "heading_tag": "h3",
-            "description": "<p>Supports cats 3.3–18 lbs and multi-cat households (not suitable for kittens under 6 months). Automatic cleaning after each use keeps the litter box hygienic and convenient.</p>",
+            "description": "<p>Experience superior support with our convertible design. Unlike others, our bolster offers double-layered enhanced support in both Sofa and Lounge Bed modes. Plus, the high-quality plush fabric feels incredibly soft, making every moment on this bed pure bliss, like hugging a cloud<br/><br/></p>",
             "default_open": false
           }
         },
         "dropdown_information_fN8k8c": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Large Capacity and Filtered Waste",
+            "heading": "Orthopedic Bliss for You and Your Pet",
             "heading_tag": "h3",
-            "description": "<p>Includes two mesh filters and works with all clumping litter types (clay, tofu and mixed). The built-in 8.9 L sealed waste bin stores multiple cleanings and locks in odors. Single-cat households can go 7–10 days between emptying, reducing frequent litter disposal.</p>",
+            "description": "<p>Get the rest you deserve with our Human Dog Bed’s high-density egg crate foam. This orthopedic wonder evenly distributes weight, relieving pressure on joints for both you and your furry buddy. It’s a must-have for comfort lovers, turning any lounging session into a rejuvenating retreat<br/><br/></p>",
             "default_open": false
           }
         },
         "dropdown_information_wbgYrB": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Smart App Control",
+            "heading": "Waterproof and Easy-to-Clean",
             "heading_tag": "h3",
-            "description": "<p>Track the past 7 days of litter box activity and adjust settings remotely via the app (2.4GHz Wi-Fi only). Supports auto, manual, scheduled, and empty modes, plus “Do Not Disturb.” Easy smartphone setup—no complex buttons. Monitor your cat’s habits over time to notice changes.</p>",
+            "description": "<p>Spills and accidents are no problem with our waterproof cover. The durable, zippered cover keeps the foam fresh and protected. When it’s time for a clean, just remove the cover and toss it in the washing machine. Simple maintenance means more time to chill and less time worrying about messes<br/><br/></p>",
             "default_open": false
           }
         },
         "dropdown_information_tYfaye": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "What's in the Box?",
+            "heading": "Safe Comfort, Guaranteed",
             "heading_tag": "h3",
-            "description": "<p>Main Unit X1 comes with butterfly-shaped mesh holes (suitable for mineral or bentonite litter and includes a high-performance anti-stick internal liner (pre-instta), along with a waste bin, four support legs, 15 garbage bags (one roll), one litter sifter with vertical strip mesh holes (for tofu or mixed litter), one adapter, two deodorizing boxes, and one user manual.</p>",
+            "description": "<p>Sleep easy knowing our Human Dog Bed is safe to use. Made with CertiPUR-US certified foam and OEKO-TEX Standard 100（24.HCN.46956 ） certified materials, ensuring safety standards. The bolster chopped foam is recycled and sourced from leftover mattress production<br/><br/></p>",
             "default_open": false
           }
         },
@@ -458,28 +458,6 @@
     "media_banner_slider_qMrhgD": {
       "type": "media-banner-slider",
       "blocks": {
-        "slide_dWMCjH": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_-29_d1ff2528-0521-4203-98ac-affc97c9ee87.jpg",
-            "mobile_image": "shopify://shop_images/A_-27_32369384-1d77-45e2-8ff5-fd8c7af28dfa.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
         "slide_gpUKmj": {
           "type": "slide",
           "settings": {
@@ -526,7 +504,6 @@
         }
       },
       "block_order": [
-        "slide_dWMCjH",
         "slide_gpUKmj",
         "slide_c6GC3j"
       ],
@@ -560,59 +537,15 @@
         "margin_bottom": "no-indent"
       }
     },
-    "media_banner_slider_JcDhND": {
+    "media_banner_slider_eECqnP": {
       "type": "media-banner-slider",
       "blocks": {
-        "slide_YbbPUw": {
+        "slide_N9bmT6": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/A_-05_1ff28d56-6c9c-4a22-ad11-271813b21814.jpg",
-            "mobile_image": "shopify://shop_images/A_-16_2c775376-1370-4e4d-851d-0219635f0180.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_AQg7Yt": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_-06_e7e04ef9-da84-49d5-b205-60f99d532739.jpg",
-            "mobile_image": "shopify://shop_images/A_-17_dfaa7c22-31a9-4f0a-a1ab-2612882afeb9.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_VHz3tg": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_-07_e4534a50-8b29-4a4d-ae23-9343d06ff0ad.jpg",
-            "mobile_image": "shopify://shop_images/A_-35.jpg",
+            "image": "shopify://shop_images/A_-29_d1ff2528-0521-4203-98ac-affc97c9ee87.jpg",
+            "mobile_image": "shopify://shop_images/A_-27_32369384-1d77-45e2-8ff5-fd8c7af28dfa.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -631,172 +564,7 @@
         }
       },
       "block_order": [
-        "slide_YbbPUw",
-        "slide_AQg7Yt",
-        "slide_VHz3tg"
-      ],
-      "name": "t:sections.media-banner-slider.presets.name",
-      "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "media_banner_slider_fjmnBr": {
-      "type": "media-banner-slider",
-      "blocks": {
-        "slide_aHLUMJ": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_2_d01cb751-93c3-4e11-ada9-0136ef13c805.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-12.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_BD7Bej": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_6.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-18.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_cqbByB": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_8_d4a82ff9-f1b6-49f9-a057-4c856ce018e6.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_aHLUMJ",
-        "slide_BD7Bej",
-        "slide_cqbByB"
-      ],
-      "name": "t:sections.media-banner-slider.presets.name",
-      "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "media_banner_slider_dUTX9h": {
-      "type": "media-banner-slider",
-      "blocks": {
-        "slide_ebJnDB": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_4_9bec22e3-cb53-4526-b558-018650de29f2.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-14.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_ebJnDB"
+        "slide_N9bmT6"
       ],
       "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
@@ -1051,9 +819,7 @@
     "media_banner_slider_U9W96m",
     "media_banner_slider_MCfjBw",
     "media_banner_slider_qMrhgD",
-    "media_banner_slider_JcDhND",
-    "media_banner_slider_fjmnBr",
-    "media_banner_slider_dUTX9h",
+    "media_banner_slider_eECqnP",
     "collapsible_content_QWr3Hx",
     "collections_list_dbR3nV",
     "social-media"
