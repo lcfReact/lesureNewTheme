@@ -232,7 +232,9 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": ""
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
@@ -241,10 +243,13 @@
       ],
       "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "desktop_height": "adapt",
+        "desktop_custom_height": 0,
         "mobile_height": "adapt",
+        "mobile_custom_height": 0,
         "image_fit": "contain",
+        "image_fit_mobile": "inherit",
         "image_position": "center",
         "image_position_mobile": "center",
         "overlay_opacity": 0,
@@ -264,6 +269,9 @@
         "mobile_horizontal": "center",
         "button_label": "",
         "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
         "button_background": "#f5d400",
         "button_text_color": "#171717",
         "enable_autoplay": true,
@@ -271,376 +279,376 @@
         "anchor_id": ""
       }
     },
-    "hero_image_KBQk8F": {
-      "type": "hero-image",
+    "media_banner_slider_qMrhgD": {
+      "type": "media-banner-slider",
       "blocks": {
-        "slide_VRqjkK": {
+        "slide_c6GC3j": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/image_20261028-055838.png",
-            "image_mobile": "shopify://shop_images/A_323_-11_a1cb8501-8519-4b04-af49-972643f8a62e.jpg",
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323___1.jpg",
+            "mobile_image": "shopify://shop_images/A_323_-11_a1cb8501-8519-4b04-af49-972643f8a62e.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
             "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_VRqjkK"
-      ],
-      "name": "t:sections.hero-image.presets.name",
-      "settings": {
-        "background_color": "#FFFFFF",
-        "desktop_height": "adapt",
-        "mobile_height": "adapt",
-        "image_fit": "contain",
-        "image_position": "center",
-        "image_position_mobile": "center",
-        "overlay_opacity": 0,
-        "heading": "A softer place\nto land",
-        "heading_color": "#ffffff",
-        "heading_size": 5.6,
-        "heading_size_mobile": 2.8,
-        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
-        "text_color": "#ffffff",
-        "text_size": 1.8,
-        "text_size_mobile": 1.4,
-        "text_gap": 16,
-        "text_gap_mobile": 12,
-        "desktop_vertical": "middle",
-        "desktop_horizontal": "center",
-        "mobile_vertical": "middle",
-        "mobile_horizontal": "center",
-        "button_label": "",
-        "link": "",
-        "button_background": "#f5d400",
-        "button_text_color": "#171717",
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "anchor_id": ""
-      }
-    },
-    "hero_image_qaRAE7": {
-      "type": "hero-image",
-      "blocks": {
-        "slide_JQaB3B": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/842f848b8a07765d52c049e7c623d79e.png",
-            "image_mobile": "shopify://shop_images/A_323_-15.jpg",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_JQaB3B"
-      ],
-      "name": "t:sections.hero-image.presets.name",
-      "settings": {
-        "image": "shopify://shop_images/US_A_0629-05_74b462d2-b24a-4ca3-a668-476354d3ae1c.jpg",
-        "image_mobile": "shopify://shop_images/US_A_0622-21_a449847b-d6ff-4caa-bf11-548d78256f7e.jpg",
-        "background_color": "#FFFFFF",
-        "desktop_height": "adapt",
-        "mobile_height": "adapt",
-        "image_fit": "contain",
-        "image_position": "center",
-        "image_position_mobile": "center",
-        "overlay_opacity": 0,
-        "heading": "A softer place\nto land",
-        "heading_color": "#ffffff",
-        "heading_size": 5.6,
-        "heading_size_mobile": 2.8,
-        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
-        "text_color": "#ffffff",
-        "text_size": 1.8,
-        "text_size_mobile": 1.4,
-        "text_gap": 16,
-        "text_gap_mobile": 12,
-        "desktop_vertical": "middle",
-        "desktop_horizontal": "center",
-        "mobile_vertical": "middle",
-        "mobile_horizontal": "center",
-        "button_label": "",
-        "link": "",
-        "button_background": "#f5d400",
-        "button_text_color": "#171717",
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "anchor_id": ""
-      }
-    },
-    "hero_image_xGhEVE": {
-      "type": "hero-image",
-      "blocks": {
-        "slide_gdfx87": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/A_323_-08_edeb07bb-f0f7-4633-bab0-72fb15941318.jpg",
-            "image_mobile": "shopify://shop_images/A_323_-16.jpg",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_gdfx87"
-      ],
-      "name": "t:sections.hero-image.presets.name",
-      "settings": {
-        "image": "shopify://shop_images/US_A_0629.jpg",
-        "image_mobile": "shopify://shop_images/US_A_06291.jpg",
-        "background_color": "#FFFFFF",
-        "desktop_height": "adapt",
-        "mobile_height": "adapt",
-        "image_fit": "contain",
-        "image_position": "center",
-        "image_position_mobile": "center",
-        "overlay_opacity": 0,
-        "heading": "A softer place\nto land",
-        "heading_color": "#ffffff",
-        "heading_size": 5.6,
-        "heading_size_mobile": 2.8,
-        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
-        "text_color": "#ffffff",
-        "text_size": 1.8,
-        "text_size_mobile": 1.4,
-        "text_gap": 16,
-        "text_gap_mobile": 12,
-        "desktop_vertical": "middle",
-        "desktop_horizontal": "center",
-        "mobile_vertical": "middle",
-        "mobile_horizontal": "center",
-        "button_label": "",
-        "link": "",
-        "button_background": "#f5d400",
-        "button_text_color": "#171717",
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "anchor_id": ""
-      }
-    },
-    "hero_image_XkpjBX": {
-      "type": "hero-image",
-      "blocks": {
-        "slide_4xY3Ta": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/A_323_-09_36149ae8-867b-45d5-af91-431d25eaf659.jpg",
-            "image_mobile": "shopify://shop_images/A_323_-23.jpg",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_4xY3Ta"
-      ],
-      "name": "t:sections.hero-image.presets.name",
-      "settings": {
-        "image": "shopify://shop_images/US_A_0629-05_74b462d2-b24a-4ca3-a668-476354d3ae1c.jpg",
-        "image_mobile": "shopify://shop_images/US_A_0622-21_a449847b-d6ff-4caa-bf11-548d78256f7e.jpg",
-        "background_color": "#FFFFFF",
-        "desktop_height": "adapt",
-        "mobile_height": "adapt",
-        "image_fit": "contain",
-        "image_position": "center",
-        "image_position_mobile": "center",
-        "overlay_opacity": 0,
-        "heading": "A softer place\nto land",
-        "heading_color": "#ffffff",
-        "heading_size": 5.6,
-        "heading_size_mobile": 2.8,
-        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
-        "text_color": "#ffffff",
-        "text_size": 1.8,
-        "text_size_mobile": 1.4,
-        "text_gap": 16,
-        "text_gap_mobile": 12,
-        "desktop_vertical": "middle",
-        "desktop_horizontal": "center",
-        "mobile_vertical": "middle",
-        "mobile_horizontal": "center",
-        "button_label": "",
-        "link": "",
-        "button_background": "#f5d400",
-        "button_text_color": "#171717",
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "anchor_id": ""
-      }
-    },
-    "hero_image_XDXrRe": {
-      "type": "hero-image",
-      "blocks": {
-        "slide_nNmwP8": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/A_323___1_6_7569f850-5966-41f0-bc32-aa1ea803ce7b.jpg",
-            "image_mobile": "shopify://shop_images/A_323_-18.jpg",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_nNmwP8"
-      ],
-      "name": "t:sections.hero-image.presets.name",
-      "settings": {
-        "image": "shopify://shop_images/US_A_0622-03_1b96e2ff-9b2e-4713-91b2-5ef24ebd6207.jpg",
-        "image_mobile": "shopify://shop_images/US_A_0622-20.jpg",
-        "background_color": "#FFFFFF",
-        "desktop_height": "adapt",
-        "mobile_height": "adapt",
-        "image_fit": "contain",
-        "image_position": "center",
-        "image_position_mobile": "center",
-        "overlay_opacity": 0,
-        "heading": "A softer place\nto land",
-        "heading_color": "#ffffff",
-        "heading_size": 5.6,
-        "heading_size_mobile": 2.8,
-        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
-        "text_color": "#ffffff",
-        "text_size": 1.8,
-        "text_size_mobile": 1.4,
-        "text_gap": 16,
-        "text_gap_mobile": 12,
-        "desktop_vertical": "middle",
-        "desktop_horizontal": "center",
-        "mobile_vertical": "middle",
-        "mobile_horizontal": "center",
-        "button_label": "",
-        "link": "",
-        "button_background": "#f5d400",
-        "button_text_color": "#171717",
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "anchor_id": ""
-      }
-    },
-    "hero_image_9QtV4t": {
-      "type": "hero-image",
-      "blocks": {
-        "slide_cxYUYD": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/A_323___1_2_d01cb751-93c3-4e11-ada9-0136ef13c805.jpg",
-            "image_mobile": "shopify://shop_images/A_323_-12.jpg",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_cxYUYD"
-      ],
-      "name": "t:sections.hero-image.presets.name",
-      "settings": {
-        "image": "shopify://shop_images/US_A_0629-05_74b462d2-b24a-4ca3-a668-476354d3ae1c.jpg",
-        "image_mobile": "shopify://shop_images/US_A_0622-21_a449847b-d6ff-4caa-bf11-548d78256f7e.jpg",
-        "background_color": "#FFFFFF",
-        "desktop_height": "adapt",
-        "mobile_height": "adapt",
-        "image_fit": "contain",
-        "image_position": "center",
-        "image_position_mobile": "center",
-        "overlay_opacity": 0,
-        "heading": "A softer place\nto land",
-        "heading_color": "#ffffff",
-        "heading_size": 5.6,
-        "heading_size_mobile": 2.8,
-        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
-        "text_color": "#ffffff",
-        "text_size": 1.8,
-        "text_size_mobile": 1.4,
-        "text_gap": 16,
-        "text_gap_mobile": 12,
-        "desktop_vertical": "middle",
-        "desktop_horizontal": "center",
-        "mobile_vertical": "middle",
-        "mobile_horizontal": "center",
-        "button_label": "",
-        "link": "",
-        "button_background": "#f5d400",
-        "button_text_color": "#171717",
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "anchor_id": ""
-      }
-    },
-    "hero_image_zWKtMN": {
-      "type": "hero-image",
-      "blocks": {
-        "slide_kAX4Bf": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/A_323_1e5b107e-3d62-4af8-a7d3-3f17ccb6f887.jpg",
-            "image_mobile": "shopify://shop_images/A_323_e7495e3c-7c9a-4dee-9d7e-30da9c3a5818.jpg",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": ""
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
           }
         },
-        "slide_8QB4Kk": {
+        "slide_PhmxEb": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/A_323___1_4_9bec22e3-cb53-4526-b558-018650de29f2.jpg",
-            "image_mobile": "shopify://shop_images/A_323_-14.jpg",
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323___1_5.jpg",
+            "mobile_image": "shopify://shop_images/A_323_-15.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
             "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": ""
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_dWMCjH": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323_-08_edeb07bb-f0f7-4633-bab0-72fb15941318.jpg",
+            "mobile_image": "shopify://shop_images/A_323_-16.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_gpUKmj": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323_-09_36149ae8-867b-45d5-af91-431d25eaf659.jpg",
+            "mobile_image": "shopify://shop_images/A_323_-23.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_UNUbxG": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323_1e5b107e-3d62-4af8-a7d3-3f17ccb6f887.jpg",
+            "mobile_image": "shopify://shop_images/A_323_e7495e3c-7c9a-4dee-9d7e-30da9c3a5818.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
           }
         }
       },
       "block_order": [
-        "slide_kAX4Bf",
-        "slide_8QB4Kk"
+        "slide_c6GC3j",
+        "slide_PhmxEb",
+        "slide_dWMCjH",
+        "slide_gpUKmj",
+        "slide_UNUbxG"
       ],
-      "name": "t:sections.hero-image.presets.name",
+      "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
-        "background_color": "#FFFFFF",
-        "desktop_height": "adapt",
-        "mobile_height": "adapt",
-        "image_fit": "contain",
-        "image_position": "center",
-        "image_position_mobile": "center",
-        "overlay_opacity": 0,
-        "heading": "A softer place\nto land",
-        "heading_color": "#ffffff",
-        "heading_size": 5.6,
-        "heading_size_mobile": 2.8,
-        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
-        "text_color": "#ffffff",
-        "text_size": 1.8,
-        "text_size_mobile": 1.4,
-        "text_gap": 16,
-        "text_gap_mobile": 12,
-        "desktop_vertical": "middle",
-        "desktop_horizontal": "center",
-        "mobile_vertical": "middle",
-        "mobile_horizontal": "center",
-        "button_label": "",
-        "link": "",
-        "button_background": "#f5d400",
-        "button_text_color": "#171717",
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "anchor_id": ""
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_fjmnBr": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_aHLUMJ": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323___1_2_d01cb751-93c3-4e11-ada9-0136ef13c805.jpg",
+            "mobile_image": "shopify://shop_images/A_323_-12.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_BD7Bej": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323___1_6.jpg",
+            "mobile_image": "shopify://shop_images/A_323_-18.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "slide_cqbByB": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323___1_8_d4a82ff9-f1b6-49f9-a057-4c856ce018e6.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_aHLUMJ",
+        "slide_BD7Bej",
+        "slide_cqbByB"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_dUTX9h": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_ebJnDB": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323___1_4_9bec22e3-cb53-4526-b558-018650de29f2.jpg",
+            "mobile_image": "shopify://shop_images/A_323_-14.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_ebJnDB"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_XU4nRA": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_EzgBNM": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_323___1_3_d1292db8-ef2e-44ac-a638-106d33143c7e.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_EzgBNM"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
       }
     },
     "collapsible_content_QWr3Hx": {
@@ -861,13 +869,10 @@
     "sticky_add_to_cart_qmPgiz",
     "product_anchor_nav",
     "hero_image_ebGrpw",
-    "hero_image_KBQk8F",
-    "hero_image_qaRAE7",
-    "hero_image_xGhEVE",
-    "hero_image_XkpjBX",
-    "hero_image_XDXrRe",
-    "hero_image_9QtV4t",
-    "hero_image_zWKtMN",
+    "media_banner_slider_qMrhgD",
+    "media_banner_slider_fjmnBr",
+    "media_banner_slider_dUTX9h",
+    "media_banner_slider_XU4nRA",
     "collapsible_content_QWr3Hx",
     "collections_list_dbR3nV",
     "social-media"
