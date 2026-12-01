@@ -60,36 +60,36 @@
         "dropdown_information_kn4a3k": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "3-in-1 Flexibility",
+            "heading": "Stylish Pet Haven",
             "heading_tag": "h3",
-            "description": "<p>Switch up your lounging game with our 3-in-1 Folding Human Dog Bed! Seamlessly transform between a cozy Classic Bed, a laid-back Lounge Bed, and a chic Sofa. Perfect for naps, cuddling, reading, or gaming in any room. It’s the ultimate spot for comfort and versatility, fitting right into your living room, bedroom, or office<br/><br/></p>",
+            "description": "<p>Upgrade your pet's sleeping area with our chic pet mattress, available in multiple adorable patterns. It's a stylish home decor addition and a perfect gift for pet lovers or as a birthday treat for your cat or dog.<br/><br/></p>",
             "default_open": true
           }
         },
         "dropdown_information_kgUQkG": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Double the Bolster",
+            "heading": "Luxurious Support with Premium Materials",
             "heading_tag": "h3",
-            "description": "<p>Experience superior support with our convertible design. Unlike others, our bolster offers double-layered enhanced support in both Sofa and Lounge Bed modes. Plus, the high-quality plush fabric feels incredibly soft, making every moment on this bed pure bliss, like hugging a cloud<br/><br/></p>",
+            "description": "<p>Our pet mattress is made with a 2:1 blend of chopped foam and polyfill for optimal support and pain relief. With a cozy jacquard shaggy sherpa cover for extra comfort, this bed makes an ideal warm and safe resting place for your pet.</p>",
             "default_open": false
           }
         },
         "dropdown_information_fN8k8c": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Orthopedic Bliss for You and Your Pet",
+            "heading": "Easy-Care Removable & Washable Cover",
             "heading_tag": "h3",
-            "description": "<p>Get the rest you deserve with our Human Dog Bed’s high-density egg crate foam. This orthopedic wonder evenly distributes weight, relieving pressure on joints for both you and your furry buddy. It’s a must-have for comfort lovers, turning any lounging session into a rejuvenating retreat<br/><br/></p>",
+            "description": "<p>The removable, machine-washable cover is made of durable, soft polyester with a non-slip bottom, designed for convenience.<br/><br/></p>",
             "default_open": false
           }
         },
         "dropdown_information_wbgYrB": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Waterproof and Easy-to-Clean",
+            "heading": "Ultimate Comfort",
             "heading_tag": "h3",
-            "description": "<p>Spills and accidents are no problem with our waterproof cover. The durable, zippered cover keeps the foam fresh and protected. When it’s time for a clean, just remove the cover and toss it in the washing machine. Simple maintenance means more time to chill and less time worrying about messes<br/><br/></p>",
+            "description": "<p>Waterproof inner liner for spill and accident protection. Note: The outer cover isn't waterproof, but it's designed for easy cleaning and absolute comfort.</p>",
             "default_open": false
           }
         },
