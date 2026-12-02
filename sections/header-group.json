@@ -13,12 +13,11 @@
   "sections": {
     "announcement-bar": {
       "type": "announcement-bar",
-      "name": "Announcement bar",
       "blocks": {
         "announcement_PxRghF": {
           "type": "announcement",
           "settings": {
-            "text": "&nbsp;🎁 Black Friday Spend & Save • Discounts Apply Automatically at Checkout →&nbsp;",
+            "text": "&nbsp;🎁 Cyber Monday Spend & Save • Discounts Apply Automatically at Checkout →&nbsp;",
             "link": "shopify://collections/weekly-sale"
           }
         },
@@ -34,6 +33,7 @@
         "announcement_PxRghF",
         "announcement_promo"
       ],
+      "name": "Announcement bar",
       "settings": {
         "color_scheme": "scheme-5bea15e2-8fd4-46e4-a844-9419902e8b68",
         "height": 38,
