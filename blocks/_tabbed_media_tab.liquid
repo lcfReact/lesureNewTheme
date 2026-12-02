@@ -7,31 +7,25 @@
   endif
 
   assign slide_count = block.blocks.size
-  assign first_slide = block.blocks.first
-  assign first_desktop = first_slide.settings.image
-  assign first_mobile = first_slide.settings.mobile_image
-  if first_mobile == blank
-    assign first_mobile = first_desktop
-  endif
-  if first_desktop == blank
-    assign first_desktop = first_mobile
-  endif
 %}
 
-{% if first_desktop != blank %}
-  {% style %}
-    #{{ panel_id }} .tabbed-media__viewport {
-      aspect-ratio: {{ first_mobile.aspect_ratio | round: 4 }};
-    }
-
-    @media screen and (min-width: 750px) {
-      #{{ panel_id }} .tabbed-media__viewport {
-        aspect-ratio: {{ first_desktop.aspect_ratio | round: 4 }};
-      }
-    }
-  {% endstyle %}
-{% endif %}
-
+<div class="tabbed-media__entry">
+  <button
+    type="button"
+    class="tabbed-media__tab"
+    id="{{ tab_id }}"
+    role="tab"
+    aria-controls="{{ panel_id }}"
+    aria-selected="{% if is_active %}true{% else %}false{% endif %}"
+    tabindex="{% if is_active %}0{% else %}-1{% endif %}"
+    data-tab="{{ block.id }}"
+  >
+    {% if block.settings.title != blank %}
+      {{ block.settings.title }}
+    {% else %}
+      {{ 'general.tabbed_media.tab' | t }}
+    {% endif %}
+  </button>
 <div
   id="{{ panel_id }}"
   class="tabbed-media__panel"
@@ -77,6 +71,7 @@
       {% render 'icon-btn-arrow' %}
     </button>
   </div>
+</div>
 </div>
 
 {% schema %}

@@ -5316,7 +5316,8 @@
           "name": "Image",
           "settings": {
             "image": {
-              "label": "Image"
+              "label": "Image",
+              "info": "Use 1540 × 545 pixels. The frame keeps this size."
             },
             "mobile_image": {
               "label": "Mobile image",

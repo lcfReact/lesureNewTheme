@@ -12,27 +12,7 @@
 <tabbed-media class="tabbed-media color-{{ section.settings.color_scheme }} background section-{{ section.id }}-padding">
   <div class="container">
     {% if section.blocks.size > 0 %}
-      <div class="tabbed-media__tabs" role="tablist" aria-orientation="horizontal">
-        {% for block in section.blocks %}
-          <button
-            type="button"
-            class="tabbed-media__tab"
-            id="TabbedMediaTab-{{ section.id }}-{{ block.id }}"
-            role="tab"
-            aria-controls="TabbedMediaPanel-{{ section.id }}-{{ block.id }}"
-            aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
-            tabindex="{% if forloop.first %}0{% else %}-1{% endif %}"
-            data-tab="{{ block.id }}"
-          >
-            {% if block.settings.title != blank %}
-              {{ block.settings.title }}
-            {% else %}
-              {{ 'general.tabbed_media.tab' | t }}
-            {% endif %}
-          </button>
-        {% endfor %}
-      </div>
-      <div class="tabbed-media__panels">
+      <div class="tabbed-media__layout">
         {% content_for 'blocks' %}
       </div>
     {% endif %}
@@ -44,26 +24,23 @@
     display: block;
   }
 
-  .tabbed-media__tabs {
+  .tabbed-media__layout {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     justify-content: safe center;
-    gap: 3.2rem;
-    margin: 0 0 2rem;
-    padding: 0 0.4rem;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
+    column-gap: 3.2rem;
   }
 
-  .tabbed-media__tabs::-webkit-scrollbar {
-    display: none;
+  .tabbed-media__layout > *,
+  .tabbed-media__entry {
+    display: contents;
   }
 
   .tabbed-media__tab {
+    order: 1;
     flex: 0 0 auto;
-    margin: 0;
+    margin: 0 0 2rem;
     padding: 0 0 0.6rem;
     border: 0;
     border-bottom: 0.3rem solid transparent;
@@ -89,17 +66,25 @@
     outline-offset: 0.3rem;
   }
 
+  .tabbed-media__panel {
+    order: 2;
+    flex: 1 0 100%;
+    width: 100%;
+  }
+
   .tabbed-media__panel[hidden] {
-    display: none;
+    display: none !important;
   }
 
   .tabbed-media__stage {
     position: relative;
+    width: min(100%, 1540px);
+    margin-inline: auto;
   }
 
   .tabbed-media__viewport {
     overflow: hidden;
-    aspect-ratio: 1.6;
+    aspect-ratio: 1540 / 545;
     background: rgb(var(--color-background));
     touch-action: pan-y;
   }
@@ -128,7 +113,7 @@
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
   }
 
@@ -174,12 +159,12 @@
   }
 
   @media screen and (min-width: 750px) {
-    .tabbed-media__tabs {
-      gap: 4.8rem;
-      margin-bottom: 2.4rem;
+    .tabbed-media__layout {
+      column-gap: 4.8rem;
     }
 
     .tabbed-media__tab {
+      margin-bottom: 2.4rem;
       font-size: 1.8rem;
     }
 
@@ -233,28 +218,44 @@
         if (this.mediaQuery && this.onBreakpoint) {
           this.mediaQuery.removeEventListener('change', this.onBreakpoint);
         }
+
+        if (this.observer) this.observer.disconnect();
       }
 
       init() {
-        this.tabs = Array.from(this.querySelectorAll('[data-tab]'));
-        this.panels = Array.from(this.querySelectorAll('[data-panel]'));
-        this.tablist = this.querySelector('[role="tablist"]');
+        this.tablist = this.querySelector('.tabbed-media__layout');
         this.onTabClick = (event) => {
-          const tab = event.currentTarget;
-          if (tab.getAttribute('aria-selected') === 'true') return;
-          this.selectTab(tab, { reset: true, preserveScroll: true });
+          const tab = event.target.closest('[data-tab]');
+          if (!tab || !this.contains(tab)) return;
+          this.refreshNodes();
+          const current = this.tabs.find((item) => item.dataset.tab === tab.dataset.tab);
+          if (!current || current.getAttribute('aria-selected') === 'true') return;
+          this.selectTab(current, { reset: true, preserveScroll: true });
         };
-        this.onTabKeydown = (event) => this.handleTabKeydown(event);
-        this.tabs.forEach((tab) => {
-          tab.addEventListener('click', this.onTabClick);
-          tab.addEventListener('keydown', this.onTabKeydown);
-        });
-        this.panels.forEach((panel) => this.setupPanel(panel));
+        this.onTabKeydown = (event) => {
+          const tab = event.target.closest('[data-tab]');
+          if (!tab || !this.contains(tab)) return;
+          this.refreshNodes();
+          this.handleTabKeydown(event, tab);
+        };
+        this.addEventListener('click', this.onTabClick);
+        this.addEventListener('keydown', this.onTabKeydown);
+        this.refreshNodes();
+        this.observer = new MutationObserver(() => this.refreshNodes());
+        this.observer.observe(this, { childList: true, subtree: true });
         this.onBlockSelect = (event) => this.handleBlockSelect(event);
         this.onBreakpoint = () => this.refreshActiveFrame();
         this.mediaQuery = window.matchMedia('(max-width: 749px)');
         const current = this.tabs.find((tab) => tab.getAttribute('aria-selected') === 'true');
         if (current) this.selectTab(current, { reset: false });
+      }
+
+      refreshNodes() {
+        this.tabs = Array.from(this.querySelectorAll('[data-tab]'));
+        this.panels = Array.from(this.querySelectorAll('[data-panel]'));
+        this.panels.forEach((panel) => {
+          if (!panel._state) this.setupPanel(panel);
+        });
       }
 
       setupPanel(panel) {
@@ -332,10 +333,10 @@
         stage.addEventListener('touchcancel', finish);
       }
 
-      handleTabKeydown(event) {
+      handleTabKeydown(event, tab) {
         const keys = ['ArrowRight', 'ArrowLeft', 'Home', 'End'];
         if (!keys.includes(event.key) || this.tabs.length === 0) return;
-        const current = this.tabs.indexOf(event.currentTarget);
+        const current = this.tabs.indexOf(tab);
         let next = current;
 
         if (event.key === 'ArrowRight') next = (current + 1) % this.tabs.length;
@@ -350,6 +351,7 @@
 
       handleBlockSelect(event) {
         if (!this.contains(event.target)) return;
+        this.refreshNodes();
         const panel = event.target.closest('[data-panel]');
         if (!panel) return;
         const tab = this.tabs.find((item) => item.dataset.tab === panel.dataset.tabId);
@@ -438,13 +440,8 @@
 
       updateFrame(panel) {
         const state = panel._state;
-        const slide = state.slides[state.index];
-        if (!slide || !state.viewport) return;
-        const mobile = this.mediaQuery ? this.mediaQuery.matches : window.matchMedia('(max-width: 749px)').matches;
-        const mobileRatio = slide.style.getPropertyValue('--ratio-mobile').trim();
-        const desktopRatio = slide.style.getPropertyValue('--ratio-desktop').trim();
-        const ratio = mobile ? mobileRatio || desktopRatio : desktopRatio || mobileRatio;
-        if (ratio) state.viewport.style.aspectRatio = ratio;
+        if (!state || !state.viewport) return;
+        state.viewport.style.aspectRatio = '1540 / 545';
       }
 
       refreshActiveFrame() {

@@ -5316,7 +5316,8 @@
           "name": "图片",
           "settings": {
             "image": {
-              "label": "图片"
+              "label": "图片",
+              "info": "请使用 1540 × 545 像素。展示区域会保持这个尺寸。"
             },
             "mobile_image": {
               "label": "移动端图片",
