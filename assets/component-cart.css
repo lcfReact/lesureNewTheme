@@ -445,3 +445,102 @@ cart-items:first-child {
   margin-top: 1.2rem;
   color: rgba(var(--color-error));
 }
+.main-cart .cart-discount-progress {
+  margin: 0 0 24px;
+  padding: 16px 18px 12px;
+  border-radius: 12px;
+  background: #6a44ce;
+  color: #fff;
+}
+.main-cart .cart-discount-progress__message {
+  margin: 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.main-cart .cart-discount-progress__message.is-unlocked {
+  color: #ffd73c;
+}
+.main-cart .cart-discount-progress__scale {
+  position: relative;
+  margin-top: 12px;
+  padding-bottom: 36px;
+}
+.main-cart .cart-discount-progress__track {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+}
+.main-cart .cart-discount-progress__fill {
+  display: block;
+  width: var(--progress);
+  max-width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: #ffd73c;
+}
+.main-cart .cart-discount-progress__tiers {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.main-cart .cart-discount-progress__tier {
+  position: absolute;
+  top: 0;
+  left: var(--tier-position);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: max-content;
+  max-width: 80px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transform: translateX(-50%);
+  text-align: center;
+}
+.main-cart .cart-discount-progress__tier.is-end {
+  align-items: flex-end;
+  transform: translateX(-100%);
+  text-align: right;
+}
+.main-cart .cart-discount-progress__marker {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  margin-top: -5px;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  background: #6a44ce;
+  color: #6a44ce;
+}
+.main-cart .cart-discount-progress__tier.is-reached .cart-discount-progress__marker {
+  border-color: #ffd73c;
+  background: #ffd73c;
+}
+.main-cart .cart-discount-progress__threshold,
+.main-cart .cart-discount-progress__amount {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.main-cart .cart-discount-progress__threshold {
+  margin-top: 7px;
+  color: #fff;
+}
+.main-cart .cart-discount-progress__amount {
+  color: rgba(255, 255, 255, 0.72);
+}
+.main-cart .cart-discount-progress__tier.is-reached .cart-discount-progress__amount {
+  color: #ffd73c;
+}

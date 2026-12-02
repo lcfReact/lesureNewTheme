@@ -9,10 +9,11 @@
  */
 {
   "type": "header",
-  "name": "t:sections.header.settings.header-group.label",
+  "name": "Header",
   "sections": {
     "announcement-bar": {
       "type": "announcement-bar",
+      "name": "Announcement bar",
       "blocks": {
         "announcement_PxRghF": {
           "type": "announcement",
@@ -54,6 +55,7 @@
     },
     "header": {
       "type": "header",
+      "name": "Header",
       "settings": {
         "color_scheme": "scheme-652738e3-68fe-40cb-9a16-cda6bb5e2cc7",
         "background_image": "shopify://shop_images/b20278468cb5d4bc2dd1eaff3d843edd.png",
@@ -117,7 +119,7 @@
       "block_order": [
         "mega_menu_item_jawMGq"
       ],
-      "name": "t:sections.mega-menu.name",
+      "name": "Mega menu",
       "settings": {
         "color_scheme": "",
         "mega_menu_trigger": "Home",

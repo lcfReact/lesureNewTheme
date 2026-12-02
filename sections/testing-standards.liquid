@@ -1,0 +1,506 @@
+<testing-standards-tabs class="testing-standards" id="TestingStandards-{{ section.id }}">
+  <div class="testing-standards__inner page-width">
+    {%- if section.settings.title != blank -%}
+      <h2 class="testing-standards__title">{{ section.settings.title | escape }}</h2>
+    {%- endif -%}
+
+    <div class="testing-standards__tablist" role="tablist" aria-label="{{ section.settings.title | escape }}" data-testing-tablist></div>
+
+    <div class="testing-standards__viewport" data-testing-viewport>
+      {% content_for 'blocks' %}
+    </div>
+  </div>
+</testing-standards-tabs>
+
+{% stylesheet %}
+  .testing-standards {
+    background: #f6f6f6;
+    color: #1c1c1c;
+    padding: 3.6rem 0 4rem;
+  }
+
+  .testing-standards__title {
+    margin: 0 0 2.4rem;
+    text-align: center;
+    font-size: 2.8rem;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .testing-standards__tablist {
+    display: none;
+  }
+
+  .testing-standards__viewport {
+    display: flex;
+    gap: 1.2rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .testing-standards__viewport::-webkit-scrollbar {
+    display: none;
+  }
+
+  .testing-standards__viewport > .shopify-block {
+    flex: 0 0 88%;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  .testing-standards__viewport::after {
+    content: '';
+    flex: 0 0 calc(12% - 1.2rem);
+  }
+
+  .testing-standards__slide {
+    width: 100%;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.4rem;
+    box-sizing: border-box;
+    padding: 1.6rem 1.4rem 2rem;
+    overflow: hidden;
+    border: 0.1rem solid #e6e6e6;
+    border-radius: 1.6rem;
+    background: #fff;
+  }
+
+  .testing-standards__tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    max-width: 100%;
+    margin: 0;
+    padding: 0.7rem 1.6rem 0.7rem 0.7rem;
+    border: 0;
+    border-radius: 999px;
+    background: #f5c518;
+    color: #1a1a1a;
+    font: inherit;
+    font-size: 1.4rem;
+    font-weight: 650;
+    line-height: 1.2;
+    text-align: left;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .testing-standards__tab.is-selected,
+  .testing-standards:not(.is-ready) .testing-standards__slide:first-child > .testing-standards__tab {
+    background: #6c4dff;
+    color: #fff;
+  }
+
+  .testing-standards__check {
+    display: inline-flex;
+    flex: 0 0 auto;
+    width: 2rem;
+    height: 2rem;
+    color: #1a1a1a;
+  }
+
+  .testing-standards__tab.is-selected .testing-standards__check,
+  .testing-standards:not(.is-ready) .testing-standards__slide:first-child > .testing-standards__tab .testing-standards__check,
+  .testing-standards:not(.is-ready) .testing-standards__tablist .testing-standards__tab:first-child .testing-standards__check {
+    color: #6c4dff;
+  }
+
+  .testing-standards__check svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .testing-standards__tab-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .testing-standards__panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    width: 100%;
+  }
+
+  .testing-standards__media {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--border-radius-block);
+    background: transparent;
+  }
+
+  .testing-standards__media img,
+  .testing-standards__placeholder {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: var(--border-radius-block);
+  }
+
+  .testing-standards__copy {
+    width: 100%;
+  }
+
+  .testing-standards__item {
+    text-align: center;
+  }
+
+  .testing-standards__copy > .shopify-block + .shopify-block .testing-standards__item,
+  .testing-standards__item + .testing-standards__item {
+    margin-top: 1.4rem;
+    padding-top: 1.4rem;
+    border-top: 0.1rem solid #e6e6e6;
+  }
+
+  .testing-standards__item-heading {
+    margin: 0;
+    font-size: 1.6rem;
+    line-height: 1.3;
+    font-weight: 700;
+  }
+
+  .testing-standards__item-text {
+    margin: 0.6rem 0 0;
+    color: #6b6b6b;
+    font-size: 1.4rem;
+    line-height: 1.45;
+  }
+
+  .testing-standards__tab:focus-visible {
+    outline: 0.2rem solid #1a1a1a;
+    outline-offset: 0.2rem;
+  }
+
+  @media screen and (min-width: 990px) {
+    .testing-standards {
+      padding: 5.6rem 0 6.4rem;
+    }
+
+    .testing-standards__title {
+      margin-bottom: 2.8rem;
+      font-size: 4rem;
+    }
+
+    .testing-standards__tablist:not(:empty) {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.6rem;
+      margin-bottom: 2.4rem;
+    }
+
+    .testing-standards__tablist .testing-standards__tab {
+      font-size: 1.6rem;
+      padding: 0.9rem 2rem 0.9rem 0.9rem;
+    }
+
+    .testing-standards__viewport {
+      display: block;
+      overflow: visible;
+      scroll-snap-type: none;
+    }
+
+    .testing-standards__viewport::after {
+      content: none;
+    }
+
+    .testing-standards__slide {
+      display: none;
+      width: auto;
+      padding: 0;
+      border: 0;
+      background: transparent;
+    }
+
+    .testing-standards__slide.is-active,
+    .testing-standards:not(.is-ready) .testing-standards__slide:first-child {
+      display: block;
+    }
+
+    .testing-standards__slide > .testing-standards__tab {
+      display: none;
+    }
+
+    .testing-standards__panel {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: 2.4rem;
+      align-items: center;
+      padding: 2.8rem;
+      overflow: hidden;
+      border: 0.1rem solid #e6e6e6;
+      border-radius: 1.6rem;
+      background: #fff;
+    }
+
+    .testing-standards__copy {
+      order: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .testing-standards__media {
+      order: 2;
+      align-self: center;
+      width: 100%;
+      height: auto;
+      margin: 0;
+      background: transparent;
+    }
+
+    .testing-standards__item-heading {
+      font-size: 1.8rem;
+    }
+
+    .testing-standards__item-text {
+      font-size: 1.5rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .testing-standards__viewport {
+      scroll-behavior: auto;
+    }
+  }
+{% endstylesheet %}
+
+{% javascript %}
+  if (!customElements.get('testing-standards-tabs')) {
+    customElements.define('testing-standards-tabs', class TestingStandardsTabs extends HTMLElement {
+      connectedCallback() {
+        this.viewport = this.querySelector('[data-testing-viewport]');
+        this.tablist = this.querySelector('[data-testing-tablist]');
+        this.slides = [...this.querySelectorAll('[data-testing-slide]')];
+        this.desktopQuery = window.matchMedia('(min-width: 990px)');
+        const baseId = this.id || 'TestingStandards';
+        this.slides.forEach((slide, index) => {
+          slide.dataset.index = String(index);
+          slide.id = `${baseId}-slide-${index}`;
+          const tab = slide.querySelector('[data-testing-tab]');
+          if (!tab) return;
+          tab.dataset.index = String(index);
+          tab.setAttribute('aria-controls', slide.id);
+          if (!this.tablist) return;
+          const desktopTab = tab.cloneNode(true);
+          desktopTab.removeAttribute('id');
+          this.tablist.appendChild(desktopTab);
+        });
+        this.tabs = [...this.querySelectorAll('[data-testing-tab]')];
+        this.index = 0;
+        this.onTabClick = this.onTabClick.bind(this);
+        this.onScroll = this.onScroll.bind(this);
+        this.onKeydown = this.onKeydown.bind(this);
+        this.onBlockSelect = this.onBlockSelect.bind(this);
+        this.tabs.forEach((tab) => tab.addEventListener('click', this.onTabClick));
+        this.viewport.addEventListener('scroll', this.onScroll, { passive: true });
+        this.addEventListener('keydown', this.onKeydown);
+        document.addEventListener('shopify:block:select', this.onBlockSelect);
+        this.classList.add('is-ready');
+        this.setActive(0, false);
+      }
+
+      disconnectedCallback() {
+        this.tabs.forEach((tab) => tab.removeEventListener('click', this.onTabClick));
+        this.viewport.removeEventListener('scroll', this.onScroll);
+        this.removeEventListener('keydown', this.onKeydown);
+        document.removeEventListener('shopify:block:select', this.onBlockSelect);
+      }
+
+      onTabClick(event) {
+        const index = Number(event.currentTarget.dataset.index);
+        if (Number.isNaN(index)) return;
+        this.setActive(index, !this.desktopQuery.matches);
+      }
+
+      onKeydown(event) {
+        if (!this.desktopQuery.matches) return;
+        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+        if (!event.target.closest('[data-testing-tab]')) return;
+        event.preventDefault();
+        const direction = event.key === 'ArrowRight' ? 1 : -1;
+        const next = (this.index + direction + this.slides.length) % this.slides.length;
+        this.setActive(next, false);
+        const tab = this.querySelector(`.testing-standards__tablist [data-index="${next}"]`);
+        if (tab) tab.focus();
+      }
+
+      onScroll() {
+        if (this.desktopQuery.matches || this.scrollLock) return;
+        const viewLeft = this.viewport.getBoundingClientRect().left;
+        let index = 0;
+        let best = Infinity;
+        this.slides.forEach((slide, slideIndex) => {
+          const distance = Math.abs(slide.getBoundingClientRect().left - viewLeft);
+          if (distance < best) {
+            best = distance;
+            index = slideIndex;
+          }
+        });
+        if (index !== this.index) this.setActive(index, false);
+      }
+
+      onBlockSelect(event) {
+        const slide = event.target.closest('[data-testing-slide]');
+        if (!slide || !this.contains(slide)) return;
+        this.setActive(Number(slide.dataset.index), !this.desktopQuery.matches);
+      }
+
+      setActive(index, shouldScroll) {
+        if (!this.slides.length) return;
+        this.index = index;
+        this.slides.forEach((slide, slideIndex) => {
+          slide.classList.toggle('is-active', slideIndex === index);
+        });
+        this.tabs.forEach((tab) => {
+          const selected = Number(tab.dataset.index) === index;
+          tab.classList.toggle('is-selected', selected);
+          tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+        });
+        if (!shouldScroll) return;
+        const slide = this.slides[index];
+        this.scrollLock = true;
+        const left = slide.getBoundingClientRect().left - this.viewport.getBoundingClientRect().left + this.viewport.scrollLeft;
+        this.viewport.scrollTo({
+          left,
+          behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+        });
+        window.setTimeout(() => {
+          this.scrollLock = false;
+        }, 450);
+      }
+    });
+  }
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "t:sections.testing-standards.name",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "t:sections.testing-standards.settings.title.label",
+      "default": "How We Achieve"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "testing-standard-group"
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.testing-standards.name",
+      "blocks": [
+        {
+          "type": "testing-standard-group",
+          "settings": {
+            "tab_label": "Quantifiable Pressure Relief"
+          },
+          "blocks": [
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "ASTM D3574",
+                "text": "Foam density, IFD, CFD, rebound, and compression performance."
+              }
+            },
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Pressure Mapping Test",
+                "text": "Peak pressure, average pressure, pressure distribution, and contact area."
+              }
+            },
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "System-Level Load Testing",
+                "text": "Peak pressure, average pressure, pressure distribution, and contact area."
+              }
+            }
+          ]
+        },
+        {
+          "type": "testing-standard-group",
+          "settings": {
+            "tab_label": "Traceable Material Safety"
+          },
+          "blocks": [
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "CertiPUR-US",
+                "text": "Foam is certified for content, emissions, and durability."
+              }
+            },
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Material Traceability",
+                "text": "Certified foam can be traced to its source and production batch."
+              }
+            },
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Restricted Substance Screen",
+                "text": "Materials are screened against restricted substance standards."
+              }
+            }
+          ]
+        },
+        {
+          "type": "testing-standard-group",
+          "settings": {
+            "tab_label": "Verifiable Quality Control"
+          },
+          "blocks": [
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Finished Product Inspection",
+                "text": "Each batch is checked for construction, fill, and finishing before it ships."
+              }
+            },
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Durability Check",
+                "text": "Seams, covers, and load-bearing parts are tested for repeated use."
+              }
+            },
+            {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Consistency Review",
+                "text": "Samples are compared with the approved specification."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+

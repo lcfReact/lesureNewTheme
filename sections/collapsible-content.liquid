@@ -32,8 +32,13 @@
     overflow: hidden;
   }
 
+  .collapsible-content__panel {
+    background: #ebe3ff;
+    padding: 3.2rem 2.4rem 2rem;
+  }
+
   .collapsible-content__header {
-    max-width: 67.6rem;
+    max-width: none;
     width: 100%;
   }
 
@@ -43,6 +48,8 @@
   }
 
   .collapsible-content__header--center .collapsible-content__heading,
+  .collapsible-content__header--left .collapsible-content__heading,
+  .collapsible-content__header--right .collapsible-content__heading,
   .collapsible-content__header--center .collapsible-content__description {
     text-align: center;
   }
@@ -51,7 +58,6 @@
     margin-right: auto;
   }
 
-  .collapsible-content__header--left .collapsible-content__heading,
   .collapsible-content__header--left .collapsible-content__description {
     text-align: left;
   }
@@ -60,14 +66,13 @@
     margin-left: auto;
   }
 
-  .collapsible-content__header--right .collapsible-content__heading,
   .collapsible-content__header--right .collapsible-content__description {
     text-align: right;
   }
 
   .collapsible-content__content {
-    margin-top: 4rem;
-    max-width: 91rem;
+    margin-top: 2rem;
+    max-width: none;
     width: 100%;
   }
 
@@ -91,7 +96,7 @@
 
   .collapsible-content__item {
     overflow: hidden;
-    padding: 2.2rem 0;
+    padding: 1.4rem 0;
   }
 
   .collapsible-content__toggle {
@@ -119,10 +124,10 @@
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    width: 3.2rem;
-    height: 3.2rem;
-    border-radius: 50%;
+    width: 1.6rem;
+    height: 1.6rem;
     position: relative;
+    color: #171717;
   }
 
   .collapsible-content__answer {
@@ -170,6 +175,7 @@
   {% endif %}
 >
   <div class="container">
+    <div class="collapsible-content__panel">
     {%- if section.settings.heading != blank -%}
       <div class="collapsible-content__header collapsible-content__header--{{ section.settings.content_align }}">
         {%- if section.settings.heading != blank -%}
@@ -217,7 +223,11 @@
                   </p>
                 {%- endif -%}
               </div>
-              <div class="collapsible-content__icon"></div>
+              <span class="collapsible-content__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3 6L8 11L13 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
             </button>
 
             {%- if block.settings.answer != blank -%}
@@ -233,6 +243,7 @@
           </div>
         {%- endfor -%}
       </div>
+    </div>
     </div>
   </div>
 </div>

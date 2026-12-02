@@ -1569,6 +1569,143 @@
         "id": "cart_progress_color",
         "label": "t:settings_schema.cart.settings.cart_progress_color.label",
         "default": "#6B4CFF"
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.cart.settings.discount_progress.header"
+      },
+      {
+        "type": "paragraph",
+        "content": "t:settings_schema.cart.settings.discount_progress.paragraph"
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_discount_progress_enabled",
+        "label": "t:settings_schema.cart.settings.discount_progress.enabled.label",
+        "default": true
+      },
+      {
+        "type": "select",
+        "id": "cart_discount_eligibility",
+        "label": "t:settings_schema.cart.settings.discount_progress.eligibility.label",
+        "info": "t:settings_schema.cart.settings.discount_progress.eligibility.info",
+        "options": [
+          {
+            "value": "all",
+            "label": "t:settings_schema.cart.settings.discount_progress.eligibility.options.all"
+          },
+          {
+            "value": "collection",
+            "label": "t:settings_schema.cart.settings.discount_progress.eligibility.options.collection"
+          },
+          {
+            "value": "tag",
+            "label": "t:settings_schema.cart.settings.discount_progress.eligibility.options.tag"
+          }
+        ],
+        "default": "all"
+      },
+      {
+        "type": "collection",
+        "id": "cart_discount_collection",
+        "label": "t:settings_schema.cart.settings.discount_progress.collection.label",
+        "info": "t:settings_schema.cart.settings.discount_progress.collection.info"
+      },
+      {
+        "type": "text",
+        "id": "cart_discount_tag",
+        "label": "t:settings_schema.cart.settings.discount_progress.tag.label",
+        "info": "t:settings_schema.cart.settings.discount_progress.tag.info"
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_discount_exclude_gift_cards",
+        "label": "t:settings_schema.cart.settings.discount_progress.exclude_gift_cards.label",
+        "info": "t:settings_schema.cart.settings.discount_progress.exclude_gift_cards.info",
+        "default": true
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.cart.settings.discount_progress.tiers_header"
+      },
+      {
+        "type": "number",
+        "id": "cart_discount_tier_1_threshold",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_1.threshold",
+        "default": 150
+      },
+      {
+        "type": "number",
+        "id": "cart_discount_tier_1_amount",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_1.amount",
+        "default": 15
+      },
+      {
+        "type": "text",
+        "id": "cart_discount_tier_1_title",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_1.title",
+        "info": "t:settings_schema.cart.settings.discount_progress.tier_title_info"
+      },
+      {
+        "type": "number",
+        "id": "cart_discount_tier_2_threshold",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_2.threshold",
+        "default": 300
+      },
+      {
+        "type": "number",
+        "id": "cart_discount_tier_2_amount",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_2.amount",
+        "default": 60
+      },
+      {
+        "type": "text",
+        "id": "cart_discount_tier_2_title",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_2.title",
+        "info": "t:settings_schema.cart.settings.discount_progress.tier_title_info"
+      },
+      {
+        "type": "number",
+        "id": "cart_discount_tier_3_threshold",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_3.threshold",
+        "default": 600
+      },
+      {
+        "type": "number",
+        "id": "cart_discount_tier_3_amount",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_3.amount",
+        "default": 180
+      },
+      {
+        "type": "text",
+        "id": "cart_discount_tier_3_title",
+        "label": "t:settings_schema.cart.settings.discount_progress.tier_3.title",
+        "info": "t:settings_schema.cart.settings.discount_progress.tier_title_info"
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.cart.settings.discount_progress.copy_header"
+      },
+      {
+        "type": "text",
+        "id": "cart_discount_progress_message",
+        "label": "t:settings_schema.cart.settings.discount_progress.progress_message.label",
+        "info": "t:settings_schema.cart.settings.discount_progress.progress_message.info",
+        "default": "Spend {{ remaining }} more to save {{ discount }}"
+      },
+      {
+        "type": "text",
+        "id": "cart_discount_unlocked_message",
+        "label": "t:settings_schema.cart.settings.discount_progress.unlocked_message.label",
+        "info": "t:settings_schema.cart.settings.discount_progress.unlocked_message.info",
+        "default": "{{ discount }} off unlocked"
+      },
+      {
+        "type": "text",
+        "id": "cart_discount_unapplied_message",
+        "label": "t:settings_schema.cart.settings.discount_progress.unapplied_message.label",
+        "info": "t:settings_schema.cart.settings.discount_progress.unapplied_message.info",
+        "default": "Highest tier reached. This discount is not applied yet"
       }
     ]
   },
@@ -1814,6 +1951,29 @@
         "default": false,
         "label": "t:settings_schema.advanced.settings.links_blank.label",
         "info": "t:settings_schema.advanced.settings.links_blank.info"
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.floating_gif.name",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "floating_gif_enabled",
+        "default": true,
+        "label": "t:settings_schema.floating_gif.settings.floating_gif_enabled.label"
+      },
+      {
+        "type": "image_picker",
+        "id": "floating_gif_image",
+        "label": "t:settings_schema.floating_gif.settings.floating_gif_image.label",
+        "info": "t:settings_schema.floating_gif.settings.floating_gif_image.info"
+      },
+      {
+        "type": "url",
+        "id": "floating_gif_link",
+        "label": "t:settings_schema.floating_gif.settings.floating_gif_link.label",
+        "info": "t:settings_schema.floating_gif.settings.floating_gif_link.info"
       }
     ]
   }

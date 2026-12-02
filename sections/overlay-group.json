@@ -1,9 +1,10 @@
 {
   "type": "custom.overlay",
-  "name": "t:sections.overlay-group.name",
+  "name": "Overlay",
   "sections": {
     "back_to_top": {
       "type": "back-to-top",
+      "name": "Back to top",
       "settings": {
         "enabled": true
       }

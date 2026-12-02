@@ -1,0 +1,110 @@
+{% liquid
+  assign panel_id = 'TabbedMediaPanel-' | append: section.id | append: '-' | append: block.id
+  assign tab_id = 'TabbedMediaTab-' | append: section.id | append: '-' | append: block.id
+  assign is_active = false
+  if section.blocks.first.id == block.id
+    assign is_active = true
+  endif
+
+  assign slide_count = block.blocks.size
+  assign first_slide = block.blocks.first
+  assign first_desktop = first_slide.settings.image
+  assign first_mobile = first_slide.settings.mobile_image
+  if first_mobile == blank
+    assign first_mobile = first_desktop
+  endif
+  if first_desktop == blank
+    assign first_desktop = first_mobile
+  endif
+%}
+
+{% if first_desktop != blank %}
+  {% style %}
+    #{{ panel_id }} .tabbed-media__viewport {
+      aspect-ratio: {{ first_mobile.aspect_ratio | round: 4 }};
+    }
+
+    @media screen and (min-width: 750px) {
+      #{{ panel_id }} .tabbed-media__viewport {
+        aspect-ratio: {{ first_desktop.aspect_ratio | round: 4 }};
+      }
+    }
+  {% endstyle %}
+{% endif %}
+
+<div
+  id="{{ panel_id }}"
+  class="tabbed-media__panel"
+  role="tabpanel"
+  aria-labelledby="{{ tab_id }}"
+  data-panel
+  data-tab-id="{{ block.id }}"
+  {% unless is_active %}
+    hidden
+  {% endunless %}
+  {{ block.shopify_attributes }}
+>
+  <div class="tabbed-media__stage">
+    <div class="tabbed-media__viewport" data-viewport>
+      <div class="tabbed-media__track" data-track>
+        {% if slide_count > 0 %}
+          {% content_for 'blocks' %}
+        {% else %}
+          <div class="tabbed-media__slide" data-slide>
+            {{ 'image' | placeholder_svg_tag: 'tabbed-media__image tabbed-media__placeholder' }}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+    <button
+      type="button"
+      class="tabbed-media__arrow tabbed-media__arrow--prev"
+      data-prev
+      aria-label="{{ 'general.slider.previous_slide' | t }}"
+      hidden
+    >
+      {% render 'icon-btn-arrow' %}
+    </button>
+    <button
+      type="button"
+      class="tabbed-media__arrow tabbed-media__arrow--next"
+      data-next
+      aria-label="{{ 'general.slider.next_slide' | t }}"
+      {% if slide_count <= 1 %}
+        hidden
+      {% endif %}
+    >
+      {% render 'icon-btn-arrow' %}
+    </button>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "t:sections.tabbed-media.blocks.tab.name",
+  "tag": null,
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "t:sections.tabbed-media.blocks.tab.settings.title.label",
+      "default": "t:sections.tabbed-media.blocks.tab.settings.title.default"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "_tabbed_media_slide"
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.tabbed-media.blocks.tab.name",
+      "blocks": [
+        {
+          "type": "_tabbed_media_slide"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

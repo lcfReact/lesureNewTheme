@@ -46,7 +46,7 @@
     "card_color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
     "badge_sale_type": "percentage",
     "quickview_button_style": "secondary",
-    "show_shipping": true,
+    "show_shipping": false,
     "cart_upsell_products": [
       "lesure-orthopedic-dog-stairs",
       "high-back-pet-sofa",

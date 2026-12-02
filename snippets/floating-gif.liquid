@@ -1,0 +1,124 @@
+{% if settings.floating_gif_enabled and settings.floating_gif_image != blank %}
+  {% unless request.design_mode %}
+    <script>
+      try {
+        if (sessionStorage.getItem('lesure-floating-gif-closed') === '1') {
+          document.documentElement.classList.add('floating-gif-closed');
+        }
+      } catch (error) {}
+    </script>
+  {% endunless %}
+
+  {% assign floating_gif = settings.floating_gif_image %}
+
+  <style>
+    html.floating-gif-closed .floating-gif {
+      display: none !important;
+    }
+
+    .floating-gif {
+      position: fixed;
+      z-index: 900;
+      top: 50%;
+      right: 12px;
+      width: 120px;
+      transform: translateY(-50%);
+      line-height: 0;
+      pointer-events: auto;
+    }
+
+    .floating-gif__link {
+      display: block;
+      line-height: 0;
+    }
+
+    .floating-gif__image {
+      display: block;
+      width: 120px;
+      height: auto;
+      max-height: 36vh;
+      object-fit: contain;
+    }
+
+    .floating-gif__close {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: #fff;
+      color: #171717;
+      box-shadow: 0 0 0 1px rgba(23, 23, 23, 0.12);
+      font-size: 16px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    @media screen and (max-width: 749px) {
+      .floating-gif {
+        right: 8px;
+        width: 72px;
+      }
+
+      .floating-gif__image {
+        width: 72px;
+        max-height: 18vh;
+      }
+    }
+  </style>
+
+  <div
+    class="floating-gif"
+    data-floating-gif
+    style="position:fixed;z-index:900;top:50%;right:12px;width:120px;transform:translateY(-50%);line-height:0;"
+  >
+    {% if settings.floating_gif_link != blank %}
+      <a class="floating-gif__link" href="{{ settings.floating_gif_link }}">
+    {% endif %}
+    <img
+      class="floating-gif__image"
+      src="{{ floating_gif | image_url: width: 800 }}"
+      alt="{{ floating_gif.alt }}"
+      width="120"
+      height="{{ floating_gif.height | default: 120 }}"
+      loading="eager"
+      style="display:block;width:120px;height:auto;"
+    >
+    {% if settings.floating_gif_link != blank %}
+      </a>
+    {% endif %}
+    <button
+      class="floating-gif__close"
+      type="button"
+      data-floating-gif-close
+      aria-label="{{ 'accessibility.close' | t }}"
+    >
+      <span aria-hidden="true">&times;</span>
+    </button>
+  </div>
+
+  <script>
+    (() => {
+      const floatingGif = document.querySelector('[data-floating-gif]');
+      if (!floatingGif || floatingGif.dataset.bound === 'true') return;
+      floatingGif.dataset.bound = 'true';
+      const closeButton = floatingGif.querySelector('[data-floating-gif-close]');
+      if (!closeButton) return;
+      closeButton.addEventListener('click', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        try {
+          sessionStorage.setItem('lesure-floating-gif-closed', '1');
+        } catch (error) {}
+        document.documentElement.classList.add('floating-gif-closed');
+      });
+    })();
+  </script>
+{% endif %}

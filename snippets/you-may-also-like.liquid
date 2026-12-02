@@ -17,7 +17,13 @@
 %}
 
 {% if has_recommendations or request.design_mode %}
-  <div class="ymal" {{ block.shopify_attributes }}>
+  {% style %}
+    .ymal-{{ block.id }} {
+      --ymal-card: {{ block.settings.card_background }};
+      --ymal-button: {{ block.settings.button_background }};
+    }
+  {% endstyle %}
+  <div class="ymal ymal-{{ block.id }}" {{ block.shopify_attributes }}>
     {% if block.settings.heading != blank %}
       <h2 class="ymal__heading">{{ block.settings.heading | escape }}</h2>
     {% endif %}
@@ -206,7 +212,7 @@
     padding: 0.8rem;
     border: 0.1rem solid #e6e6e6;
     border-radius: 4px;
-    background: #fff;
+    background: var(--ymal-card, #ebe3ff);
   }
 
   .ymal__media {
@@ -290,8 +296,8 @@
     padding: 0 1.6rem;
     border: 0;
     border-radius: 4px;
-    background: #111;
-    color: #fff;
+    background: var(--ymal-button, #ffd73c);
+    color: #171717;
     font: inherit;
     font-size: 1.4rem;
     font-weight: 600;

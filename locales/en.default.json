@@ -45,6 +45,12 @@
       "previous_slide": "Previous slide",
       "next_slide": "Next slide"
     },
+    "tabbed_media": {
+      "tab": "Tab"
+    },
+    "scroll_features": {
+      "progress": "Feature progress"
+    },
     "search": {
       "search": "Search",
       "reset_search": "Reset search",

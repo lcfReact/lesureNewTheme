@@ -1,0 +1,78 @@
+{% liquid
+  assign desktop_image = block.settings.image
+  assign mobile_image = block.settings.mobile_image
+
+  if mobile_image == blank
+    assign mobile_image = desktop_image
+  endif
+
+  if desktop_image == blank
+    assign desktop_image = mobile_image
+  endif
+
+  assign loading = 'lazy'
+  assign fetchpriority = 'auto'
+  if section.blocks.first.blocks.size > 0 and section.blocks.first.blocks.first.id == block.id
+    assign loading = 'eager'
+    assign fetchpriority = 'high'
+  endif
+%}
+
+<div
+  class="tabbed-media__slide"
+  data-slide
+  {{ block.shopify_attributes }}
+  {% if desktop_image != blank %}
+    style="--ratio-mobile: {{ mobile_image.aspect_ratio | round: 4 }}; --ratio-desktop: {{ desktop_image.aspect_ratio | round: 4 }};"
+  {% endif %}
+>
+  {% if desktop_image != blank %}
+    <picture>
+      {% if block.settings.mobile_image != blank %}
+        <source
+          media="(max-width: 749px)"
+          srcset="{{ block.settings.mobile_image | image_url: width: 600 }} 600w, {{ block.settings.mobile_image | image_url: width: 900 }} 900w, {{ block.settings.mobile_image | image_url: width: 1200 }} 1200w, {{ block.settings.mobile_image | image_url: width: 1600 }} 1600w"
+          sizes="100vw"
+        >
+      {% endif %}
+      {{
+        desktop_image
+        | image_url: width: 2400
+        | image_tag:
+          class: 'tabbed-media__image',
+          widths: '600, 800, 1000, 1200, 1600, 2000, 2400',
+          sizes: '(min-width: 1200px) calc(100vw - 6.4rem), calc(100vw - 4rem)',
+          loading: loading,
+          fetchpriority: fetchpriority,
+          draggable: false
+      }}
+    </picture>
+  {% else %}
+    {{ 'image' | placeholder_svg_tag: 'tabbed-media__image tabbed-media__placeholder' }}
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "t:sections.tabbed-media.blocks.image.name",
+  "tag": null,
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.tabbed-media.blocks.image.settings.image.label"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "t:sections.tabbed-media.blocks.image.settings.mobile_image.label",
+      "info": "t:sections.tabbed-media.blocks.image.settings.mobile_image.info"
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.tabbed-media.blocks.image.name"
+    }
+  ]
+}
+{% endschema %}

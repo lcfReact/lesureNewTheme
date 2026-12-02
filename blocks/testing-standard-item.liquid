@@ -1,0 +1,38 @@
+{% doc %}
+One test note inside a Testing & Standards group, with its own heading and description.
+{% enddoc %}
+
+<div class="testing-standards__item" {{ block.shopify_attributes }}>
+  {%- if block.settings.heading != blank -%}
+    <h3 class="testing-standards__item-heading">{{ block.settings.heading | escape }}</h3>
+  {%- endif -%}
+  {%- if block.settings.text != blank -%}
+    <p class="testing-standards__item-text">{{ block.settings.text | escape | newline_to_br }}</p>
+  {%- endif -%}
+</div>
+
+{% schema %}
+{
+  "name": "t:sections.testing-standards.blocks.item.name",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.testing-standards.blocks.item.settings.heading.label",
+      "default": "Test name"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "t:sections.testing-standards.blocks.item.settings.text.label",
+      "default": "Add a short description of this test."
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.testing-standards.blocks.item.name"
+    }
+  ]
+}
+{% endschema %}
+

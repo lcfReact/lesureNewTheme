@@ -50,12 +50,6 @@
 
   <div class="container">
     <div class="main-cart__wrapper{% if cart == empty %} is-empty{% endif %}">
-      <div id="main-cart-shipping" data-id="{{ section.id }}" class="no-js-hidden">
-        <div class="js-contents-shipping">
-          {% render 'cart-shipping-slider', cart: cart %}
-        </div>
-      </div>
-
       <cart-items class="{% if cart == empty %} is-empty{% endif %}">
         <div class="cart__empty">
           <div class="cart__empty-wrapper">
@@ -99,6 +93,7 @@
           <div id="main-cart-items" data-id="{{ section.id }}">
             <div class="js-contents">
               {%- if cart != empty -%}
+                {%- render 'cart-discount-progress', context: 'page' -%}
                 <table class="cart-items">
                   <thead>
                     <tr>

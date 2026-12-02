@@ -45,6 +45,12 @@
       "previous_slide": "Previous slide",
       "next_slide": "Next slide"
     },
+    "tabbed_media": {
+      "tab": "标签"
+    },
+    "scroll_features": {
+      "progress": "卖点进度"
+    },
     "search": {
       "search": "Search",
       "reset_search": "Reset search",

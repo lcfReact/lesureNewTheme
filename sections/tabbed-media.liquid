@@ -1,0 +1,687 @@
+{% style %}
+  {% render 'section-padding' %}
+  {% render 'section-margin' %}
+
+  #shopify-section-{{ section.id }} {
+    --tabbed-media-accent: {{ section.settings.accent_color }};
+    --tabbed-media-arrow: {{ section.settings.arrow_background }};
+    --tabbed-media-arrow-icon: {{ section.settings.arrow_icon_color }};
+  }
+{% endstyle %}
+
+<tabbed-media class="tabbed-media color-{{ section.settings.color_scheme }} background section-{{ section.id }}-padding">
+  <div class="container">
+    {% if section.blocks.size > 0 %}
+      <div class="tabbed-media__tabs" role="tablist" aria-orientation="horizontal">
+        {% for block in section.blocks %}
+          <button
+            type="button"
+            class="tabbed-media__tab"
+            id="TabbedMediaTab-{{ section.id }}-{{ block.id }}"
+            role="tab"
+            aria-controls="TabbedMediaPanel-{{ section.id }}-{{ block.id }}"
+            aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+            tabindex="{% if forloop.first %}0{% else %}-1{% endif %}"
+            data-tab="{{ block.id }}"
+          >
+            {% if block.settings.title != blank %}
+              {{ block.settings.title }}
+            {% else %}
+              {{ 'general.tabbed_media.tab' | t }}
+            {% endif %}
+          </button>
+        {% endfor %}
+      </div>
+      <div class="tabbed-media__panels">
+        {% content_for 'blocks' %}
+      </div>
+    {% endif %}
+  </div>
+</tabbed-media>
+
+{% stylesheet %}
+  tabbed-media {
+    display: block;
+  }
+
+  .tabbed-media__tabs {
+    display: flex;
+    justify-content: center;
+    justify-content: safe center;
+    gap: 3.2rem;
+    margin: 0 0 2rem;
+    padding: 0 0.4rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tabbed-media__tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tabbed-media__tab {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 0 0 0.6rem;
+    border: 0;
+    border-bottom: 0.3rem solid transparent;
+    background: transparent;
+    color: rgb(var(--color-foreground));
+    font-family: var(--font-body-family);
+    font-style: var(--font-body-style);
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 1.3;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .tabbed-media__tab[aria-selected='true'] {
+    font-weight: 700;
+    border-bottom-color: var(--tabbed-media-accent, #6c4cff);
+  }
+
+  .tabbed-media__tab:focus-visible,
+  .tabbed-media__arrow:focus-visible {
+    outline: 0.2rem solid var(--tabbed-media-accent, #6c4cff);
+    outline-offset: 0.3rem;
+  }
+
+  .tabbed-media__panel[hidden] {
+    display: none;
+  }
+
+  .tabbed-media__stage {
+    position: relative;
+  }
+
+  .tabbed-media__viewport {
+    overflow: hidden;
+    aspect-ratio: 1.6;
+    background: rgb(var(--color-background));
+    touch-action: pan-y;
+  }
+
+  .tabbed-media__track {
+    display: flex;
+    align-items: stretch;
+    height: 100%;
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .tabbed-media__slide {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+  }
+
+  .tabbed-media__slide picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .tabbed-media__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .tabbed-media__placeholder {
+    background: rgba(var(--color-foreground), 0.04);
+  }
+
+  .tabbed-media__arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 4.8rem;
+    height: 4.8rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--tabbed-media-arrow, #f5d400);
+    color: var(--tabbed-media-arrow-icon, #171717);
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+
+  .tabbed-media__arrow[hidden] {
+    display: none;
+  }
+
+  .tabbed-media__arrow .icon {
+    display: block;
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+
+  .tabbed-media__arrow--prev {
+    left: 2rem;
+    transform: translateY(-50%) rotate(180deg);
+  }
+
+  .tabbed-media__arrow--next {
+    right: 2rem;
+  }
+
+  @media screen and (min-width: 750px) {
+    .tabbed-media__tabs {
+      gap: 4.8rem;
+      margin-bottom: 2.4rem;
+    }
+
+    .tabbed-media__tab {
+      font-size: 1.8rem;
+    }
+
+    .tabbed-media__arrow {
+      display: flex;
+    }
+
+    .tabbed-media__arrow[hidden] {
+      display: none;
+    }
+
+    .tabbed-media__arrow:hover {
+      transform: translateY(-50%) scale(0.96);
+    }
+
+    .tabbed-media__arrow--prev:hover {
+      transform: translateY(-50%) rotate(180deg) scale(0.96);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tabbed-media__track {
+      transition: none;
+    }
+  }
+{% endstylesheet %}
+
+{% javascript %}
+  if (!customElements.get('tabbed-media')) {
+    class TabbedMedia extends HTMLElement {
+      connectedCallback() {
+        if (this.dataset.ready !== 'true') {
+          this.dataset.ready = 'true';
+          this.init();
+        }
+
+        if (this.onBlockSelect) {
+          document.addEventListener('shopify:block:select', this.onBlockSelect);
+        }
+
+        if (this.mediaQuery && this.onBreakpoint) {
+          this.mediaQuery.addEventListener('change', this.onBreakpoint);
+        }
+      }
+
+      disconnectedCallback() {
+        if (this.onBlockSelect) {
+          document.removeEventListener('shopify:block:select', this.onBlockSelect);
+        }
+
+        if (this.mediaQuery && this.onBreakpoint) {
+          this.mediaQuery.removeEventListener('change', this.onBreakpoint);
+        }
+      }
+
+      init() {
+        this.tabs = Array.from(this.querySelectorAll('[data-tab]'));
+        this.panels = Array.from(this.querySelectorAll('[data-panel]'));
+        this.tablist = this.querySelector('[role="tablist"]');
+        this.onTabClick = (event) => {
+          const tab = event.currentTarget;
+          if (tab.getAttribute('aria-selected') === 'true') return;
+          this.selectTab(tab, { reset: true, preserveScroll: true });
+        };
+        this.onTabKeydown = (event) => this.handleTabKeydown(event);
+        this.tabs.forEach((tab) => {
+          tab.addEventListener('click', this.onTabClick);
+          tab.addEventListener('keydown', this.onTabKeydown);
+        });
+        this.panels.forEach((panel) => this.setupPanel(panel));
+        this.onBlockSelect = (event) => this.handleBlockSelect(event);
+        this.onBreakpoint = () => this.refreshActiveFrame();
+        this.mediaQuery = window.matchMedia('(max-width: 749px)');
+        const current = this.tabs.find((tab) => tab.getAttribute('aria-selected') === 'true');
+        if (current) this.selectTab(current, { reset: false });
+      }
+
+      setupPanel(panel) {
+        const viewport = panel.querySelector('[data-viewport]');
+        const track = panel.querySelector('[data-track]');
+        const stage = panel.querySelector('.tabbed-media__stage');
+        const state = {
+          index: 0,
+          viewport,
+          track,
+          stage,
+          slides: Array.from(panel.querySelectorAll('[data-slide]')),
+          prev: panel.querySelector('[data-prev]'),
+          next: panel.querySelector('[data-next]')
+        };
+        panel._state = state;
+
+        state.prev?.addEventListener('click', () => this.go(panel, -1));
+        state.next?.addEventListener('click', () => this.go(panel, 1));
+        this.bindSwipe(panel);
+      }
+
+      bindSwipe(panel) {
+        const stage = panel._state.stage;
+        if (!stage) return;
+
+        let startX = 0;
+        let startY = 0;
+        let deltaX = 0;
+        let active = false;
+        let axis = null;
+
+        stage.addEventListener('touchstart', (event) => {
+          if (panel.hidden || panel._state.slides.length <= 1) return;
+          if (event.target.closest('[data-prev], [data-next]')) return;
+          if (event.touches.length !== 1) return;
+          startX = event.touches[0].clientX;
+          startY = event.touches[0].clientY;
+          deltaX = 0;
+          active = true;
+          axis = null;
+        }, { passive: true });
+
+        stage.addEventListener('touchmove', (event) => {
+          if (!active || event.touches.length !== 1) return;
+          const moveX = event.touches[0].clientX - startX;
+          const moveY = event.touches[0].clientY - startY;
+
+          if (axis === null && (Math.abs(moveX) > 8 || Math.abs(moveY) > 8)) {
+            axis = Math.abs(moveX) > Math.abs(moveY) ? 'x' : 'y';
+          }
+
+          if (axis !== 'x') return;
+          event.preventDefault();
+          deltaX = moveX;
+          const width = panel._state.viewport.clientWidth || 1;
+          const shift = (deltaX / width) * 100;
+          panel._state.track.style.transition = 'none';
+          panel._state.track.style.transform = `translate3d(${panel._state.index * -100 + shift}%, 0, 0)`;
+        }, { passive: false });
+
+        const finish = () => {
+          if (!active) return;
+          active = false;
+          panel._state.track.style.transition = '';
+          if (axis === 'x' && Math.abs(deltaX) > 48) {
+            this.go(panel, deltaX < 0 ? 1 : -1);
+          } else {
+            this.render(panel);
+          }
+          axis = null;
+        };
+
+        stage.addEventListener('touchend', finish);
+        stage.addEventListener('touchcancel', finish);
+      }
+
+      handleTabKeydown(event) {
+        const keys = ['ArrowRight', 'ArrowLeft', 'Home', 'End'];
+        if (!keys.includes(event.key) || this.tabs.length === 0) return;
+        const current = this.tabs.indexOf(event.currentTarget);
+        let next = current;
+
+        if (event.key === 'ArrowRight') next = (current + 1) % this.tabs.length;
+        if (event.key === 'ArrowLeft') next = (current - 1 + this.tabs.length) % this.tabs.length;
+        if (event.key === 'Home') next = 0;
+        if (event.key === 'End') next = this.tabs.length - 1;
+        if (next === current) return;
+
+        event.preventDefault();
+        this.selectTab(this.tabs[next], { reset: true, focus: true, preserveScroll: true });
+      }
+
+      handleBlockSelect(event) {
+        if (!this.contains(event.target)) return;
+        const panel = event.target.closest('[data-panel]');
+        if (!panel) return;
+        const tab = this.tabs.find((item) => item.dataset.tab === panel.dataset.tabId);
+        if (!tab) return;
+        const slide = event.target.closest('[data-slide]');
+        this.selectTab(tab, { reset: !slide });
+
+        if (slide && panel._state) {
+          const index = panel._state.slides.indexOf(slide);
+          if (index >= 0) {
+            panel._state.index = index;
+            this.render(panel);
+          }
+        }
+      }
+
+      selectTab(tab, options = {}) {
+        const scrollY = options.preserveScroll ? window.scrollY : null;
+        const id = tab.dataset.tab;
+
+        this.tabs.forEach((item) => {
+          const selected = item === tab;
+          item.setAttribute('aria-selected', selected ? 'true' : 'false');
+          item.tabIndex = selected ? 0 : -1;
+        });
+
+        this.panels.forEach((panel) => {
+          const active = panel.dataset.tabId === id;
+          panel.hidden = !active;
+          if (!active || !panel._state) return;
+          if (options.reset) {
+            panel._state.index = 0;
+            panel._state.track.style.transition = 'none';
+          }
+          this.render(panel);
+          if (options.reset) {
+            requestAnimationFrame(() => {
+              panel._state.track.style.transition = '';
+            });
+          }
+        });
+
+        this.scrollTabIntoView(tab);
+        if (options.focus) tab.focus({ preventScroll: true });
+
+        if (scrollY != null) {
+          const restore = () => {
+            if (window.scrollY !== scrollY) window.scrollTo(window.scrollX, scrollY);
+          };
+          restore();
+          requestAnimationFrame(restore);
+        }
+      }
+
+      scrollTabIntoView(tab) {
+        const list = this.tablist;
+        if (!list || !tab) return;
+        const listRect = list.getBoundingClientRect();
+        const tabRect = tab.getBoundingClientRect();
+        if (tabRect.left < listRect.left) {
+          list.scrollBy({ left: tabRect.left - listRect.left - 16, behavior: 'smooth' });
+        } else if (tabRect.right > listRect.right) {
+          list.scrollBy({ left: tabRect.right - listRect.right + 16, behavior: 'smooth' });
+        }
+      }
+
+      go(panel, direction) {
+        const state = panel._state;
+        const next = state.index + direction;
+        if (next >= 0 && next < state.slides.length) state.index = next;
+        state.track.style.transition = '';
+        this.render(panel);
+      }
+
+      render(panel) {
+        const state = panel._state;
+        if (!state) return;
+        const count = state.slides.length;
+        const maxIndex = Math.max(count - 1, 0);
+        state.index = Math.min(Math.max(state.index, 0), maxIndex);
+        state.track.style.transform = `translate3d(${state.index * -100}%, 0, 0)`;
+        if (state.prev) state.prev.hidden = count <= 1 || state.index === 0;
+        if (state.next) state.next.hidden = count <= 1 || state.index >= count - 1;
+        this.updateFrame(panel);
+      }
+
+      updateFrame(panel) {
+        const state = panel._state;
+        const slide = state.slides[state.index];
+        if (!slide || !state.viewport) return;
+        const mobile = this.mediaQuery ? this.mediaQuery.matches : window.matchMedia('(max-width: 749px)').matches;
+        const mobileRatio = slide.style.getPropertyValue('--ratio-mobile').trim();
+        const desktopRatio = slide.style.getPropertyValue('--ratio-desktop').trim();
+        const ratio = mobile ? mobileRatio || desktopRatio : desktopRatio || mobileRatio;
+        if (ratio) state.viewport.style.aspectRatio = ratio;
+      }
+
+      refreshActiveFrame() {
+        this.panels.forEach((panel) => {
+          if (!panel.hidden) this.updateFrame(panel);
+        });
+      }
+    }
+
+    customElements.define('tabbed-media', TabbedMedia);
+  }
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "t:sections.tabbed-media.name",
+  "tag": "section",
+  "class": "tabbed-media-section",
+  "enabled_on": {
+    "templates": ["*"]
+  },
+  "max_blocks": 12,
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "default": "background-1",
+      "label": "t:sections.all.color_scheme.label"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "t:sections.tabbed-media.settings.accent_color.label",
+      "default": "#6C4CFF"
+    },
+    {
+      "type": "color",
+      "id": "arrow_background",
+      "label": "t:sections.tabbed-media.settings.arrow_background.label",
+      "default": "#F5D400"
+    },
+    {
+      "type": "color",
+      "id": "arrow_icon_color",
+      "label": "t:sections.tabbed-media.settings.arrow_icon_color.label",
+      "default": "#171717"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.section-padding.header.content"
+    },
+    {
+      "type": "select",
+      "id": "padding_top",
+      "options": [
+        {
+          "value": "no-indent",
+          "label": "t:sections.all.section-padding.options__1.label"
+        },
+        {
+          "value": "xs",
+          "label": "t:sections.all.section-padding.options__2.label"
+        },
+        {
+          "value": "s",
+          "label": "t:sections.all.section-padding.options__3.label"
+        },
+        {
+          "value": "m",
+          "label": "t:sections.all.section-padding.options__4.label"
+        },
+        {
+          "value": "l",
+          "label": "t:sections.all.section-padding.options__5.label"
+        },
+        {
+          "value": "xl",
+          "label": "t:sections.all.section-padding.options__6.label"
+        }
+      ],
+      "default": "m",
+      "label": "t:sections.all.section-padding.padding_top.label"
+    },
+    {
+      "type": "select",
+      "id": "padding_bottom",
+      "options": [
+        {
+          "value": "no-indent",
+          "label": "t:sections.all.section-padding.options__1.label"
+        },
+        {
+          "value": "xs",
+          "label": "t:sections.all.section-padding.options__2.label"
+        },
+        {
+          "value": "s",
+          "label": "t:sections.all.section-padding.options__3.label"
+        },
+        {
+          "value": "m",
+          "label": "t:sections.all.section-padding.options__4.label"
+        },
+        {
+          "value": "l",
+          "label": "t:sections.all.section-padding.options__5.label"
+        },
+        {
+          "value": "xl",
+          "label": "t:sections.all.section-padding.options__6.label"
+        }
+      ],
+      "default": "m",
+      "label": "t:sections.all.section-padding.padding_bottom.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.section-margin.header.content"
+    },
+    {
+      "type": "select",
+      "id": "margin_top",
+      "options": [
+        {
+          "value": "no-indent",
+          "label": "t:sections.all.section-margin.options__1.label"
+        },
+        {
+          "value": "xs",
+          "label": "t:sections.all.section-margin.options__2.label"
+        },
+        {
+          "value": "s",
+          "label": "t:sections.all.section-margin.options__3.label"
+        },
+        {
+          "value": "m",
+          "label": "t:sections.all.section-margin.options__4.label"
+        },
+        {
+          "value": "l",
+          "label": "t:sections.all.section-margin.options__5.label"
+        },
+        {
+          "value": "xl",
+          "label": "t:sections.all.section-margin.options__6.label"
+        }
+      ],
+      "default": "no-indent",
+      "label": "t:sections.all.section-margin.margin_top.label"
+    },
+    {
+      "type": "select",
+      "id": "margin_bottom",
+      "options": [
+        {
+          "value": "no-indent",
+          "label": "t:sections.all.section-margin.options__1.label"
+        },
+        {
+          "value": "xs",
+          "label": "t:sections.all.section-margin.options__2.label"
+        },
+        {
+          "value": "s",
+          "label": "t:sections.all.section-margin.options__3.label"
+        },
+        {
+          "value": "m",
+          "label": "t:sections.all.section-margin.options__4.label"
+        },
+        {
+          "value": "l",
+          "label": "t:sections.all.section-margin.options__5.label"
+        },
+        {
+          "value": "xl",
+          "label": "t:sections.all.section-margin.options__6.label"
+        }
+      ],
+      "default": "no-indent",
+      "label": "t:sections.all.section-margin.margin_bottom.label"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "_tabbed_media_tab"
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.tabbed-media.name",
+      "category": "t:sections.categories.storytelling",
+      "settings": {
+        "accent_color": "#6C4CFF",
+        "arrow_background": "#F5D400",
+        "arrow_icon_color": "#171717"
+      },
+      "blocks": [
+        {
+          "type": "_tabbed_media_tab",
+          "settings": {
+            "title": "t:sections.tabbed-media.presets.results"
+          },
+          "blocks": [
+            {
+              "type": "_tabbed_media_slide"
+            }
+          ]
+        },
+        {
+          "type": "_tabbed_media_tab",
+          "settings": {
+            "title": "t:sections.tabbed-media.presets.data_supports"
+          },
+          "blocks": [
+            {
+              "type": "_tabbed_media_slide"
+            },
+            {
+              "type": "_tabbed_media_slide"
+            }
+          ]
+        },
+        {
+          "type": "_tabbed_media_tab",
+          "settings": {
+            "title": "t:sections.tabbed-media.presets.results"
+          },
+          "blocks": [
+            {
+              "type": "_tabbed_media_slide"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

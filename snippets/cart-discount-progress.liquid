@@ -1,0 +1,542 @@
+{% doc %}
+  Renders one three-tier discount progress bar for the cart page and cart drawer.
+  The qualifying amount is eligible merchandise after other line-item discounts, before this tier discount, shipping, and checkout taxes.
+  Reaching a threshold does not mean the discount is applied; that comes from cart discount applications.
+
+  @param {string} [context] - Suffix that keeps the cart page and drawer ids unique.
+
+  @example
+  {% render 'cart-discount-progress', context: 'drawer' %}
+{% enddoc %}
+
+{% liquid
+  assign show_discount_progress = false
+  if settings.cart_discount_progress_enabled and cart != empty
+    assign show_discount_progress = true
+  endif
+%}
+
+{% if show_discount_progress %}
+  {% liquid
+    assign progress_context = context | default: 'cart' | handleize
+    assign tier_1_title = settings.cart_discount_tier_1_title | strip
+    assign tier_2_title = settings.cart_discount_tier_2_title | strip
+    assign tier_3_title = settings.cart_discount_tier_3_title | strip
+    assign tier_1_threshold = settings.cart_discount_tier_1_threshold | times: 100
+    assign tier_2_threshold = settings.cart_discount_tier_2_threshold | times: 100
+    assign tier_3_threshold = settings.cart_discount_tier_3_threshold | times: 100
+    assign tier_1_amount = settings.cart_discount_tier_1_amount | times: 100
+    assign tier_2_amount = settings.cart_discount_tier_2_amount | times: 100
+    assign tier_3_amount = settings.cart_discount_tier_3_amount | times: 100
+    assign tier_1_major = settings.cart_discount_tier_1_amount | times: 1.0
+    assign tier_2_major = settings.cart_discount_tier_2_amount | times: 1.0
+    assign tier_3_major = settings.cart_discount_tier_3_amount | times: 1.0
+    assign tier_1_applied = false
+    assign tier_2_applied = false
+    assign tier_3_applied = false
+    assign tier_1_applied_amount = 0
+    assign tier_2_applied_amount = 0
+    assign tier_3_applied_amount = 0
+
+    for discount in cart.discount_applications
+      if discount.target_type != 'shipping_line'
+        assign discount_title = discount.title | strip
+        assign discount_amount = discount.total_allocated_amount
+        if tier_1_title != blank and discount_title == tier_1_title and discount_amount > tier_1_applied_amount
+          assign tier_1_applied = true
+          assign tier_1_applied_amount = discount_amount
+        endif
+        if tier_2_title != blank and discount_title == tier_2_title and discount_amount > tier_2_applied_amount
+          assign tier_2_applied = true
+          assign tier_2_applied_amount = discount_amount
+        endif
+        if tier_3_title != blank and discount_title == tier_3_title and discount_amount > tier_3_applied_amount
+          assign tier_3_applied = true
+          assign tier_3_applied_amount = discount_amount
+        endif
+      endif
+    endfor
+
+    if tier_1_title == blank or tier_2_title == blank or tier_3_title == blank
+      for discount in cart.cart_level_discount_applications
+        if discount.target_type != 'shipping_line' and discount.value_type != 'percentage' and discount.total_allocated_amount > 0
+          assign discount_value = discount.value | times: 1.0
+          assign discount_amount = discount.total_allocated_amount
+          if tier_1_applied == false and tier_1_title == blank
+            if discount_amount == tier_1_amount or discount_value == tier_1_amount or discount_value == tier_1_major
+              assign tier_1_applied = true
+              assign tier_1_applied_amount = discount_amount
+            endif
+          endif
+          if tier_2_applied == false and tier_2_title == blank
+            if discount_amount == tier_2_amount or discount_value == tier_2_amount or discount_value == tier_2_major
+              assign tier_2_applied = true
+              assign tier_2_applied_amount = discount_amount
+            endif
+          endif
+          if tier_3_applied == false and tier_3_title == blank
+            if discount_amount == tier_3_amount or discount_value == tier_3_amount or discount_value == tier_3_major
+              assign tier_3_applied = true
+              assign tier_3_applied_amount = discount_amount
+            endif
+          endif
+        endif
+      endfor
+    endif
+
+    assign qualifying_cents = 0
+    for item in cart.items
+      assign line_eligible = true
+      if item.parent_relationship != blank
+        assign line_eligible = false
+      endif
+      if settings.cart_discount_exclude_gift_cards and item.gift_card
+        assign line_eligible = false
+      endif
+      if line_eligible and settings.cart_discount_eligibility == 'collection'
+        assign in_collection = false
+        if settings.cart_discount_collection != blank
+          for collection in item.product.collections
+            if collection.id == settings.cart_discount_collection.id
+              assign in_collection = true
+            endif
+          endfor
+        endif
+        unless in_collection
+          assign line_eligible = false
+        endunless
+      endif
+      if line_eligible and settings.cart_discount_eligibility == 'tag'
+        assign required_tag = settings.cart_discount_tag | strip
+        assign has_required_tag = false
+        if required_tag != blank
+          if item.product.tags contains required_tag
+            assign has_required_tag = true
+          endif
+        endif
+        unless has_required_tag
+          assign line_eligible = false
+        endunless
+      endif
+      if line_eligible
+        assign line_basis = item.original_line_price | minus: item.line_level_total_discount
+        if line_basis < 0
+          assign line_basis = 0
+        endif
+        assign restored_discount = 0
+        for allocation in item.line_level_discount_allocations
+          assign allocation_title = allocation.discount_application.title | strip
+          assign restore_allocation = false
+          if tier_1_title != blank and allocation_title == tier_1_title
+            assign restore_allocation = true
+          endif
+          if tier_2_title != blank and allocation_title == tier_2_title
+            assign restore_allocation = true
+          endif
+          if tier_3_title != blank and allocation_title == tier_3_title
+            assign restore_allocation = true
+          endif
+          if restore_allocation
+            assign restored_discount = restored_discount | plus: allocation.amount
+          endif
+        endfor
+        assign line_basis = line_basis | plus: restored_discount
+        assign qualifying_cents = qualifying_cents | plus: line_basis
+      endif
+    endfor
+
+    assign slot_1_threshold = tier_1_threshold
+    assign slot_1_amount = tier_1_amount
+    assign slot_1_applied = tier_1_applied
+    assign slot_1_applied_amount = tier_1_applied_amount
+    assign slot_2_threshold = tier_2_threshold
+    assign slot_2_amount = tier_2_amount
+    assign slot_2_applied = tier_2_applied
+    assign slot_2_applied_amount = tier_2_applied_amount
+    assign slot_3_threshold = tier_3_threshold
+    assign slot_3_amount = tier_3_amount
+    assign slot_3_applied = tier_3_applied
+    assign slot_3_applied_amount = tier_3_applied_amount
+
+    if slot_1_threshold > slot_2_threshold
+      assign swap_threshold = slot_1_threshold
+      assign swap_amount = slot_1_amount
+      assign swap_applied = slot_1_applied
+      assign swap_applied_amount = slot_1_applied_amount
+      assign slot_1_threshold = slot_2_threshold
+      assign slot_1_amount = slot_2_amount
+      assign slot_1_applied = slot_2_applied
+      assign slot_1_applied_amount = slot_2_applied_amount
+      assign slot_2_threshold = swap_threshold
+      assign slot_2_amount = swap_amount
+      assign slot_2_applied = swap_applied
+      assign slot_2_applied_amount = swap_applied_amount
+    endif
+    if slot_2_threshold > slot_3_threshold
+      assign swap_threshold = slot_2_threshold
+      assign swap_amount = slot_2_amount
+      assign swap_applied = slot_2_applied
+      assign swap_applied_amount = slot_2_applied_amount
+      assign slot_2_threshold = slot_3_threshold
+      assign slot_2_amount = slot_3_amount
+      assign slot_2_applied = slot_3_applied
+      assign slot_2_applied_amount = slot_3_applied_amount
+      assign slot_3_threshold = swap_threshold
+      assign slot_3_amount = swap_amount
+      assign slot_3_applied = swap_applied
+      assign slot_3_applied_amount = swap_applied_amount
+    endif
+    if slot_1_threshold > slot_2_threshold
+      assign swap_threshold = slot_1_threshold
+      assign swap_amount = slot_1_amount
+      assign swap_applied = slot_1_applied
+      assign swap_applied_amount = slot_1_applied_amount
+      assign slot_1_threshold = slot_2_threshold
+      assign slot_1_amount = slot_2_amount
+      assign slot_1_applied = slot_2_applied
+      assign slot_1_applied_amount = slot_2_applied_amount
+      assign slot_2_threshold = swap_threshold
+      assign slot_2_amount = swap_amount
+      assign slot_2_applied = swap_applied
+      assign slot_2_applied_amount = swap_applied_amount
+    endif
+
+    assign progress_percent = 0
+    assign message_state = 'is-progress'
+    assign display_remaining = ''
+    assign display_discount = ''
+    assign progress_message = ''
+
+    if slot_3_threshold > 0 and slot_2_threshold > 0 and slot_1_threshold > 0
+      assign slot_1_position = slot_1_threshold | times: 1.0 | divided_by: slot_3_threshold | times: 100 | round: 1
+      assign slot_2_position = slot_2_threshold | times: 1.0 | divided_by: slot_3_threshold | times: 100 | round: 1
+      assign slot_3_position = 100
+      assign progress_percent = qualifying_cents | times: 1.0 | divided_by: slot_3_threshold | times: 100
+      if qualifying_cents >= slot_3_threshold
+        if slot_3_applied and slot_3_applied_amount > 0
+          assign message_state = 'is-unlocked'
+          assign display_discount = slot_3_applied_amount | money_without_trailing_zeros | strip_html
+          assign progress_message = settings.cart_discount_unlocked_message
+        else
+          assign message_state = 'is-unapplied'
+          assign display_discount = slot_3_amount | money_without_trailing_zeros | strip_html
+          assign progress_message = settings.cart_discount_unapplied_message
+        endif
+      endif
+
+      if message_state == 'is-progress'
+        assign next_threshold = slot_1_threshold
+        assign next_amount = slot_1_amount
+        if qualifying_cents >= slot_1_threshold
+          assign next_threshold = slot_2_threshold
+          assign next_amount = slot_2_amount
+        endif
+        if qualifying_cents >= slot_2_threshold
+          assign next_threshold = slot_3_threshold
+          assign next_amount = slot_3_amount
+        endif
+        assign remaining_cents = next_threshold | minus: qualifying_cents
+        if remaining_cents < 0
+          assign remaining_cents = 0
+        endif
+        assign display_remaining = remaining_cents | money_without_trailing_zeros | strip_html
+        assign display_discount = next_amount | money_without_trailing_zeros | strip_html
+        assign progress_message = settings.cart_discount_progress_message
+      endif
+
+      if progress_percent > 100
+        assign progress_percent = 100
+      endif
+      assign progress_percent = progress_percent | at_least: 0 | round: 1
+      assign progress_message = progress_message | replace: '{{ remaining }}', display_remaining | replace: '{{remaining}}', display_remaining | replace: '{{ discount }}', display_discount | replace: '{{discount}}', display_discount
+    endif
+  %}
+
+  {% if slot_3_threshold > 0 and slot_2_threshold > 0 and slot_1_threshold > 0 %}
+    <div
+      class="cart-discount-progress cart-discount-progress--{{ progress_context }}"
+      id="CartDiscountProgress-{{ progress_context }}"
+      role="progressbar"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="{{ progress_percent }}"
+      aria-labelledby="CartDiscountProgressMessage-{{ progress_context }}"
+    >
+      <p
+        class="cart-discount-progress__message {{ message_state }}"
+        id="CartDiscountProgressMessage-{{ progress_context }}"
+      >
+        {{ progress_message | escape }}
+      </p>
+      <div class="cart-discount-progress__scale">
+        <div class="cart-discount-progress__track" aria-hidden="true">
+          <span class="cart-discount-progress__fill" style="--progress: {{ progress_percent }}%"></span>
+        </div>
+        <ol class="cart-discount-progress__tiers">
+          <li class="cart-discount-progress__tier{% if slot_1_position <= 12 %} is-start{% elsif slot_1_position >= 88 %} is-end{% endif %}{% if qualifying_cents >= slot_1_threshold %} is-reached{% endif %}{% if slot_1_applied %} is-applied{% endif %}" style="--tier-position: {{ slot_1_position }}%">
+            <span class="cart-discount-progress__marker">
+              {% if slot_1_applied %}
+                <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false">
+                  <path d="M2.5 6.2 4.8 8.5 9.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              {% endif %}
+            </span>
+            <span class="cart-discount-progress__threshold">{{ slot_1_threshold | money_without_trailing_zeros }}</span>
+            <span class="cart-discount-progress__amount">-{{ slot_1_amount | money_without_trailing_zeros }}</span>
+          </li>
+          <li class="cart-discount-progress__tier{% if slot_2_position <= 12 %} is-start{% elsif slot_2_position >= 88 %} is-end{% endif %}{% if qualifying_cents >= slot_2_threshold %} is-reached{% endif %}{% if slot_2_applied %} is-applied{% endif %}" style="--tier-position: {{ slot_2_position }}%">
+            <span class="cart-discount-progress__marker">
+              {% if slot_2_applied %}
+                <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false">
+                  <path d="M2.5 6.2 4.8 8.5 9.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              {% endif %}
+            </span>
+            <span class="cart-discount-progress__threshold">{{ slot_2_threshold | money_without_trailing_zeros }}</span>
+            <span class="cart-discount-progress__amount">-{{ slot_2_amount | money_without_trailing_zeros }}</span>
+          </li>
+          <li class="cart-discount-progress__tier{% if slot_3_position <= 12 %} is-start{% elsif slot_3_position >= 88 %} is-end{% endif %}{% if qualifying_cents >= slot_3_threshold %} is-reached{% endif %}{% if slot_3_applied %} is-applied{% endif %}" style="--tier-position: {{ slot_3_position }}%">
+            <span class="cart-discount-progress__marker">
+              {% if slot_3_applied %}
+                <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false">
+                  <path d="M2.5 6.2 4.8 8.5 9.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              {% endif %}
+            </span>
+            <span class="cart-discount-progress__threshold">{{ slot_3_threshold | money_without_trailing_zeros }}</span>
+            <span class="cart-discount-progress__amount">-{{ slot_3_amount | money_without_trailing_zeros }}</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  {% endif %}
+{% endif %}
+
+{% stylesheet %}
+  .cart-discount-progress {
+    margin: 0 0 2.4rem;
+    padding: 1.6rem 1.8rem 1.2rem;
+    border-radius: 1.2rem;
+    background: #6a44ce;
+    color: #fff;
+  }
+
+  .drawer .cart-discount-progress--drawer,
+  .cart-discount-progress--drawer {
+    margin: 0;
+    padding: 14px 16px 11px;
+    border-radius: 0;
+    background: #6a44ce;
+    color: #fff;
+  }
+
+  @media screen and (min-width: 750px) {
+    .drawer .cart-discount-progress--drawer {
+      padding-right: 20px;
+      padding-left: 20px;
+    }
+  }
+
+  .cart-discount-progress__message {
+    margin: 0;
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: calc(1 + 0.35 / var(--font-body-scale));
+  }
+
+  .cart-discount-progress__message.is-unlocked {
+    color: #ffd73c;
+  }
+
+  .cart-discount-progress__scale {
+    position: relative;
+    margin-top: 1.2rem;
+    padding-bottom: 3.6rem;
+  }
+
+  .cart-discount-progress__track {
+    height: 0.6rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.28);
+    overflow: hidden;
+  }
+
+  .cart-discount-progress__fill {
+    display: block;
+    width: var(--progress);
+    max-width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: #ffd73c;
+  }
+
+  .cart-discount-progress__tiers {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .cart-discount-progress__tier {
+    position: absolute;
+    top: 0;
+    left: var(--tier-position);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: max-content;
+    max-width: 8rem;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+
+  .cart-discount-progress__tier.is-start {
+    align-items: flex-start;
+    transform: none;
+    text-align: left;
+  }
+
+  .cart-discount-progress__tier.is-end {
+    align-items: flex-end;
+    transform: translateX(-100%);
+    text-align: right;
+  }
+
+  .cart-discount-progress__marker {
+    display: grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    margin-top: -0.5rem;
+    box-sizing: border-box;
+    border: 0.2rem solid rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    background: #6a44ce;
+    color: #6a44ce;
+  }
+
+  .cart-discount-progress__marker svg {
+    width: 0.9rem;
+    height: 0.9rem;
+  }
+
+  .cart-discount-progress__tier.is-reached .cart-discount-progress__marker {
+    border-color: #ffd73c;
+    background: #ffd73c;
+  }
+
+  .cart-discount-progress__tier.is-applied .cart-discount-progress__marker {
+    box-shadow: 0 0 0 0.3rem rgba(255, 215, 60, 0.45);
+  }
+
+  .cart-discount-progress__threshold,
+  .cart-discount-progress__amount {
+    display: block;
+    max-width: 100%;
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .cart-discount-progress__threshold {
+    margin-top: 0.7rem;
+    color: #fff;
+  }
+
+  .cart-discount-progress__amount {
+    color: rgba(255, 255, 255, 0.72);
+  }
+
+  .cart-discount-progress__tier.is-reached .cart-discount-progress__amount {
+    color: #ffd73c;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .cart-discount-progress__fill {
+      transition: width 0.25s ease;
+    }
+  }
+
+  .drawer .cart-discount-progress,
+  .main-cart .cart-discount-progress {
+    background: #6a44ce;
+    color: #fff;
+  }
+
+  .drawer .cart-discount-progress__message,
+  .main-cart .cart-discount-progress__message {
+    margin: 0;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .drawer .cart-discount-progress__message.is-unlocked,
+  .main-cart .cart-discount-progress__message.is-unlocked {
+    color: #ffd73c;
+  }
+
+  .drawer .cart-discount-progress__track,
+  .main-cart .cart-discount-progress__track {
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.28);
+  }
+
+  .drawer .cart-discount-progress__fill,
+  .main-cart .cart-discount-progress__fill {
+    background: #ffd73c;
+  }
+
+  .drawer .cart-discount-progress__tiers,
+  .main-cart .cart-discount-progress__tiers,
+  .drawer .cart-discount-progress__tier,
+  .main-cart .cart-discount-progress__tier {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .drawer .cart-discount-progress__marker,
+  .main-cart .cart-discount-progress__marker {
+    box-sizing: border-box;
+    width: 16px;
+    height: 16px;
+    margin-top: -5px;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+    background: #6a44ce;
+    color: #6a44ce;
+  }
+
+  .drawer .cart-discount-progress__tier.is-reached .cart-discount-progress__marker,
+  .main-cart .cart-discount-progress__tier.is-reached .cart-discount-progress__marker {
+    border-color: #ffd73c;
+    background: #ffd73c;
+  }
+
+  .drawer .cart-discount-progress__threshold,
+  .main-cart .cart-discount-progress__threshold {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .drawer .cart-discount-progress__amount,
+  .main-cart .cart-discount-progress__amount {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .drawer .cart-discount-progress__tier.is-reached .cart-discount-progress__amount,
+  .main-cart .cart-discount-progress__tier.is-reached .cart-discount-progress__amount {
+    color: #ffd73c;
+  }
+{% endstylesheet %}

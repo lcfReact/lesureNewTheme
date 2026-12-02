@@ -45,10 +45,7 @@
         </button>
       </div>
 
-      {% comment %} DRAWER FREE SHIPPING {% endcomment %}
-      {%- if cart != empty and settings.show_shipping -%}
-        {% render 'cart-shipping-slider', cart: cart %}
-      {%- endif -%}
+      {%- render 'cart-discount-progress', context: 'drawer' -%}
 
       {% comment %} DRAWER CART EMPTY BLOCK {% endcomment %}
       {%- if cart == empty -%}
