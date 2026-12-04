@@ -416,7 +416,8 @@
         "testing_standard_group_UUKTki": {
           "type": "testing-standard-group",
           "settings": {
-            "tab_label": "Verifiable Quality Control"
+            "tab_label": "Verifiable Quality Control",
+            "image": "shopify://shop_images/7_72645eb0-9bbe-44c2-b064-660cec6346a3.png"
           },
           "blocks": {
             "testing_standard_item_KPy3wP": {
