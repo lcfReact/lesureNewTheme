@@ -378,30 +378,31 @@
         "testing_standard_group_Gr6XN7": {
           "type": "testing-standard-group",
           "settings": {
-            "tab_label": "Traceable Material Safety"
+            "tab_label": "Traceable Material Safety",
+            "image": "shopify://shop_images/6_a088c21b-98aa-4513-88bb-e1019e86b230.png"
           },
           "blocks": {
             "testing_standard_item_yaRxn8": {
               "type": "testing-standard-item",
               "settings": {
                 "heading": "CertiPUR-US",
-                "text": "Foam is certified for content, emissions, and durability."
+                "text": "Foam certified for quality and durability. \nComfort that stands the test of time."
               },
               "blocks": {}
             },
             "testing_standard_item_YCQcpN": {
               "type": "testing-standard-item",
               "settings": {
-                "heading": "Material Traceability",
-                "text": "Certified foam can be traced to its source and production batch."
+                "heading": "OEKO-TEX STANDARD 100",
+                "text": "Fabrics meet textile safety standards.\nSafe for long-term skin contact."
               },
               "blocks": {}
             },
             "testing_standard_item_fNzATq": {
               "type": "testing-standard-item",
               "settings": {
-                "heading": "Restricted Substance Screen",
-                "text": "Materials are screened against restricted substance standards."
+                "heading": "Chemical Safety",
+                "text": "Passed third-party chemical safety testing.\nSafe for pets and the whole family."
               },
               "blocks": {}
             }
@@ -421,24 +422,33 @@
             "testing_standard_item_KPy3wP": {
               "type": "testing-standard-item",
               "settings": {
-                "heading": "Finished Product Inspection",
-                "text": "Each batch is checked for construction, fill, and finishing before it ships."
+                "heading": "Water/Color Resistance",
+                "text": "Fabric water resistance and colorfastness \nverified per selected AATCC methods."
               },
               "blocks": {}
             },
             "testing_standard_item_NJNejX": {
               "type": "testing-standard-item",
               "settings": {
-                "heading": "Durability Check",
-                "text": "Seams, covers, and load-bearing parts are tested for repeated use."
+                "heading": "Zipper Durability",
+                "text": "Zipper strength and pull force tested \nper selected ASTM D2061 methods."
               },
               "blocks": {}
             },
             "testing_standard_item_kgqK9Q": {
               "type": "testing-standard-item",
               "settings": {
-                "heading": "Consistency Review",
-                "text": "Samples are compared with the approved specification."
+                "heading": "Fabric Strength",
+                "text": "Tensile and tear resistance tested \nto ensure lasting durability under daily use."
+              },
+              "blocks": {}
+            },
+            "testing_standard_item_HbjeDr": {
+              "type": "testing-standard-item",
+              "name": "t:sections.testing-standards.blocks.item.name",
+              "settings": {
+                "heading": "Foam Resilience",
+                "text": "Compression recovery and aging tested\nto ensure long-term shape retention."
               },
               "blocks": {}
             }
@@ -446,7 +456,8 @@
           "block_order": [
             "testing_standard_item_KPy3wP",
             "testing_standard_item_NJNejX",
-            "testing_standard_item_kgqK9Q"
+            "testing_standard_item_kgqK9Q",
+            "testing_standard_item_HbjeDr"
           ]
         }
       },
