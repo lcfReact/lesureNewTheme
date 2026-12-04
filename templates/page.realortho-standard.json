@@ -334,6 +334,132 @@
         "margin_bottom": "no-indent"
       }
     },
+    "testing_standards_edQmyi": {
+      "type": "testing-standards",
+      "blocks": {
+        "testing_standard_group_ErciLL": {
+          "type": "testing-standard-group",
+          "settings": {
+            "tab_label": "Quantifiable Pressure Relief",
+            "image": "shopify://shop_images/2_cd4d040e-cdf7-4cb6-a7f4-55dc38546dec.png"
+          },
+          "blocks": {
+            "testing_standard_item_Yk7cPT": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Pressure Management",
+                "text": "60% less pressure on key joints on average. \nProven through pressure distribution testing."
+              },
+              "blocks": {}
+            },
+            "testing_standard_item_cNTzBD": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "SGS Tested",
+                "text": "Foam performance verified by SGS per \nselected ASTM D3574 methods for reliability."
+              },
+              "blocks": {}
+            },
+            "testing_standard_item_3hKzVf": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "In-House Lab Tested",
+                "text": "Three-layer foam structure validated\nthrough repeated in-house testing."
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "testing_standard_item_Yk7cPT",
+            "testing_standard_item_cNTzBD",
+            "testing_standard_item_3hKzVf"
+          ]
+        },
+        "testing_standard_group_Gr6XN7": {
+          "type": "testing-standard-group",
+          "settings": {
+            "tab_label": "Traceable Material Safety"
+          },
+          "blocks": {
+            "testing_standard_item_yaRxn8": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "CertiPUR-US",
+                "text": "Foam is certified for content, emissions, and durability."
+              },
+              "blocks": {}
+            },
+            "testing_standard_item_YCQcpN": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Material Traceability",
+                "text": "Certified foam can be traced to its source and production batch."
+              },
+              "blocks": {}
+            },
+            "testing_standard_item_fNzATq": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Restricted Substance Screen",
+                "text": "Materials are screened against restricted substance standards."
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "testing_standard_item_yaRxn8",
+            "testing_standard_item_YCQcpN",
+            "testing_standard_item_fNzATq"
+          ]
+        },
+        "testing_standard_group_UUKTki": {
+          "type": "testing-standard-group",
+          "settings": {
+            "tab_label": "Verifiable Quality Control"
+          },
+          "blocks": {
+            "testing_standard_item_KPy3wP": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Finished Product Inspection",
+                "text": "Each batch is checked for construction, fill, and finishing before it ships."
+              },
+              "blocks": {}
+            },
+            "testing_standard_item_NJNejX": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Durability Check",
+                "text": "Seams, covers, and load-bearing parts are tested for repeated use."
+              },
+              "blocks": {}
+            },
+            "testing_standard_item_kgqK9Q": {
+              "type": "testing-standard-item",
+              "settings": {
+                "heading": "Consistency Review",
+                "text": "Samples are compared with the approved specification."
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "testing_standard_item_KPy3wP",
+            "testing_standard_item_NJNejX",
+            "testing_standard_item_kgqK9Q"
+          ]
+        }
+      },
+      "block_order": [
+        "testing_standard_group_ErciLL",
+        "testing_standard_group_Gr6XN7",
+        "testing_standard_group_UUKTki"
+      ],
+      "name": "t:sections.testing-standards.name",
+      "settings": {
+        "title": "How We Achieve"
+      }
+    },
     "image-carousel": {
       "type": "image-carousel",
       "blocks": {
@@ -412,6 +538,7 @@
     "image_with_text_KefdjJ",
     "image_with_text_bUg3ab",
     "image_with_text_xximiX",
+    "testing_standards_edQmyi",
     "image-carousel"
   ]
 }
