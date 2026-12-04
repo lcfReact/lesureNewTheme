@@ -11,11 +11,41 @@
   "sections": {
     "hero_image_pdWq7b": {
       "type": "hero-image",
+      "blocks": {
+        "slide_cEpT3R": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/banner_4e028723-aad7-437a-80da-2da1598e6cde.png",
+            "image_mobile": "shopify://shop_images/banner_a3081740-c73d-4f6a-9112-9cf0fa6f1501.png",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        },
+        "slide_BP9RVb": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/standard_pc.png",
+            "image_mobile": "shopify://shop_images/standard_app.png",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_cEpT3R",
+        "slide_BP9RVb"
+      ],
       "custom_css": [],
       "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "image": "shopify://shop_images/banner_4e028723-aad7-437a-80da-2da1598e6cde.png",
-        "image_mobile": "shopify://shop_images/banner_a3081740-c73d-4f6a-9112-9cf0fa6f1501.png",
         "background_color": "",
         "desktop_height": "adapt",
         "desktop_custom_height": 0,
