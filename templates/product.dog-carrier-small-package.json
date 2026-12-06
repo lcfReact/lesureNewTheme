@@ -60,45 +60,45 @@
         "dropdown_information_kn4a3k": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Breathable Design",
+            "heading": "Breathable & Comfortable",
             "heading_tag": "h3",
-            "description": "<p>Four zippered doors of this escape proof dog crate give your pet multiple ways to enter and exit their new home. Four high-density mesh windows can provide excellent visibility and ventilation. Roll up and secure the mesh panels with velcro for extra air flow and to check on your furry friend.</p>",
+            "description": "<p>The four-side zippered breathable mesh walls ensure optimal ventilation, providing a comfortable environment for your furry friend. The soft plush mat inside the crate offers a cozy and comfortable space for them to relax and unwind.</p>",
             "default_open": true
           }
         },
         "dropdown_information_wbgYrB": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Portable and Lightweight",
+            "heading": "Breathable Cloud-Like Touch",
             "heading_tag": "h3",
-            "description": "<p>The sturdy yet lightweight frame and fabric make this Large dog crate for car the perfect traveling home for your pooch. This indoor and outdoor dog kennel is equipped with a carrying handle and side pockets to conveniently store treats, leashes, waste bags, and other essentials.It even includes an elastic strap for a water bottle for dogs.<br/><br/></p>",
+            "description": "<p>A perforated top layer and microporous backsheet help release trapped heat and humidity. Ideal for extended or overnight wear, the breathable design helps reduce dampness, friction, and visible redness while keeping long-haired and sensitive dogs comfortable.</p>",
             "default_open": false
           }
         },
         "dropdown_information_kgUQkG": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Built-in Safety Leash",
+            "heading": "Enhanced Safety",
             "heading_tag": "h3",
-            "description": "<p>An interior leash attachment clips to your puppy's collar to keep them secure inside their L dog crate. Side doors feature heavy-duty locking zippers for added safety and security.</p>",
+            "description": "<p>This crate features a sturdy iron frame that maintains structural integrity. Reflective strips on both sides provide visibility for your pet's safety. The self-locking zipper system prevents escapes, while the mesh offers secure containment. An integrated leash adds an additional safety measure.</p>",
             "default_open": false
           }
         },
         "dropdown_information_fN8k8c": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Easy to clean",
+            "heading": "Various Sizes for All Breeds",
             "heading_tag": "h3",
-            "description": "<p>This portable dog crate is made of waterproof PVC material that can be easily wiped clean in seconds. The soft sherpa mattress is removable and washable, making the cleaning and general maintenance a breeze.</p>",
+            "description": "<p>This crate is available in four sizes to accommodate different breeds and sizes of pets. Choose from S (up to 35lbs), M (up to 50lbs), L (up to 70lbs), and XL (up to 90lbs) to find the perfect fit for your furry companion.</p>",
             "default_open": false
           }
         },
         "dropdown_information_tYfaye": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Multiple sizes & Stylish colors",
+            "heading": "Daily Care Made Easy",
             "heading_tag": "h3",
-            "description": "<p>Available in various sizes to ensure your pet has plenty of room to stand and rest comfortably. Choose from chic colors to perfectly match your home decor, car, or camping gear. (Note: Please check the size chart before purchasing!</p>",
+            "description": "<p>Lightweight and easy to pack, these male wraps are ready for whatever the day brings: road trips, vet visits, post-surgery recovery, marking, excited greetings, and those leaky days when his body can't wait.</p>",
             "default_open": false
           }
         },
@@ -230,8 +230,8 @@
         "slide_knW96X": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/12345667.jpg",
-            "image_mobile": "shopify://shop_images/0525A_-08.jpg",
+            "image": "shopify://shop_images/1124_-_Premium_A_-01.jpg",
+            "image_mobile": "shopify://shop_images/1124_-_Premium_A_-08.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -288,7 +288,8 @@
         "slide_L9Ft8N": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/0525A.jpg",
+            "image": "shopify://shop_images/1124_-_Premium_A_-02.jpg",
+            "image_mobile": "shopify://shop_images/1124_-_Premium_A_-09.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -346,8 +347,7 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/0525A_-03_8c15d7a5-7a1e-4a71-b84c-eb5eb470c1de.jpg",
-            "mobile_image": "shopify://shop_images/0525A_-03.jpg",
+            "image": "shopify://shop_images/1124_-_Premium_A_-03.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -398,87 +398,62 @@
         "margin_bottom": "no-indent"
       }
     },
-    "hero_image_ayKYGL": {
-      "type": "hero-image",
+    "media_banner_slider_fPdHab": {
+      "type": "media-banner-slider",
       "blocks": {
-        "slide_NA3CTR": {
+        "slide_N8EqiK": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/0525A_-05.jpg",
+            "show_background_media": true,
+            "image": "shopify://shop_images/1124_-_Premium_A_-03.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
             "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": "",
-            "image_link": "",
-            "image_link_label": ""
-          }
-        },
-        "slide_hafy8C": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/A_831-18.jpg",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": "",
-            "image_link": "",
-            "image_link_label": ""
-          }
-        },
-        "slide_ampG3X": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/0525A_-15_76d805aa-9c1d-4b99-abe5-82adb5cb1d0c.jpg",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": "",
-            "image_link": "",
-            "image_link_label": ""
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
           }
         }
       },
       "block_order": [
-        "slide_NA3CTR",
-        "slide_hafy8C",
-        "slide_ampG3X"
+        "slide_N8EqiK"
       ],
-      "name": "t:sections.hero-image.presets.name",
+      "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
-        "background_color": "#ffffff",
-        "desktop_height": "adapt",
-        "desktop_custom_height": 0,
-        "mobile_height": "adapt",
-        "mobile_custom_height": 0,
-        "image_fit": "contain",
-        "image_fit_mobile": "inherit",
-        "image_position": "center",
-        "image_position_mobile": "center",
-        "overlay_opacity": 0,
-        "heading": "A softer place\nto land",
-        "heading_color": "#ffffff",
-        "heading_size": 5.6,
-        "heading_size_mobile": 2.8,
-        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
-        "text_color": "#ffffff",
-        "text_size": 1.8,
-        "text_size_mobile": 1.4,
-        "text_gap": 16,
-        "text_gap_mobile": 12,
-        "desktop_vertical": "middle",
-        "desktop_horizontal": "center",
-        "mobile_vertical": "middle",
-        "mobile_horizontal": "center",
-        "button_label": "",
-        "link": "",
-        "enable_image_link": true,
-        "image_link": "",
-        "image_link_label": "",
-        "button_background": "#f5d400",
-        "button_text_color": "#171717",
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "anchor_id": ""
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
       }
     },
     "media_banner_slider_hbJRxp": {
@@ -750,7 +725,7 @@
     "hero_image_ebGrpw",
     "hero_image_Xkrrjg",
     "media_banner_slider_qMrhgD",
-    "hero_image_ayKYGL",
+    "media_banner_slider_fPdHab",
     "media_banner_slider_hbJRxp",
     "media_banner_slider_9CN3e3",
     "collapsible_content_QWr3Hx",
