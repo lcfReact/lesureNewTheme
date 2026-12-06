@@ -60,36 +60,36 @@
         "dropdown_information_kn4a3k": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Human-Inspired Safety for Dogs",
+            "heading": "One Pad Lasts All Night",
             "heading_tag": "h3",
-            "description": "<p>Most dog car seats strap around the headrest. One sudden brake and the whole seat lurches forward. Lesure's SafeRide puppy car seat routes your vehicle’s seat belt through its rear panel, anchoring the seat to the same system that protects you through sudden stops, turns, and bumps. Fits most vehicles and swaps between cars in minutes.<br/><br/></p>",
+            "description": "<p>Ever woken up to a wet spot on the floor because the pad couldn’t make it through the night? Each pee pad holds up to 10 cups and locks liquid in for up to 12 hours. Absorbs on contact so paws stay dry. For puppies in training, senior dogs with incontinence, and every accident in between.</p>",
             "default_open": true
           }
         },
         "dropdown_information_kgUQkG": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "A Higher Front for Hard Stops",
+            "heading": "No More Bunched-Up Pads",
             "heading_tag": "h3",
-            "description": "<p>If a pet car seat's front sits too low, hard braking can send your dog over the edge and out of the seat. This car seat for dogs pairs a raised front barrier with size-matched seat depth to create a deeper, more contained space that helps keep your dog securely inside, even when you brake suddenly.<br/><br/></p>",
+            "description": "<p>Put a pad down only to find it bunched up in the corner an hour later? Our adhesive backing grips hard floors firmly so the doggie pad holds its position through every squat, spin, and shuffle. Not recommended for use on carpet or fabric surfaces.</p>",
             "default_open": false
           }
         },
         "dropdown_information_fN8k8c": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Harness-to-Seatbelt Attachment",
+            "heading": "Neutralize Odor, Not Mask It",
             "heading_tag": "h3",
-            "description": "<p>This small dog car seat for dogs comes with a safety leash that also connects to your vehicle's seat belt, helping keep your dog centered with less room to roam or distract you. Use both hooks with a compatible dual-ring car harness, or use the leash’s built-in D-ring to create a Y-shaped single-ring connection.<br/><br/></p>",
+            "description": "<p>Unlike most pads that cover urine smell with fragrance, these training pads use activated charcoal to lock liquid in and absorb odor at the source. The black surface hides stains completely, so there’s nothing to see, nothing to smell. Discreet enough for shared spaces, guest visits, or anywhere you place it.</p>",
             "default_open": false
           }
         },
         "dropdown_information_wbgYrB": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Size-Tuned Booster Height",
+            "heading": "Better for the Planet",
             "heading_tag": "h3",
-            "description": "<p>Small dogs can feel uneasy when they sit too low to see out. XS combines a 5-inch boost with 9-inch depth, while S/M pairs a 3-inch boost with 12-inch depth. These size-specific proportions provide a better window view and a snugger fit for neighborhood rides, park trips, and everyday outings.<br/><br/></p>",
+            "description": "<p>A pad that works shouldn’t cost the planet. Bamboo pulp makes these pads a more sustainable choice without sacrificing absorption or odor control. Built for multi-pet homes and ready to work around the clock, from crate training and long work days to road trips and vet visits.</p>",
             "default_open": false
           }
         },
@@ -108,7 +108,7 @@
             "heading": "You May Also Like",
             "products": [
               "lesure-waterproof-puppy-blanket-for-dog-cat",
-              "lesure-jacquard-dog-bed"
+              "realortho"
             ],
             "card_background": "#ebe3ff",
             "button_background": "#ffd73c"
