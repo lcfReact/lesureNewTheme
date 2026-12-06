@@ -60,45 +60,45 @@
         "dropdown_information_kn4a3k": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "One Pad Lasts All Night",
+            "heading": "Breathable Design",
             "heading_tag": "h3",
-            "description": "<p>Ever woken up to a wet spot on the floor because the pad couldn’t make it through the night? Each pee pad holds up to 10 cups and locks liquid in for up to 12 hours. Absorbs on contact so paws stay dry. For puppies in training, senior dogs with incontinence, and every accident in between.</p>",
+            "description": "<p>Four zippered doors of this escape proof dog crate give your pet multiple ways to enter and exit their new home. Four high-density mesh windows can provide excellent visibility and ventilation. Roll up and secure the mesh panels with velcro for extra air flow and to check on your furry friend.</p>",
             "default_open": true
+          }
+        },
+        "dropdown_information_wbgYrB": {
+          "type": "dropdown_information",
+          "settings": {
+            "heading": "Portable and Lightweight",
+            "heading_tag": "h3",
+            "description": "<p>The sturdy yet lightweight frame and fabric make this Large dog crate for car the perfect traveling home for your pooch. This indoor and outdoor dog kennel is equipped with a carrying handle and side pockets to conveniently store treats, leashes, waste bags, and other essentials.It even includes an elastic strap for a water bottle for dogs.<br/><br/></p>",
+            "default_open": false
           }
         },
         "dropdown_information_kgUQkG": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "No More Bunched-Up Pads",
+            "heading": "Built-in Safety Leash",
             "heading_tag": "h3",
-            "description": "<p>Put a pad down only to find it bunched up in the corner an hour later? Our adhesive backing grips hard floors firmly so the doggie pad holds its position through every squat, spin, and shuffle. Not recommended for use on carpet or fabric surfaces.</p>",
+            "description": "<p>An interior leash attachment clips to your puppy's collar to keep them secure inside their L dog crate. Side doors feature heavy-duty locking zippers for added safety and security.</p>",
             "default_open": false
           }
         },
         "dropdown_information_fN8k8c": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Neutralize Odor, Not Mask It",
+            "heading": "Easy to clean",
             "heading_tag": "h3",
-            "description": "<p>Unlike most pads that cover urine smell with fragrance, these training pads use activated charcoal to lock liquid in and absorb odor at the source. The black surface hides stains completely, so there’s nothing to see, nothing to smell. Discreet enough for shared spaces, guest visits, or anywhere you place it.</p>",
-            "default_open": false
-          }
-        },
-        "dropdown_information_wbgYrB": {
-          "type": "dropdown_information",
-          "settings": {
-            "heading": "Better for the Planet",
-            "heading_tag": "h3",
-            "description": "<p>A pad that works shouldn’t cost the planet. Bamboo pulp makes these pads a more sustainable choice without sacrificing absorption or odor control. Built for multi-pet homes and ready to work around the clock, from crate training and long work days to road trips and vet visits.</p>",
+            "description": "<p>This portable dog crate is made of waterproof PVC material that can be easily wiped clean in seconds. The soft sherpa mattress is removable and washable, making the cleaning and general maintenance a breeze.</p>",
             "default_open": false
           }
         },
         "dropdown_information_tYfaye": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Comfort That Settles Travel Nerves",
+            "heading": "Multiple sizes & Stylish colors",
             "heading_tag": "h3",
-            "description": "<p>Supportive foam help the dog booster car seat hold its shape mile after mile. Soft faux fur, a PP-filled headrest, and a handy pocket round out a cozy den your dog can sink into. It’s the kind of calm that makes vet days less dreaded, holiday road trips more peaceful, and the first ride home with a new rescue a little easier.<br/><br/></p>",
+            "description": "<p>Available in various sizes to ensure your pet has plenty of room to stand and rest comfortably. Choose from chic colors to perfectly match your home decor, car, or camping gear. (Note: Please check the size chart before purchasing!</p>",
             "default_open": false
           }
         },
@@ -131,9 +131,9 @@
         "variant_picker",
         "buy_buttons",
         "dropdown_information_kn4a3k",
+        "dropdown_information_wbgYrB",
         "dropdown_information_kgUQkG",
         "dropdown_information_fN8k8c",
-        "dropdown_information_wbgYrB",
         "dropdown_information_tYfaye",
         "you_may_also_like_tbUQAp",
         "inventory_N84rJV"
@@ -230,8 +230,8 @@
         "slide_knW96X": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Lesure-NightEase-Mobile.png",
-            "image_mobile": "shopify://shop_images/Lesure-NightEase.png",
+            "image": "shopify://shop_images/12345667.jpg",
+            "image_mobile": "shopify://shop_images/0525A_-08.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -282,6 +282,63 @@
         "anchor_id": ""
       }
     },
+    "hero_image_Xkrrjg": {
+      "type": "hero-image",
+      "blocks": {
+        "slide_L9Ft8N": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/0525A.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_L9Ft8N"
+      ],
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "background_color": "#ffffff",
+        "desktop_height": "adapt",
+        "desktop_custom_height": 0,
+        "mobile_height": "adapt",
+        "mobile_custom_height": 0,
+        "image_fit": "contain",
+        "image_fit_mobile": "inherit",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "A softer place\nto land",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
     "media_banner_slider_qMrhgD": {
       "type": "media-banner-slider",
       "blocks": {
@@ -289,7 +346,8 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/15_82c00713-5287-4d8a-9a1a-37e26d80b012.png",
+            "image": "shopify://shop_images/0525A_-03_8c15d7a5-7a1e-4a71-b84c-eb5eb470c1de.jpg",
+            "mobile_image": "shopify://shop_images/0525A_-03.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -346,19 +404,7 @@
         "slide_NA3CTR": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/03.png",
-            "heading": "",
-            "text": "",
-            "button_label": "",
-            "link": "",
-            "image_link": "",
-            "image_link_label": ""
-          }
-        },
-        "slide_kXhbyr": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/16_6895ac20-4ade-408a-90ea-7adaf31b2d07.png",
+            "image": "shopify://shop_images/0525A_-05.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -370,7 +416,7 @@
         "slide_hafy8C": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/A_831-05.jpg",
+            "image": "shopify://shop_images/A_831-18.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -382,7 +428,7 @@
         "slide_ampG3X": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/14_aaa5210e-4e4a-44d9-8800-d9ad66218d18.png",
+            "image": "shopify://shop_images/0525A_-15_76d805aa-9c1d-4b99-abe5-82adb5cb1d0c.jpg",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -394,7 +440,6 @@
       },
       "block_order": [
         "slide_NA3CTR",
-        "slide_kXhbyr",
         "slide_hafy8C",
         "slide_ampG3X"
       ],
@@ -443,7 +488,7 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/488.png",
+            "image": "shopify://shop_images/0525A_-15_76d805aa-9c1d-4b99-abe5-82adb5cb1d0c.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -501,7 +546,7 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/18_bf15d8f1-caf7-4cc6-83d4-30ba15be30b8.png",
+            "image": "shopify://shop_images/0525A_-04_fd563287-5dcc-4197-b643-41aabdf0b650.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -521,64 +566,6 @@
       },
       "block_order": [
         "slide_48RmTU"
-      ],
-      "name": "t:sections.media-banner-slider.presets.name",
-      "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "media_banner_slider_MAB3ke": {
-      "type": "media-banner-slider",
-      "blocks": {
-        "slide_fXL37N": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/04.png",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_fXL37N"
       ],
       "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
@@ -652,6 +639,7 @@
         "accordion_W9TKJ8",
         "accordion_J8WUh9"
       ],
+      "disabled": true,
       "name": "t:sections.collapsible-content.name",
       "settings": {
         "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
@@ -760,11 +748,11 @@
     "sticky_add_to_cart_qmPgiz",
     "product_anchor_nav",
     "hero_image_ebGrpw",
+    "hero_image_Xkrrjg",
     "media_banner_slider_qMrhgD",
     "hero_image_ayKYGL",
     "media_banner_slider_hbJRxp",
     "media_banner_slider_9CN3e3",
-    "media_banner_slider_MAB3ke",
     "collapsible_content_QWr3Hx",
     "17965474930b2e95b7",
     "social-media"
