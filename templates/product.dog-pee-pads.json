@@ -1,0 +1,780 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-product": {
+      "type": "main-product",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "heading_size": "h3"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_tax_info": true
+          }
+        },
+        "description_aM9wGk": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "description": ""
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "pills",
+            "swatch_type": "variant_image",
+            "variant_image_size": "square",
+            "unavailable_options_clickable": false,
+            "enable_linked_products": false,
+            "linked_products_label": "Style"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_quantity": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "dropdown_information_kn4a3k": {
+          "type": "dropdown_information",
+          "settings": {
+            "heading": "Human-Inspired Safety for Dogs",
+            "heading_tag": "h3",
+            "description": "<p>Most dog car seats strap around the headrest. One sudden brake and the whole seat lurches forward. Lesure's SafeRide puppy car seat routes your vehicle’s seat belt through its rear panel, anchoring the seat to the same system that protects you through sudden stops, turns, and bumps. Fits most vehicles and swaps between cars in minutes.<br/><br/></p>",
+            "default_open": true
+          }
+        },
+        "dropdown_information_kgUQkG": {
+          "type": "dropdown_information",
+          "settings": {
+            "heading": "A Higher Front for Hard Stops",
+            "heading_tag": "h3",
+            "description": "<p>If a pet car seat's front sits too low, hard braking can send your dog over the edge and out of the seat. This car seat for dogs pairs a raised front barrier with size-matched seat depth to create a deeper, more contained space that helps keep your dog securely inside, even when you brake suddenly.<br/><br/></p>",
+            "default_open": false
+          }
+        },
+        "dropdown_information_fN8k8c": {
+          "type": "dropdown_information",
+          "settings": {
+            "heading": "Harness-to-Seatbelt Attachment",
+            "heading_tag": "h3",
+            "description": "<p>This small dog car seat for dogs comes with a safety leash that also connects to your vehicle's seat belt, helping keep your dog centered with less room to roam or distract you. Use both hooks with a compatible dual-ring car harness, or use the leash’s built-in D-ring to create a Y-shaped single-ring connection.<br/><br/></p>",
+            "default_open": false
+          }
+        },
+        "dropdown_information_wbgYrB": {
+          "type": "dropdown_information",
+          "settings": {
+            "heading": "Size-Tuned Booster Height",
+            "heading_tag": "h3",
+            "description": "<p>Small dogs can feel uneasy when they sit too low to see out. XS combines a 5-inch boost with 9-inch depth, while S/M pairs a 3-inch boost with 12-inch depth. These size-specific proportions provide a better window view and a snugger fit for neighborhood rides, park trips, and everyday outings.<br/><br/></p>",
+            "default_open": false
+          }
+        },
+        "dropdown_information_tYfaye": {
+          "type": "dropdown_information",
+          "settings": {
+            "heading": "Comfort That Settles Travel Nerves",
+            "heading_tag": "h3",
+            "description": "<p>Supportive foam help the dog booster car seat hold its shape mile after mile. Soft faux fur, a PP-filled headrest, and a handy pocket round out a cozy den your dog can sink into. It’s the kind of calm that makes vet days less dreaded, holiday road trips more peaceful, and the first ride home with a new rescue a little easier.<br/><br/></p>",
+            "default_open": false
+          }
+        },
+        "you_may_also_like_tbUQAp": {
+          "type": "you_may_also_like",
+          "settings": {
+            "heading": "You May Also Like",
+            "products": [
+              "lesure-waterproof-puppy-blanket-for-dog-cat",
+              "lesure-jacquard-dog-bed"
+            ],
+            "card_background": "#ebe3ff",
+            "button_background": "#ffd73c"
+          }
+        },
+        "inventory_N84rJV": {
+          "type": "inventory",
+          "disabled": true,
+          "settings": {
+            "show_inventory_amount": true,
+            "limited_stock": 4
+          }
+        }
+      },
+      "block_order": [
+        "text",
+        "title",
+        "price",
+        "description_aM9wGk",
+        "variant_picker",
+        "buy_buttons",
+        "dropdown_information_kn4a3k",
+        "dropdown_information_kgUQkG",
+        "dropdown_information_fN8k8c",
+        "dropdown_information_wbgYrB",
+        "dropdown_information_tYfaye",
+        "you_may_also_like_tbUQAp",
+        "inventory_N84rJV"
+      ],
+      "settings": {
+        "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
+        "badge_sale_show": true,
+        "badge_sale_type": "percentage",
+        "badge_soldout_show": true,
+        "badge_new_show": false,
+        "badge_custom_show": true,
+        "desktop_alignment": "left",
+        "mobile_alignment": "before",
+        "aspect_ratio": "square",
+        "image_fit": "cover",
+        "thumbs_direction": "vertical",
+        "thumbs_aspect_ratio": "square",
+        "thumbs_image_fit": "cover",
+        "enable_video_looping": false,
+        "enable_video_autoplay": false,
+        "enable_image_zoom_mobile": false,
+        "enable_image_zoom_desktop": true,
+        "show_arrows_desktop": true,
+        "show_arrows_mobile": false,
+        "arrow_color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
+        "padding_top": "xs",
+        "padding_bottom": "l",
+        "anchor_id": "overview"
+      }
+    },
+    "sticky_add_to_cart_qmPgiz": {
+      "type": "sticky-add-to-cart",
+      "name": "t:sections.sticky-add-to-cart.presets.name",
+      "settings": {
+        "enabled": true,
+        "card_background": "#ffffff",
+        "card_text": "#000000",
+        "title_color": "#000000",
+        "button_background": "#101828",
+        "button_text": "#ffffff",
+        "card_radius": 4,
+        "desktop_bottom": 35,
+        "desktop_right": 35,
+        "mobile_bottom": 0
+      }
+    },
+    "product_anchor_nav": {
+      "type": "product-anchor-nav",
+      "blocks": {
+        "overview": {
+          "type": "link",
+          "settings": {
+            "label": "Overview",
+            "anchor_id": "overview"
+          }
+        },
+        "specs": {
+          "type": "link",
+          "disabled": true,
+          "settings": {
+            "label": "Specs",
+            "anchor_id": "specs"
+          }
+        },
+        "faq": {
+          "type": "link",
+          "settings": {
+            "label": "FAQ",
+            "anchor_id": "faq"
+          }
+        },
+        "reviews": {
+          "type": "link",
+          "settings": {
+            "label": "Reviews",
+            "anchor_id": "reviews"
+          }
+        }
+      },
+      "block_order": [
+        "overview",
+        "specs",
+        "faq",
+        "reviews"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195"
+      }
+    },
+    "hero_image_ebGrpw": {
+      "type": "hero-image",
+      "blocks": {
+        "slide_knW96X": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/SafeRide-Combined.png",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_knW96X"
+      ],
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "background_color": "#ffffff",
+        "desktop_height": "adapt",
+        "desktop_custom_height": 0,
+        "mobile_height": "adapt",
+        "mobile_custom_height": 0,
+        "image_fit": "contain",
+        "image_fit_mobile": "inherit",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "A softer place\nto land",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "media_banner_slider_RP6zWw": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_cpwiYG": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "overlay_opacity": 0,
+            "show_video": true,
+            "video": "shopify://files/videos/20260825_LS_ US-宠物床-素色-防缓冲车载窝_VID-SBV（EN版）_FINAL_张季倩茜.mp4",
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_cpwiYG"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_U9W96m": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_acwCNm": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_-05_57ee3ed5-8c76-4195-93a5-2584b074a555.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_acwCNm"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "hero_image_ayKYGL": {
+      "type": "hero-image",
+      "blocks": {
+        "slide_NA3CTR": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/A_-03_5fc01257-48da-4029-959d-28f0f538b69c.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        },
+        "slide_kXhbyr": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/A_-06_edab620d-00ce-4925-8153-397f5f4548ac.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        },
+        "slide_hafy8C": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/A_-21_dd798cce-6aee-41db-a606-4fc5921a6890.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        },
+        "slide_ampG3X": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/A_-22_1815c5b4-c068-456a-9f55-1eda16b42fae.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_NA3CTR",
+        "slide_kXhbyr",
+        "slide_hafy8C",
+        "slide_ampG3X"
+      ],
+      "name": "t:sections.hero-image.presets.name",
+      "settings": {
+        "background_color": "#ffffff",
+        "desktop_height": "adapt",
+        "desktop_custom_height": 0,
+        "mobile_height": "adapt",
+        "mobile_custom_height": 0,
+        "image_fit": "contain",
+        "image_fit_mobile": "inherit",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "A softer place\nto land",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
+      }
+    },
+    "media_banner_slider_qMrhgD": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_c6GC3j": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_-04_7fd19185-9ec0-4d3e-9e39-8fdcfdc27a13.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_c6GC3j"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_MAB3ke": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_fXL37N": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/A_-25_d02af790-60c3-4a1c-820f-7f5fca0d5ea8.jpg",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "Label",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_fXL37N"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 5,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "collapsible_content_QWr3Hx": {
+      "type": "collapsible-content",
+      "blocks": {
+        "accordion_j47PCH": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q1:   Why does the Lesure car seat have a higher front than others?",
+            "answer": "<p>A: &nbsp;For maximum safety. The raised front design acts as a protective barrier, effectively preventing your dog from being thrown forward during sudden stops.</p>",
+            "opened": true
+          }
+        },
+        "accordion_8Qax64": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q2:  Why do we offer two sizes?",
+            "answer": "<p>A: Because a \"one-size-fits-all\" seat isn't safe. Miniature dogs (up to 10 lbs) and small/Medium dogs (up to 25 lbs) need different seat depths and cushion heights. Tailored sizes ensure a safe, snug fit while letting them enjoy the window view.</p>",
+            "opened": false
+          }
+        },
+        "accordion_W9TKJ8": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q3:   Why isn't a bigger car seat always better?",
+            "answer": "<p>A: A snug fit is crucial for safety. Unlike a regular home bed, a car seat needs to hold your dog securely to prevent them from sliding or getting hurt during sudden stops.</p>",
+            "opened": false
+          }
+        },
+        "accordion_J8WUh9": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q4:   Must you use a harness with this car seat?",
+            "answer": "<p>A: YES. Always attach the safety tether to a harness, NEVER a collar. Using a collar poses a severe choking hazard during sudden stops.</p>",
+            "opened": false
+          }
+        },
+        "accordion_jMcE6x": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q5:  Why are there two attachment options (One-Hook & Two-Hook)?",
+            "answer": "<p>A: One-hook is for standard walking harnesses. Two-hook is for specialized car harnesses to distribute pressure evenly during hard braking.</p><p>(Note: Always secure the tether to your car's seatbelt according to the instruction.)</p>",
+            "opened": false
+          }
+        }
+      },
+      "block_order": [
+        "accordion_j47PCH",
+        "accordion_8Qax64",
+        "accordion_W9TKJ8",
+        "accordion_J8WUh9",
+        "accordion_jMcE6x"
+      ],
+      "name": "t:sections.collapsible-content.name",
+      "settings": {
+        "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
+        "show_border_top": false,
+        "show_border_bottom": false,
+        "content_align": "center",
+        "animate_section_header_on_scroll": true,
+        "heading": "Frequently Asked Questions",
+        "heading_level": "h3",
+        "heading_size": "h3",
+        "description": "",
+        "question_size": "h6",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent",
+        "anchor_id": ""
+      }
+    },
+    "17965474930b2e95b7": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_akmUxw": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "real_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_akmUxw"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "social-media": {
+      "type": "social-media",
+      "blocks": {
+        "block_1": {
+          "type": "image",
+          "settings": {
+            "image_link": "",
+            "image_border_radius": "pill"
+          }
+        },
+        "block_2": {
+          "type": "image",
+          "settings": {
+            "image_link": "",
+            "image_border_radius": "pill"
+          }
+        },
+        "block_3": {
+          "type": "image",
+          "settings": {
+            "image_link": "",
+            "image_border_radius": "pill"
+          }
+        },
+        "block_4": {
+          "type": "image",
+          "settings": {
+            "image_link": "",
+            "image_border_radius": "pill"
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4"
+      ],
+      "disabled": true,
+      "settings": {
+        "show_border_top": true,
+        "show_border_bottom": true,
+        "color_scheme": "",
+        "layout": "socials-right",
+        "media_block_color_scheme": "",
+        "show_social_media": true,
+        "socials_img_size": "big",
+        "image_blocks_border_radius": "pill",
+        "socials_img_align": "center",
+        "main_text": "Follow Us",
+        "main_text_font": "heading",
+        "main_text_size": "h3",
+        "text_align": "center",
+        "show_text_underline": true,
+        "enable_text_animation": true,
+        "text_underline_color": "#fedc2d",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent",
+        "anchor_id": "social"
+      }
+    }
+  },
+  "order": [
+    "main-product",
+    "sticky_add_to_cart_qmPgiz",
+    "product_anchor_nav",
+    "hero_image_ebGrpw",
+    "media_banner_slider_RP6zWw",
+    "media_banner_slider_U9W96m",
+    "hero_image_ayKYGL",
+    "media_banner_slider_qMrhgD",
+    "media_banner_slider_MAB3ke",
+    "collapsible_content_QWr3Hx",
+    "17965474930b2e95b7",
+    "social-media"
+  ]
+}
