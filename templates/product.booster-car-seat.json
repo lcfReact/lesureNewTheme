@@ -60,45 +60,45 @@
         "dropdown_information_kn4a3k": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "3-in-1 Flexibility",
+            "heading": "Human-Inspired Safety for Dogs",
             "heading_tag": "h3",
-            "description": "<p>Switch up your lounging game with our 3-in-1 Folding Human Dog Bed! Seamlessly transform between a cozy Classic Bed, a laid-back Lounge Bed, and a chic Sofa. Perfect for naps, cuddling, reading, or gaming in any room. It’s the ultimate spot for comfort and versatility, fitting right into your living room, bedroom, or office<br/><br/></p>",
+            "description": "<p>Most dog car seats strap around the headrest. One sudden brake and the whole seat lurches forward. Lesure's SafeRide puppy car seat routes your vehicle’s seat belt through its rear panel, anchoring the seat to the same system that protects you through sudden stops, turns, and bumps. Fits most vehicles and swaps between cars in minutes.<br/><br/></p>",
             "default_open": true
           }
         },
         "dropdown_information_kgUQkG": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Double the Bolster",
+            "heading": "A Higher Front for Hard Stops",
             "heading_tag": "h3",
-            "description": "<p>Experience superior support with our convertible design. Unlike others, our bolster offers double-layered enhanced support in both Sofa and Lounge Bed modes. Plus, the high-quality plush fabric feels incredibly soft, making every moment on this bed pure bliss, like hugging a cloud<br/><br/></p>",
+            "description": "<p>If a pet car seat's front sits too low, hard braking can send your dog over the edge and out of the seat. This car seat for dogs pairs a raised front barrier with size-matched seat depth to create a deeper, more contained space that helps keep your dog securely inside, even when you brake suddenly.<br/><br/></p>",
             "default_open": false
           }
         },
         "dropdown_information_fN8k8c": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Orthopedic Bliss for You and Your Pet",
+            "heading": "Harness-to-Seatbelt Attachment",
             "heading_tag": "h3",
-            "description": "<p>Get the rest you deserve with our Human Dog Bed’s high-density egg crate foam. This orthopedic wonder evenly distributes weight, relieving pressure on joints for both you and your furry buddy. It’s a must-have for comfort lovers, turning any lounging session into a rejuvenating retreat<br/><br/></p>",
+            "description": "<p>This small dog car seat for dogs comes with a safety leash that also connects to your vehicle's seat belt, helping keep your dog centered with less room to roam or distract you. Use both hooks with a compatible dual-ring car harness, or use the leash’s built-in D-ring to create a Y-shaped single-ring connection.<br/><br/></p>",
             "default_open": false
           }
         },
         "dropdown_information_wbgYrB": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Waterproof and Easy-to-Clean",
+            "heading": "Size-Tuned Booster Height",
             "heading_tag": "h3",
-            "description": "<p>Spills and accidents are no problem with our waterproof cover. The durable, zippered cover keeps the foam fresh and protected. When it’s time for a clean, just remove the cover and toss it in the washing machine. Simple maintenance means more time to chill and less time worrying about messes<br/><br/></p>",
+            "description": "<p>Small dogs can feel uneasy when they sit too low to see out. XS combines a 5-inch boost with 9-inch depth, while S/M pairs a 3-inch boost with 12-inch depth. These size-specific proportions provide a better window view and a snugger fit for neighborhood rides, park trips, and everyday outings.<br/><br/></p>",
             "default_open": false
           }
         },
         "dropdown_information_tYfaye": {
           "type": "dropdown_information",
           "settings": {
-            "heading": "Safe Comfort, Guaranteed",
+            "heading": "Comfort That Settles Travel Nerves",
             "heading_tag": "h3",
-            "description": "<p>Sleep easy knowing our Human Dog Bed is safe to use. Made with CertiPUR-US certified foam and OEKO-TEX Standard 100（24.HCN.46956 ） certified materials, ensuring safety standards. The bolster chopped foam is recycled and sourced from leftover mattress production<br/><br/></p>",
+            "description": "<p>Supportive foam help the dog booster car seat hold its shape mile after mile. Soft faux fur, a PP-filled headrest, and a handy pocket round out a cozy den your dog can sink into. It’s the kind of calm that makes vet days less dreaded, holiday road trips more peaceful, and the first ride home with a new rescue a little easier.<br/><br/></p>",
             "default_open": false
           }
         },
@@ -109,7 +109,9 @@
             "products": [
               "lesure-waterproof-puppy-blanket-for-dog-cat",
               "lesure-jacquard-dog-bed"
-            ]
+            ],
+            "card_background": "#ebe3ff",
+            "button_background": "#ffd73c"
           }
         },
         "inventory_N84rJV": {
