@@ -290,7 +290,7 @@
             "show_background_media": true,
             "overlay_opacity": 0,
             "show_video": true,
-            "video": "shopify://files/videos/20260825_LS_ US-宠物床-素色-防缓冲车载窝_VID-H2U（EN版）_FINAL_张季倩茜.mp4",
+            "video": "shopify://files/videos/20260825_LS_ US-宠物床-素色-防缓冲车载窝_VID-SBV（EN版）_FINAL_张季倩茜.mp4",
             "heading": "",
             "heading_tag": "h2",
             "heading_size": "h2",
@@ -346,8 +346,7 @@
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/A_-02_6bec902c-1aeb-4284-b972-c092d7d87112.jpg",
-            "mobile_image": "shopify://shop_images/A_-13_3bc4f343-511d-4a7f-b3b7-3b59937ef80b.jpg",
+            "image": "shopify://shop_images/A_-05_57ee3ed5-8c76-4195-93a5-2584b074a555.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -398,96 +397,110 @@
         "margin_bottom": "no-indent"
       }
     },
-    "media_banner_slider_MCfjBw": {
-      "type": "media-banner-slider",
+    "hero_image_ayKYGL": {
+      "type": "hero-image",
       "blocks": {
-        "slide_jwqVpb": {
+        "slide_NA3CTR": {
           "type": "slide",
           "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_-03_6cc49278-bbfb-4af1-ad56-975330b989fa.jpg",
-            "mobile_image": "shopify://shop_images/A_-14_0598bf82-98be-420b-9514-5e9da2aefeef.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
+            "image": "shopify://shop_images/A_-03_5fc01257-48da-4029-959d-28f0f538b69c.jpg",
             "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        },
+        "slide_kXhbyr": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/A_-06_edab620d-00ce-4925-8153-397f5f4548ac.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        },
+        "slide_hafy8C": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/A_-21_dd798cce-6aee-41db-a606-4fc5921a6890.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
+          }
+        },
+        "slide_ampG3X": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/A_-22_1815c5b4-c068-456a-9f55-1eda16b42fae.jpg",
+            "heading": "",
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
       "block_order": [
-        "slide_jwqVpb"
+        "slide_NA3CTR",
+        "slide_kXhbyr",
+        "slide_hafy8C",
+        "slide_ampG3X"
       ],
-      "name": "t:sections.media-banner-slider.presets.name",
+      "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
+        "background_color": "#ffffff",
+        "desktop_height": "adapt",
+        "desktop_custom_height": 0,
+        "mobile_height": "adapt",
+        "mobile_custom_height": 0,
+        "image_fit": "contain",
+        "image_fit_mobile": "inherit",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "A softer place\nto land",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
+        "button_background": "#f5d400",
+        "button_text_color": "#171717",
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
       }
     },
     "media_banner_slider_qMrhgD": {
       "type": "media-banner-slider",
       "blocks": {
-        "slide_gpUKmj": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_-32_893c2a6f-7613-4113-81ef-ba7851d35e8d.jpg",
-            "mobile_image": "shopify://shop_images/A_-18_68c858d9-364f-4ef3-9e9c-1025a267cf20.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
         "slide_c6GC3j": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/A_-31_7113690e-145d-485f-b443-155fbfe2b193.jpg",
-            "mobile_image": "shopify://shop_images/A_-34.jpg",
+            "image": "shopify://shop_images/A_-04_7fd19185-9ec0-4d3e-9e39-8fdcfdc27a13.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -506,7 +519,6 @@
         }
       },
       "block_order": [
-        "slide_gpUKmj",
         "slide_c6GC3j"
       ],
       "name": "t:sections.media-banner-slider.presets.name",
@@ -539,15 +551,14 @@
         "margin_bottom": "no-indent"
       }
     },
-    "media_banner_slider_eECqnP": {
+    "media_banner_slider_MAB3ke": {
       "type": "media-banner-slider",
       "blocks": {
-        "slide_N9bmT6": {
+        "slide_fXL37N": {
           "type": "slide",
           "settings": {
             "show_background_media": true,
-            "image": "shopify://shop_images/A_-29_d1ff2528-0521-4203-98ac-affc97c9ee87.jpg",
-            "mobile_image": "shopify://shop_images/A_-27_32369384-1d77-45e2-8ff5-fd8c7af28dfa.jpg",
+            "image": "shopify://shop_images/A_-25_d02af790-60c3-4a1c-820f-7f5fca0d5ea8.jpg",
             "overlay_opacity": 0,
             "show_video": false,
             "heading": "",
@@ -566,7 +577,7 @@
         }
       },
       "block_order": [
-        "slide_N9bmT6"
+        "slide_fXL37N"
       ],
       "name": "t:sections.media-banner-slider.presets.name",
       "settings": {
@@ -819,9 +830,9 @@
     "hero_image_ebGrpw",
     "media_banner_slider_RP6zWw",
     "media_banner_slider_U9W96m",
-    "media_banner_slider_MCfjBw",
+    "hero_image_ayKYGL",
     "media_banner_slider_qMrhgD",
-    "media_banner_slider_eECqnP",
+    "media_banner_slider_MAB3ke",
     "collapsible_content_QWr3Hx",
     "collections_list_dbR3nV",
     "social-media"
