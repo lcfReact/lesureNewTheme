@@ -615,32 +615,40 @@
         "accordion_j47PCH": {
           "type": "accordion",
           "settings": {
-            "question": "Is there a weight limit for Lesure litter box?",
-            "answer": "<p>Must be used with cats weighing at least 3.3 lbs (1.5 kg) and taller than 6 inches.<br/><br/></p>",
+            "question": "Q1:   Why does the Lesure car seat have a higher front than others?",
+            "answer": "<p>A: &nbsp;For maximum safety. The raised front design acts as a protective barrier, effectively preventing your dog from being thrown forward during sudden stops.</p>",
             "opened": true
           }
         },
         "accordion_8Qax64": {
           "type": "accordion",
           "settings": {
-            "question": "How does it keep my cat safe?",
-            "answer": "<p>Equipped with 6 sweeping infrared sensors for instant safety, day or night. The Pinch-Free Rotation System keeps gear movement within a safe angle, preventing pinching for a worry-free cat experience.</p>",
+            "question": "Q2:  Why do we offer two sizes?",
+            "answer": "<p>A: Because a \"one-size-fits-all\" seat isn't safe. Miniature dogs (up to 10 lbs) and small/Medium dogs (up to 25 lbs) need different seat depths and cushion heights. Tailored sizes ensure a safe, snug fit while letting them enjoy the window view.</p>",
             "opened": false
           }
         },
         "accordion_W9TKJ8": {
           "type": "accordion",
           "settings": {
-            "question": "What types of cat litter should I use for Lesure litter box?",
-            "answer": "<p>Comes with two litter sifters: Vertical Strip Mesh for tofu/mixed litter, Butterfly Mesh for mineral/bentonite litter.</p>",
+            "question": "Q3:   Why isn't a bigger car seat always better?",
+            "answer": "<p>A: A snug fit is crucial for safety. Unlike a regular home bed, a car seat needs to hold your dog securely to prevent them from sliding or getting hurt during sudden stops.</p>",
             "opened": false
           }
         },
         "accordion_J8WUh9": {
           "type": "accordion",
           "settings": {
-            "question": "How do I train my cat to use Lesure litter box?",
-            "answer": "<p>Most cats adapt easily, but some may need time to get used to the new litter box. Follow these tips to help your cat transition smoothly:</p><ol><li><strong>Place Side by Side: </strong>Keep the new litter box next to the old one. Allow your cat to use both for at least a week (longer if needed, depending on temperament).</li><li><strong>Mix in Familiar Litter: </strong>Add a small amount of old litter to the new box to create a familiar scent.</li><li><strong>Adjust Cleaning Frequency: </strong>Reduce cleaning of the old litter box, since cats prefer clean litter.</li><li><strong>Remove the Old Box: </strong>Once your cat consistently uses the new box, remove the old one.<br/><br/></li></ol>",
+            "question": "Q4:   Must you use a harness with this car seat?",
+            "answer": "<p>A: YES. Always attach the safety tether to a harness, NEVER a collar. Using a collar poses a severe choking hazard during sudden stops.</p>",
+            "opened": false
+          }
+        },
+        "accordion_jMcE6x": {
+          "type": "accordion",
+          "settings": {
+            "question": "Q5:  Why are there two attachment options (One-Hook & Two-Hook)?",
+            "answer": "<p>A: One-hook is for standard walking harnesses. Two-hook is for specialized car harnesses to distribute pressure evenly during hard braking.</p><p>(Note: Always secure the tether to your car's seatbelt according to the instruction.)</p>",
             "opened": false
           }
         }
@@ -649,9 +657,9 @@
         "accordion_j47PCH",
         "accordion_8Qax64",
         "accordion_W9TKJ8",
-        "accordion_J8WUh9"
+        "accordion_J8WUh9",
+        "accordion_jMcE6x"
       ],
-      "disabled": true,
       "name": "t:sections.collapsible-content.name",
       "settings": {
         "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
