@@ -37,15 +37,47 @@
                   {% endunless %}
                   {{ block.shopify_attributes }}
                 >
-                  <div class="scroll-features__media">
-                    {% if block.settings.image != blank %}
-                      {% liquid
-                        assign image_loading = 'lazy'
-                        assign image_alt = block.settings.image.alt | default: block.settings.title
-                        if forloop.first
-                          assign image_loading = 'eager'
-                        endif
-                      %}
+                  {% liquid
+                    assign image_loading = 'lazy'
+                    if forloop.first
+                      assign image_loading = 'eager'
+                    endif
+                    assign cover_image = block.settings.cover
+                    if block.settings.video != blank and cover_image == blank
+                      assign cover_image = block.settings.image
+                    endif
+                  %}
+                  <div class="scroll-features__media{% if block.settings.video != blank %} has-video{% endif %}{% if block.settings.video != blank and cover_image != blank %} has-cover{% endif %}">
+                    {% if block.settings.video != blank %}
+                      {{
+                        block.settings.video
+                        | video_tag: image_size: '1600x', controls: false, class: 'scroll-features__video'
+                      }}
+                      {% if cover_image != blank %}
+                        {% assign image_alt = cover_image.alt | default: block.settings.title %}
+                        {{
+                          cover_image
+                          | image_url: width: 1800
+                          | image_tag:
+                            class: 'scroll-features__cover',
+                            widths: '400, 600, 800, 1000, 1400, 1800',
+                            sizes: '(min-width: 990px) 42vw, 92vw',
+                            loading: image_loading,
+                            alt: image_alt
+                        }}
+                      {% endif %}
+                      <button
+                        type="button"
+                        class="scroll-features__play"
+                        data-play
+                        aria-label="{{ 'general.scroll_features.play_video' | t }}"
+                      >
+                        <svg viewBox="0 0 32 44" aria-hidden="true" focusable="false">
+                          <path fill="currentColor" d="M2.4 2.6C1.1 1.8 0 2.6 0 4.1v35.8c0 1.5 1.1 2.3 2.4 1.5L30.2 23.5c1.3-.8 1.3-2.2 0-3L2.4 2.6z"/>
+                        </svg>
+                      </button>
+                    {% elsif block.settings.image != blank %}
+                      {% assign image_alt = block.settings.image.alt | default: block.settings.title %}
                       {{
                         block.settings.image
                         | image_url: width: 1800
@@ -68,6 +100,13 @@
                       <div class="scroll-features__description">{{ block.settings.text | newline_to_br }}</div>
                     {% endif %}
                   </div>
+                  {% if feature_count > 1 %}
+                    <div class="scroll-features__dots" aria-hidden="true">
+                      {% for dot_block in section.blocks %}
+                        <span class="scroll-features__dot{% if dot_block.id == block.id %} is-active{% endif %}"></span>
+                      {% endfor %}
+                    </div>
+                  {% endif %}
                 </article>
               {% endfor %}
             </div>
@@ -101,13 +140,13 @@
 
   @media (prefers-reduced-motion: no-preference) {
     scroll-product-features:not([data-static='true']) {
-      height: calc(100svh + (var(--count) - 1) * var(--step));
+      height: calc(100svh - var(--spf-sticky-offset, 0px) + (var(--count) - 1) * var(--step));
     }
 
     scroll-product-features:not([data-static='true']) .scroll-features__pin {
       position: sticky;
-      top: 0;
-      height: 100svh;
+      top: var(--spf-sticky-offset, 0px);
+      height: calc(100svh - var(--spf-sticky-offset, 0px));
     }
   }
 
@@ -127,10 +166,11 @@
     align-items: stretch;
     gap: 1.6rem;
     box-sizing: border-box;
-    width: 100%;
-    max-height: 100%;
+    width: min(1540px, 100%);
+    max-height: none;
+    margin-inline: auto;
     padding: 1.6rem;
-    border-radius: 2rem;
+    border-radius: 4px;
     background: var(--spf-card, #ede6fd);
   }
 
@@ -143,7 +183,7 @@
   .scroll-features__slide {
     grid-area: 1 / 1;
     display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    grid-template-columns: minmax(0, 772fr) minmax(0, 649fr);
     gap: 2.4rem 4.8rem;
     align-items: center;
     min-width: 0;
@@ -161,25 +201,93 @@
   .scroll-features__media {
     position: relative;
     overflow: hidden;
-    aspect-ratio: 3 / 2;
-    border-radius: 1.2rem;
+    width: 100%;
+    aspect-ratio: 772 / 632;
+    border-radius: 4px;
     background: rgba(23, 23, 23, 0.04);
   }
 
-  .scroll-features__image {
+  .scroll-features__image,
+  .scroll-features__video,
+  .scroll-features__cover {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
   }
 
-  .scroll-features__media .scroll-features__image {
+  .scroll-features__media .scroll-features__image,
+  .scroll-features__media .scroll-features__video,
+  .scroll-features__media .scroll-features__cover {
     position: absolute;
     inset: 0;
   }
 
+  .scroll-features__media.has-video {
+    cursor: pointer;
+  }
+
+  .scroll-features__video::-webkit-media-controls-overlay-play-button,
+  .scroll-features__video::-webkit-media-controls-start-playback-button {
+    display: none;
+    -webkit-appearance: none;
+  }
+
+  .scroll-features__media.has-cover:not(.is-playing) .scroll-features__video {
+    opacity: 0;
+  }
+
+  .scroll-features__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: #6c47ff;
+    box-shadow: 0 8px 24px rgba(23, 23, 23, 0.16);
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease, visibility 0.2s ease;
+  }
+
+  .scroll-features__play svg {
+    display: block;
+    width: 36px;
+    height: 50px;
+    transform: translate(6px);
+  }
+
+  .scroll-features__play:hover {
+    transform: translate(-50%, -50%) scale(1.06);
+  }
+
+  .scroll-features__play:focus-visible {
+    outline: 2px solid #6c47ff;
+    outline-offset: 3px;
+  }
+
+  .scroll-features__media.is-playing .scroll-features__cover,
+  .scroll-features__media.is-playing .scroll-features__play {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
   .scroll-features__copy {
     min-width: 0;
+  }
+
+  .scroll-features__dots {
+    display: none;
   }
 
   .scroll-features__title {
@@ -226,66 +334,169 @@
 
   @media screen and (min-width: 990px) {
     .scroll-features__card {
-      padding: 2.4rem 2rem 2.4rem 2.4rem;
+      width: min(1540px, 100%);
+      margin-inline: auto;
+      padding: 50px 28px 50px 73px;
+      gap: 57px;
+    }
+
+    .scroll-features__slide {
+      grid-template-columns: minmax(0, 772fr) minmax(0, 538fr);
+      column-gap: 57px;
+      align-items: center;
+    }
+
+    .scroll-features__media {
+      width: 100%;
+      aspect-ratio: 772 / 632;
+    }
+
+    .scroll-features__copy {
+      margin-top: 46px;
     }
 
     .scroll-features__title {
-      font-size: 2.8rem;
+      margin: 0 0 44px;
+      font-size: 35px;
+      line-height: 40px;
     }
 
     .scroll-features__description {
-      font-size: 1.6rem;
+      font-size: 25px;
+      line-height: 1.5;
+    }
+
+    .scroll-features__progress {
+      width: 15px;
+      margin: 0;
+    }
+  }
+
+  @media screen and (min-width: 1600px) {
+    .scroll-features__progress {
+      align-self: flex-start;
+      height: 632px;
+      margin-top: 8px;
     }
   }
 
   @media screen and (max-width: 749px) {
-    scroll-product-features:not([data-static='true']) .scroll-features__pin .container {
-      height: 100%;
-      display: flex;
-      align-items: stretch;
+    scroll-product-features:not([data-static='true']),
+    scroll-product-features[data-static='true'] {
+      height: auto;
     }
 
-    scroll-product-features:not([data-static='true']) .scroll-features__card {
-      height: 100%;
-      min-height: 0;
+    scroll-product-features:not([data-static='true']) .scroll-features__pin,
+    scroll-product-features[data-static='true'] .scroll-features__pin {
+      position: relative;
+      top: auto;
+      height: auto;
+      align-items: stretch;
+      padding: 0;
     }
 
     .scroll-features__card {
-      gap: 1.2rem;
-      padding: 1.2rem;
+      display: block;
+      width: 100%;
+      max-width: none;
+      gap: 0;
+      padding: 0;
+      background: transparent;
     }
 
     .scroll-features__slides {
-      height: 100%;
-      min-height: 0;
+      display: flex;
+      flex-direction: row;
+      gap: 0;
+      height: auto;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+
+    .scroll-features__slides::-webkit-scrollbar {
+      display: none;
     }
 
     .scroll-features__slide {
-      grid-template-columns: minmax(0, 1fr);
-      grid-template-rows: minmax(0, 1fr) auto;
-      gap: 1.6rem;
-      align-items: stretch;
-      height: 100%;
-      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      flex: 0 0 100%;
+      grid-area: auto;
+      grid-template-columns: none;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      gap: 0;
+      box-sizing: border-box;
+      padding: 14px 20px 12px;
+      border-radius: 4px;
+      background: var(--spf-card, #ede6fd);
+      opacity: 1;
+      pointer-events: auto;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
     }
 
     .scroll-features__media {
-      aspect-ratio: auto;
-      height: 100%;
-      min-height: 14rem;
+      width: 100%;
+      aspect-ratio: 299 / 284;
+    }
+
+    .scroll-features__play {
+      width: 56px;
+      height: 56px;
+    }
+
+    .scroll-features__play svg {
+      width: 28px;
+      height: 39px;
+      transform: translateX(6px);
+    }
+
+    .scroll-features__copy {
+      margin-top: 13px;
+      text-align: center;
     }
 
     .scroll-features__title {
-      margin-bottom: 0.8rem;
-      font-size: 2rem;
+      margin: 0;
+      font-size: 20px;
+      line-height: 40px;
+      text-align: center;
     }
 
     .scroll-features__description {
-      font-size: 1.4rem;
+      max-width: 275px;
+      margin: 0 auto;
+      font-size: 12px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .scroll-features__dots {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      margin-top: 26px;
+    }
+
+    .scroll-features__dot {
+      display: block;
+      width: 9px;
+      height: 9px;
+      border-radius: 9px;
+      background: #f9f9f9;
+    }
+
+    .scroll-features__dot.is-active {
+      width: 27px;
+      background: var(--spf-progress, #ffd73c);
     }
 
     .scroll-features__progress {
-      margin: 0.8rem 0;
+      display: none;
     }
   }
 
@@ -314,7 +525,7 @@
     }
 
     .scroll-features__media {
-      aspect-ratio: 3 / 2;
+      aspect-ratio: 772 / 632;
       height: auto;
     }
 
@@ -337,13 +548,19 @@
         this.ticking = false;
         this.lockUntil = 0;
         this.reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        this.bindVideos();
 
-        if (this.count <= 1 || this.reduceMotion) {
+        if (this.count <= 1 || this.reduceMotion || window.matchMedia('(max-width: 749px)').matches) {
           this.dataset.static = 'true';
-          this.setIndex(0);
+          this.slides.forEach((slide) => {
+            slide.classList.add('is-active');
+            slide.setAttribute('aria-hidden', 'false');
+          });
+          this.index = 0;
           return;
         }
 
+        this.syncOffset();
         this.onScroll = () => {
           if (this.ticking) return;
           this.ticking = true;
@@ -351,6 +568,10 @@
             this.ticking = false;
             this.updateFromScroll();
           });
+        };
+        this.onResize = () => {
+          this.syncOffset();
+          this.onScroll();
         };
         this.onBlockSelect = (event) => {
           if (!this.contains(event.target)) return;
@@ -361,19 +582,27 @@
         };
 
         window.addEventListener('scroll', this.onScroll, { passive: true });
-        window.addEventListener('resize', this.onScroll);
+        window.addEventListener('resize', this.onResize);
         document.addEventListener('shopify:block:select', this.onBlockSelect);
         this.updateFromScroll();
       }
 
       disconnectedCallback() {
-        if (this.onScroll) {
-          window.removeEventListener('scroll', this.onScroll);
-          window.removeEventListener('resize', this.onScroll);
+        if (this.onScroll) window.removeEventListener('scroll', this.onScroll);
+        if (this.onResize) window.removeEventListener('resize', this.onResize);
+        if (this.onBlockSelect) document.removeEventListener('shopify:block:select', this.onBlockSelect);
+      }
+
+      syncOffset() {
+        let offset = 0;
+        const header = document.querySelector('.shopify-section-header');
+        if (header) {
+          const position = getComputedStyle(header).position;
+          if (position === 'sticky' || position === 'fixed') {
+            offset = header.getBoundingClientRect().height;
+          }
         }
-        if (this.onBlockSelect) {
-          document.removeEventListener('shopify:block:select', this.onBlockSelect);
-        }
+        this.style.setProperty('--spf-sticky-offset', `${Math.round(offset)}px`);
       }
 
       updateFromScroll() {
@@ -398,10 +627,60 @@
           const active = Number(slide.dataset.index) === next;
           slide.classList.toggle('is-active', active);
           slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+          if (!active) this.pauseSlide(slide);
         });
         if (this.progress) {
           this.progress.setAttribute('aria-valuenow', String(next + 1));
         }
+      }
+
+      bindVideos() {
+        this.querySelectorAll('.scroll-features__media.has-video').forEach((media) => {
+          const video = media.querySelector('video');
+          if (!video) return;
+          video.playsInline = true;
+          video.controls = false;
+          video.removeAttribute('controls');
+          video.setAttribute('playsinline', '');
+          video.addEventListener('ended', () => {
+            media.classList.remove('is-playing');
+            video.currentTime = 0;
+          });
+          media.addEventListener('click', () => {
+            if (media.classList.contains('is-playing')) {
+              video.pause();
+              media.classList.remove('is-playing');
+              return;
+            }
+            this.playMedia(media);
+          });
+        });
+      }
+
+      playMedia(media) {
+        const video = media ? media.querySelector('video') : null;
+        if (!video) return;
+        this.querySelectorAll('.scroll-features__media.has-video').forEach((item) => {
+          if (item === media) return;
+          this.pauseSlide(item);
+        });
+        media.classList.add('is-playing');
+        const pending = video.play();
+        if (pending && typeof pending.catch === 'function') {
+          pending.catch(() => {
+            media.classList.remove('is-playing');
+          });
+        }
+      }
+
+      pauseSlide(slide) {
+        const media = slide.classList && slide.classList.contains('scroll-features__media')
+          ? slide
+          : slide.querySelector('.scroll-features__media');
+        if (!media) return;
+        const video = media.querySelector('video');
+        if (video && !video.paused) video.pause();
+        media.classList.remove('is-playing');
       }
     }
 
@@ -529,6 +808,17 @@
           "type": "image_picker",
           "id": "image",
           "label": "t:sections.scroll-product-features.blocks.feature.settings.image.label"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "t:sections.scroll-product-features.blocks.feature.settings.video.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "cover",
+          "label": "t:sections.scroll-product-features.blocks.feature.settings.cover.label",
+          "info": "t:sections.scroll-product-features.blocks.feature.settings.cover.info"
         },
         {
           "type": "text",

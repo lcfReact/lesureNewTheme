@@ -58,7 +58,8 @@
       "tab": "Tab"
     },
     "scroll_features": {
-      "progress": "Feature progress"
+      "progress": "Feature progress",
+      "play_video": "Play video"
     },
     "search": {
       "search": "Search",

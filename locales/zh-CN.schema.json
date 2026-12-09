@@ -5384,6 +5384,13 @@
             "image": {
               "label": "图片"
             },
+            "video": {
+              "label": "视频"
+            },
+            "cover": {
+              "label": "封面图",
+              "info": "视频播放前显示。未上传时使用图片。"
+            },
             "title": {
               "label": "标题",
               "default": "卖点"

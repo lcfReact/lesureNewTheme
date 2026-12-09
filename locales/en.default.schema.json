@@ -5384,6 +5384,13 @@
             "image": {
               "label": "Image"
             },
+            "video": {
+              "label": "Video"
+            },
+            "cover": {
+              "label": "Cover image",
+              "info": "Shown before the video plays. If empty, the image is used."
+            },
             "title": {
               "label": "Heading",
               "default": "Feature"
