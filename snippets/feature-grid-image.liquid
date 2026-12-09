@@ -1,0 +1,44 @@
+{%- liquid
+  assign desktop_image = blank
+  assign mobile_image = blank
+  if block != blank
+    assign desktop_image = block.settings.image
+    assign mobile_image = block.settings.image_mobile
+  endif
+  if mobile_image == blank
+    assign mobile_image = desktop_image
+  endif
+  if desktop_image == blank
+    assign desktop_image = mobile_image
+  endif
+-%}
+
+<div
+  class="feature-grid__media"
+  {% if block != blank %}
+    {{ block.shopify_attributes }}
+  {% endif %}
+>
+  {%- if desktop_image != blank -%}
+    <picture>
+      {%- if block.settings.image_mobile != blank -%}
+        <source
+          media="(max-width: 749px)"
+          srcset="{{ block.settings.image_mobile | image_url: width: 800 }} 800w, {{ block.settings.image_mobile | image_url: width: 1200 }} 1200w"
+          sizes="100vw"
+        >
+      {%- endif -%}
+      {{
+        desktop_image
+        | image_url: width: 2000
+        | image_tag:
+          loading: 'lazy',
+          widths: '400, 600, 800, 1000, 1400, 1800, 2000',
+          sizes: '(min-width: 750px) 963px, 100vw',
+          alt: desktop_image.alt
+      }}
+    </picture>
+  {%- else -%}
+    {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+  {%- endif -%}
+</div>

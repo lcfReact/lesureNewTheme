@@ -7,6 +7,23 @@
 {% style %}
   {% render 'section-padding' %}
   {% render 'section-margin' %}
+
+  #shopify-section-{{ section.id }} {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  #shopify-section-{{ section.id }} .section-{{ section.id }}-padding {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  @media screen and (min-width: 750px) {
+    #shopify-section-{{ section.id }} {
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+  }
 {% endstyle %}
 
 {% comment %} calculate aspect ratio for compare-slider container {% endcomment %}
@@ -125,29 +142,7 @@
 
 <section class="compare section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} background">
   <div class="compare-wrapper compare-wrapper--{{ section.settings.layout_type }} container">
-    <div class="compare__info">
-      {%- if section.settings.heading != blank -%}
-        <{{ section.settings.heading_level }} class="compare__title {{ section.settings.heading_size }}">
-          {{ section.settings.heading }}
-        </{{ section.settings.heading_level }}>
-      {%- endif -%}
-
-      {%- if section.settings.description != blank -%}
-        <p class="compare__description body-normal">
-          {{ section.settings.description }}
-        </p>
-      {%- endif -%}
-
-      {%- if section.settings.show_button -%}
-        {% render 'button',
-          btn_label: section.settings.button_label,
-          btn_style: section.settings.button_style,
-          btn_link: section.settings.button_link,
-          class: 'compare__button'
-        %}
-      {%- endif -%}
-    </div>
-
+    <div class="compare__media">
     <div
       class="compare__images{% if only_one_section_image != blank %} {{ only_color_scheme }} background{% endif %}"
       style="--padding-bottom-mobile: {{ padding_bottom_mobile }}%; --padding-bottom-desktop: {{ padding_bottom_desktop }}%;"
@@ -284,9 +279,8 @@
             {%- endif -%}
           </div>
 
-          <div class="compare__handle" slot="handle" tabindex="0">
-            {% render 'icon-compare' %}
-            {% render 'icon-compare' %}
+          <div class="compare__handle" slot="handle" tabindex="0" aria-hidden="true">
+            <span class="compare__handle-line"></span>
           </div>
         </img-comparison-slider>
       {%- elsif only_one_section_image != blank -%}
@@ -429,14 +423,55 @@
             {%- endif -%}
           </div>
 
-          <div class="compare__handle" slot="handle" tabindex="0">
-            {% render 'icon-compare' %}
-            {% render 'icon-compare' %}
+          <div class="compare__handle" slot="handle" tabindex="0" aria-hidden="true">
+            <span class="compare__handle-line"></span>
           </div>
         </img-comparison-slider>
       {%- endif -%}
     </div>
+    {%- if section.settings.heading != blank or section.settings.description != blank -%}
+      <div class="compare__caption">
+        <span class="compare__caption-mask" aria-hidden="true"></span>
+        {%- if section.settings.heading != blank -%}
+          <{{ section.settings.heading_level }} class="compare__caption-title">
+            {{ section.settings.heading }}
+          </{{ section.settings.heading_level }}>
+        {%- endif -%}
+        {%- if section.settings.description != blank -%}
+          <p class="compare__caption-text">{{ section.settings.description }}</p>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+    </div>
+    {%- if section.settings.show_button -%}
+      <div class="compare__actions">
+        {% render 'button',
+          btn_label: section.settings.button_label,
+          btn_style: section.settings.button_style,
+          btn_link: section.settings.button_link,
+          class: 'compare__button'
+        %}
+      </div>
+    {%- endif -%}
   </div>
+  <script>
+    (function () {
+      const section = document.currentScript.closest('.compare');
+      if (!section || section.dataset.compareBound === 'true') return;
+      section.dataset.compareBound = 'true';
+      const slider = section.querySelector('img-comparison-slider');
+      const caption = section.querySelector('.compare__caption');
+      if (!slider || !caption) return;
+      const sync = () => {
+        const value = Number(slider.value);
+        if (Number.isNaN(value)) return;
+        caption.style.setProperty('--compare-split', value + '%');
+      };
+      slider.addEventListener('slide', sync);
+      slider.addEventListener('pointermove', sync);
+      window.requestAnimationFrame(sync);
+    })();
+  </script>
 </section>
 
 {% schema %}
@@ -703,7 +738,8 @@
     {
       "type": "image_picker",
       "id": "image_before",
-      "label": "t:sections.compare.settings.image_before.label"
+      "label": "t:sections.compare.settings.image_before.label",
+      "info": "t:sections.compare.settings.image_before.info"
     },
     {
       "type": "text",
@@ -815,7 +851,8 @@
     {
       "type": "image_picker",
       "id": "image_after",
-      "label": "t:sections.compare.settings.image_after.label"
+      "label": "t:sections.compare.settings.image_after.label",
+      "info": "t:sections.compare.settings.image_after.info"
     },
     {
       "type": "text",

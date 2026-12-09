@@ -5331,6 +5331,33 @@
         "data_supports": "Data Supports"
       }
     },
+    "feature-grid": {
+      "name": "Feature Grid",
+      "blocks": {
+        "tile": {
+          "name": "Image",
+          "settings": {
+            "slot": {
+              "label": "Position",
+              "options": {
+                "primary": "Large image",
+                "pinch": "Wide image",
+                "scoop": "Benefit image",
+                "phone": "Phone image"
+              }
+            },
+            "image": {
+              "label": "Desktop image",
+              "info": "Large 551 × 677, wide 963 × 293, benefit 466 × 359, phone 472 × 359."
+            },
+            "image_mobile": {
+              "label": "Mobile image",
+              "info": "Optional. Large 179 × 220, benefit 151 × 99, phone 151 × 115, wide 338 × 95. The desktop image is used when this is empty."
+            }
+          }
+        }
+      }
+    },
     "scroll-product-features": {
       "name": "Scroll-Driven Features",
       "settings": {
@@ -5797,10 +5824,12 @@
           "info": "Will be applied to the both parts."
         },
         "image_before": {
-          "label": "Image"
+          "label": "Left image",
+          "info": "Shown on the left. Upload the regular litter box image."
         },
         "image_after": {
-          "label": "Image"
+          "label": "Right image",
+          "info": "Shown on the right. Upload the LitterNova Plus scene."
         },
         "label_before": {
           "label": "Label",

@@ -5331,6 +5331,33 @@
         "data_supports": "Data Supports"
       }
     },
+    "feature-grid": {
+      "name": "卖点拼图",
+      "blocks": {
+        "tile": {
+          "name": "图片",
+          "settings": {
+            "slot": {
+              "label": "位置",
+              "options": {
+                "primary": "大图",
+                "pinch": "宽图",
+                "scoop": "卖点图",
+                "phone": "手机图"
+              }
+            },
+            "image": {
+              "label": "电脑端图片",
+              "info": "大图 551×677，宽图 963×293，卖点图 466×359，手机图 472×359。"
+            },
+            "image_mobile": {
+              "label": "移动端图片",
+              "info": "可选。大图 179×220，卖点图 151×99，手机图 151×115，宽图 338×95。未上传时使用电脑端图片。"
+            }
+          }
+        }
+      }
+    },
     "scroll-product-features": {
       "name": "Scroll-Driven Features",
       "settings": {
@@ -5797,10 +5824,12 @@
           "info": "Will be applied to the both parts."
         },
         "image_before": {
-          "label": "Image"
+          "label": "左侧图片",
+          "info": "显示在左侧。上传普通猫砂盆图片。"
         },
         "image_after": {
-          "label": "Image"
+          "label": "右侧图片",
+          "info": "显示在右侧。上传 LitterNova Plus 场景图。"
         },
         "label_before": {
           "label": "Label",

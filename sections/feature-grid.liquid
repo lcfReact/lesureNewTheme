@@ -1,0 +1,312 @@
+{% style %}
+  {% render 'section-padding' %}
+  {% render 'section-margin' %}
+
+  #shopify-section-{{ section.id }} {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  #shopify-section-{{ section.id }} .section-{{ section.id }}-padding {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  @media screen and (min-width: 750px) {
+    #shopify-section-{{ section.id }} {
+      padding-top: 32px;
+      padding-bottom: 32px;
+    }
+  }
+{% endstyle %}
+
+{%- liquid
+  assign primary_block = blank
+  assign pinch_block = blank
+  assign scoop_block = blank
+  assign phone_block = blank
+
+  for block in section.blocks
+    case block.settings.slot
+      when 'primary'
+        assign primary_block = block
+      when 'pinch'
+        assign pinch_block = block
+      when 'scoop'
+        assign scoop_block = block
+      when 'phone'
+        assign phone_block = block
+    endcase
+  endfor
+-%}
+
+<section class="feature-grid color-{{ section.settings.color_scheme }} background section-{{ section.id }}-padding">
+  <div class="container">
+    <div class="feature-grid__layout">
+      <div class="feature-grid__item feature-grid__primary">
+        {% render 'feature-grid-image', block: primary_block %}
+      </div>
+      <div class="feature-grid__stack">
+        <div class="feature-grid__item feature-grid__pinch">
+          {% render 'feature-grid-image', block: pinch_block %}
+        </div>
+        <div class="feature-grid__bottom">
+          <div class="feature-grid__item feature-grid__scoop">
+            {% render 'feature-grid-image', block: scoop_block %}
+          </div>
+          <div class="feature-grid__item feature-grid__phone">
+            {% render 'feature-grid-image', block: phone_block %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% stylesheet %}
+  .feature-grid__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 178.86fr) minmax(0, 150.9fr);
+    grid-template-areas:
+      "primary scoop"
+      "primary phone"
+      "pinch pinch";
+    column-gap: 8px;
+    row-gap: 5px;
+  }
+
+  .feature-grid__stack,
+  .feature-grid__bottom {
+    display: contents;
+  }
+
+  .feature-grid__primary {
+    grid-area: primary;
+  }
+
+  .feature-grid__pinch {
+    grid-area: pinch;
+  }
+
+  .feature-grid__scoop {
+    grid-area: scoop;
+  }
+
+  .feature-grid__phone {
+    grid-area: phone;
+  }
+
+  .feature-grid__media {
+    height: 100%;
+    overflow: hidden;
+    border-radius: var(--border-radius-block);
+    background: rgba(var(--color-foreground), 0.04);
+  }
+
+  .feature-grid__media img,
+  .feature-grid__media svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .feature-grid__scoop .feature-grid__media {
+    aspect-ratio: 150.95 / 99.2;
+  }
+
+  .feature-grid__phone .feature-grid__media {
+    aspect-ratio: 150.86 / 115.48;
+  }
+
+  .feature-grid__pinch .feature-grid__media {
+    aspect-ratio: 338.14 / 94.89;
+  }
+
+  .feature-grid__primary .feature-grid__media {
+    height: 100%;
+    min-height: 100%;
+  }
+
+  @media screen and (min-width: 750px) {
+    .feature-grid__layout {
+      grid-template-columns: minmax(0, 551fr) minmax(0, 963fr);
+      grid-template-areas: none;
+      gap: 25px;
+      align-items: stretch;
+      max-width: 1539px;
+      margin-inline: auto;
+    }
+
+    .feature-grid__item {
+      grid-area: auto;
+    }
+
+    .feature-grid__stack {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      min-width: 0;
+    }
+
+    .feature-grid__bottom {
+      display: grid;
+      grid-template-columns: minmax(0, 466fr) minmax(0, 472fr);
+      gap: 25px;
+      aspect-ratio: 963 / 359;
+    }
+
+    .feature-grid__pinch .feature-grid__media {
+      aspect-ratio: 963 / 293;
+    }
+
+    .feature-grid__scoop .feature-grid__media,
+    .feature-grid__phone .feature-grid__media {
+      aspect-ratio: auto;
+      height: 100%;
+    }
+
+    .feature-grid__primary .feature-grid__media {
+      height: 100%;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:sections.feature-grid.name",
+  "tag": "section",
+  "class": "section-feature-grid",
+  "enabled_on": {
+    "templates": ["*"]
+  },
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.color_scheme.label",
+      "default": "background-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.section-padding.header.content"
+    },
+    {
+      "type": "select",
+      "id": "padding_top",
+      "options": [
+        { "value": "no-indent", "label": "t:sections.all.section-padding.options__1.label" },
+        { "value": "xs", "label": "t:sections.all.section-padding.options__2.label" },
+        { "value": "s", "label": "t:sections.all.section-padding.options__3.label" },
+        { "value": "m", "label": "t:sections.all.section-padding.options__4.label" },
+        { "value": "l", "label": "t:sections.all.section-padding.options__5.label" },
+        { "value": "xl", "label": "t:sections.all.section-padding.options__6.label" }
+      ],
+      "default": "m",
+      "label": "t:sections.all.section-padding.padding_top.label"
+    },
+    {
+      "type": "select",
+      "id": "padding_bottom",
+      "options": [
+        { "value": "no-indent", "label": "t:sections.all.section-padding.options__1.label" },
+        { "value": "xs", "label": "t:sections.all.section-padding.options__2.label" },
+        { "value": "s", "label": "t:sections.all.section-padding.options__3.label" },
+        { "value": "m", "label": "t:sections.all.section-padding.options__4.label" },
+        { "value": "l", "label": "t:sections.all.section-padding.options__5.label" },
+        { "value": "xl", "label": "t:sections.all.section-padding.options__6.label" }
+      ],
+      "default": "m",
+      "label": "t:sections.all.section-padding.padding_bottom.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.section-margin.header.content"
+    },
+    {
+      "type": "select",
+      "id": "margin_top",
+      "options": [
+        { "value": "no-indent", "label": "t:sections.all.section-margin.options__1.label" },
+        { "value": "xs", "label": "t:sections.all.section-margin.options__2.label" },
+        { "value": "s", "label": "t:sections.all.section-margin.options__3.label" },
+        { "value": "m", "label": "t:sections.all.section-margin.options__4.label" },
+        { "value": "l", "label": "t:sections.all.section-margin.options__5.label" },
+        { "value": "xl", "label": "t:sections.all.section-margin.options__6.label" }
+      ],
+      "default": "no-indent",
+      "label": "t:sections.all.section-margin.margin_top.label"
+    },
+    {
+      "type": "select",
+      "id": "margin_bottom",
+      "options": [
+        { "value": "no-indent", "label": "t:sections.all.section-margin.options__1.label" },
+        { "value": "xs", "label": "t:sections.all.section-margin.options__2.label" },
+        { "value": "s", "label": "t:sections.all.section-margin.options__3.label" },
+        { "value": "m", "label": "t:sections.all.section-margin.options__4.label" },
+        { "value": "l", "label": "t:sections.all.section-margin.options__5.label" },
+        { "value": "xl", "label": "t:sections.all.section-margin.options__6.label" }
+      ],
+      "default": "no-indent",
+      "label": "t:sections.all.section-margin.margin_bottom.label"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tile",
+      "name": "t:sections.feature-grid.blocks.tile.name",
+      "settings": [
+        {
+          "type": "select",
+          "id": "slot",
+          "label": "t:sections.feature-grid.blocks.tile.settings.slot.label",
+          "default": "primary",
+          "options": [
+            {
+              "value": "primary",
+              "label": "t:sections.feature-grid.blocks.tile.settings.slot.options.primary"
+            },
+            {
+              "value": "pinch",
+              "label": "t:sections.feature-grid.blocks.tile.settings.slot.options.pinch"
+            },
+            {
+              "value": "scoop",
+              "label": "t:sections.feature-grid.blocks.tile.settings.slot.options.scoop"
+            },
+            {
+              "value": "phone",
+              "label": "t:sections.feature-grid.blocks.tile.settings.slot.options.phone"
+            }
+          ]
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.feature-grid.blocks.tile.settings.image.label",
+          "info": "t:sections.feature-grid.blocks.tile.settings.image.info"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "t:sections.feature-grid.blocks.tile.settings.image_mobile.label",
+          "info": "t:sections.feature-grid.blocks.tile.settings.image_mobile.info"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [
+    {
+      "name": "t:sections.feature-grid.name",
+      "blocks": [
+        { "type": "tile", "settings": { "slot": "primary" } },
+        { "type": "tile", "settings": { "slot": "pinch" } },
+        { "type": "tile", "settings": { "slot": "scoop" } },
+        { "type": "tile", "settings": { "slot": "phone" } }
+      ]
+    }
+  ]
+}
+{% endschema %}
