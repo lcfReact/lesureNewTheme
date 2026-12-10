@@ -1,0 +1,428 @@
+{% style %}
+  {% render 'section-padding' %}
+  {% render 'section-margin' %}
+{% endstyle %}
+
+<div class="product-specs color-{{ section.settings.color_scheme }} background section-{{ section.id }}-padding">
+  <div class="container">
+    {% liquid
+      assign desktop_image = section.settings.image
+      if desktop_image == blank
+        assign desktop_image = section.settings.image_mobile
+      endif
+      assign mobile_image = section.settings.image_mobile
+      if mobile_image == blank
+        assign mobile_image = section.settings.image
+      endif
+      assign separate_images = false
+      if desktop_image != blank and mobile_image != blank and desktop_image.src != mobile_image.src
+        assign separate_images = true
+      endif
+      assign image_alt = desktop_image.alt | default: section.settings.heading
+    %}
+    <div class="product-specs__layout">
+      <div class="product-specs__media">
+        {% if desktop_image != blank %}
+          {% if separate_images %}
+            {{
+              desktop_image
+              | image_url: width: 1500
+              | image_tag:
+                class: 'product-specs__image product-specs__image--desktop',
+                widths: '400, 600, 800, 1000, 1200, 1500',
+                sizes: '(min-width: 990px) 738px, 100vw',
+                loading: 'lazy',
+                alt: image_alt
+            }}
+            {% assign mobile_alt = mobile_image.alt | default: section.settings.heading %}
+            {{
+              mobile_image
+              | image_url: width: 1000
+              | image_tag:
+                class: 'product-specs__image product-specs__image--mobile',
+                widths: '338, 400, 600, 800, 1000',
+                sizes: '100vw',
+                loading: 'lazy',
+                alt: mobile_alt
+            }}
+          {% else %}
+            {{
+              desktop_image
+              | image_url: width: 1500
+              | image_tag:
+                class: 'product-specs__image',
+                widths: '400, 600, 800, 1000, 1200, 1500',
+                sizes: '(min-width: 990px) 738px, 100vw',
+                loading: 'lazy',
+                alt: image_alt
+            }}
+          {% endif %}
+        {% else %}
+          {{ 'image' | placeholder_svg_tag: 'product-specs__image product-specs__image--placeholder' }}
+        {% endif %}
+      </div>
+
+      <div class="product-specs__content">
+        {% if section.settings.heading != blank %}
+          <h2 class="product-specs__title">{{ section.settings.heading }}</h2>
+        {% endif %}
+        {% if section.blocks.size > 0 %}
+          <dl class="product-specs__list">
+            {% for block in section.blocks %}
+              <div class="product-specs__row" {{ block.shopify_attributes }}>
+                {% if block.settings.label != blank %}
+                  <dt class="product-specs__label">{{ block.settings.label }}</dt>
+                {% endif %}
+                {% if block.settings.value != blank %}
+                  <dd class="product-specs__value">{{ block.settings.value }}</dd>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </dl>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .product-specs__layout {
+    container-type: inline-size;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    width: min(338px, 100%);
+    aspect-ratio: 338 / 632;
+    gap: 16px;
+    margin-inline: auto;
+    padding-bottom: calc(32 / 338 * 100%);
+  }
+
+  .product-specs__media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+  }
+
+  .product-specs__image {
+    display: block;
+    width: 100%;
+    max-height: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .product-specs__image--placeholder {
+    background: rgba(23, 23, 23, 0.04);
+    height: 100%;
+  }
+
+  .product-specs__image--mobile {
+    display: none;
+  }
+
+  .product-specs__content {
+    min-width: 0;
+    padding-inline: calc(40 / 338 * 100%);
+  }
+
+  .product-specs h2.product-specs__title {
+    margin: 0 0 calc(12 / 338 * 100cqi);
+    color: #171717;
+    font-family: var(--font-heading-family);
+    font-style: normal;
+    font-weight: 700;
+    font-size: calc(20 / 338 * 100cqi);
+    line-height: calc(26 / 338 * 100cqi);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .product-specs__list {
+    margin: 0;
+  }
+
+  .product-specs__row {
+    margin: 0;
+    color: #171717;
+    font-family: var(--font-body-family);
+    font-style: var(--font-body-style);
+    font-weight: 400;
+    font-size: calc(13 / 338 * 100cqi);
+    line-height: calc(18 / 338 * 100cqi);
+    letter-spacing: 0;
+  }
+
+  .product-specs__label,
+  .product-specs__value {
+    display: inline;
+    margin: 0;
+    color: inherit;
+    font: inherit;
+  }
+
+  .product-specs__label {
+    font-weight: 700;
+  }
+
+  .product-specs__label::after {
+    content: ": ";
+  }
+
+  @media screen and (max-width: 989px) {
+    .product-specs__image--desktop {
+      display: none;
+    }
+
+    .product-specs__image--mobile {
+      display: block;
+    }
+  }
+
+  @media screen and (min-width: 990px) {
+    .product-specs__layout {
+      grid-template-rows: auto;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: center;
+      width: min(1540px, 100%);
+      aspect-ratio: 1540 / 732;
+      gap: 64px;
+      padding-bottom: 0;
+    }
+
+    .product-specs__content {
+      align-self: center;
+      padding-inline: 0;
+    }
+
+    .product-specs h2.product-specs__title {
+      margin-bottom: calc(28 / 1540 * 100cqi);
+      font-size: calc(32 / 1540 * 100cqi);
+      line-height: calc(40 / 1540 * 100cqi);
+    }
+
+    .product-specs__row {
+      font-size: calc(18 / 1540 * 100cqi);
+      line-height: calc(30 / 1540 * 100cqi);
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:sections.product-specifications.name",
+  "tag": "section",
+  "class": "product-specifications-section",
+  "enabled_on": {
+    "templates": ["*"]
+  },
+  "max_blocks": 20,
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.product-specifications.settings.heading.label",
+      "default": "t:sections.product-specifications.settings.heading.default"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.product-specifications.settings.image.label",
+      "info": "t:sections.product-specifications.settings.image.info"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "t:sections.product-specifications.settings.image_mobile.label",
+      "info": "t:sections.product-specifications.settings.image_mobile.info"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "default": "background-1",
+      "label": "t:sections.all.color_scheme.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.section-padding.header.content"
+    },
+    {
+      "type": "select",
+      "id": "padding_top",
+      "options": [
+        { "value": "no-indent", "label": "t:sections.all.section-padding.options__1.label" },
+        { "value": "xs", "label": "t:sections.all.section-padding.options__2.label" },
+        { "value": "s", "label": "t:sections.all.section-padding.options__3.label" },
+        { "value": "m", "label": "t:sections.all.section-padding.options__4.label" },
+        { "value": "l", "label": "t:sections.all.section-padding.options__5.label" },
+        { "value": "xl", "label": "t:sections.all.section-padding.options__6.label" }
+      ],
+      "default": "no-indent",
+      "label": "t:sections.all.section-padding.padding_top.label"
+    },
+    {
+      "type": "select",
+      "id": "padding_bottom",
+      "options": [
+        { "value": "no-indent", "label": "t:sections.all.section-padding.options__1.label" },
+        { "value": "xs", "label": "t:sections.all.section-padding.options__2.label" },
+        { "value": "s", "label": "t:sections.all.section-padding.options__3.label" },
+        { "value": "m", "label": "t:sections.all.section-padding.options__4.label" },
+        { "value": "l", "label": "t:sections.all.section-padding.options__5.label" },
+        { "value": "xl", "label": "t:sections.all.section-padding.options__6.label" }
+      ],
+      "default": "no-indent",
+      "label": "t:sections.all.section-padding.padding_bottom.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.section-margin.header.content"
+    },
+    {
+      "type": "select",
+      "id": "margin_top",
+      "options": [
+        { "value": "no-indent", "label": "t:sections.all.section-margin.options__1.label" },
+        { "value": "xs", "label": "t:sections.all.section-margin.options__2.label" },
+        { "value": "s", "label": "t:sections.all.section-margin.options__3.label" },
+        { "value": "m", "label": "t:sections.all.section-margin.options__4.label" },
+        { "value": "l", "label": "t:sections.all.section-margin.options__5.label" },
+        { "value": "xl", "label": "t:sections.all.section-margin.options__6.label" }
+      ],
+      "default": "no-indent",
+      "label": "t:sections.all.section-margin.margin_top.label"
+    },
+    {
+      "type": "select",
+      "id": "margin_bottom",
+      "options": [
+        { "value": "no-indent", "label": "t:sections.all.section-margin.options__1.label" },
+        { "value": "xs", "label": "t:sections.all.section-margin.options__2.label" },
+        { "value": "s", "label": "t:sections.all.section-margin.options__3.label" },
+        { "value": "m", "label": "t:sections.all.section-margin.options__4.label" },
+        { "value": "l", "label": "t:sections.all.section-margin.options__5.label" },
+        { "value": "xl", "label": "t:sections.all.section-margin.options__6.label" }
+      ],
+      "default": "no-indent",
+      "label": "t:sections.all.section-margin.margin_bottom.label"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "spec",
+      "name": "t:sections.product-specifications.blocks.spec.name",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.product-specifications.blocks.spec.settings.label.label"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "t:sections.product-specifications.blocks.spec.settings.value.label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.product-specifications.name",
+      "category": "t:sections.categories.products",
+      "settings": {
+        "heading": "Specifications"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Model",
+            "value": "ACC-26-02"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Overall Dimensions (WxDxH)",
+            "value": "29.18x20.51x22.83 in (665x521x580 mm)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Cat Size Requirements",
+            "value": "3.3–22 lb (1.5–10 kg) and taller than 5.9 in (15 cm)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Drum Width",
+            "value": "21.25 in (54 cm)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Pedal Height",
+            "value": "6.5 in (165 mm)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Net Weight",
+            "value": "Approx. 21 lb (9.5 kg)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "App Connection",
+            "value": "2.4GHz Wi-Fi"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Rated Voltage",
+            "value": "12V — 1A"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Materials",
+            "value": "PP, ABS"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Max Litter Capacity",
+            "value": "5 L"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Waste Bin Capacity",
+            "value": "15 L"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Operating Noise Level",
+            "value": "<35 dB"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

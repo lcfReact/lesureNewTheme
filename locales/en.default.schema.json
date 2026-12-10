@@ -5443,6 +5443,36 @@
         "panel_text": "Cleaning day shouldn't feel like a project. The drum rinses clean under running water, and the base just needs a quick wipe."
       }
     },
+    "product-specifications": {
+      "name": "Product specifications",
+      "settings": {
+        "heading": {
+          "label": "Heading",
+          "default": "Specifications"
+        },
+        "image": {
+          "label": "Dimension image",
+          "info": "Dimension labels are part of the image."
+        },
+        "image_mobile": {
+          "label": "Mobile dimension image",
+          "info": "Optional. Used on screens under 990px. If empty, the desktop image is used."
+        }
+      },
+      "blocks": {
+        "spec": {
+          "name": "Specification",
+          "settings": {
+            "label": {
+              "label": "Name"
+            },
+            "value": {
+              "label": "Value"
+            }
+          }
+        }
+      }
+    },
     "card-grid": {
       "name": "Card grid",
       "settings": {

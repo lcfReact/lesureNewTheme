@@ -5443,6 +5443,36 @@
         "panel_text": "Cleaning day shouldn't feel like a project. The drum rinses clean under running water, and the base just needs a quick wipe."
       }
     },
+    "product-specifications": {
+      "name": "产品规格",
+      "settings": {
+        "heading": {
+          "label": "标题",
+          "default": "Specifications"
+        },
+        "image": {
+          "label": "产品尺寸图",
+          "info": "尺寸标注直接做在图片里。"
+        },
+        "image_mobile": {
+          "label": "移动端尺寸图",
+          "info": "可选。宽度小于 990px 时使用。未上传时使用电脑端图片。"
+        }
+      },
+      "blocks": {
+        "spec": {
+          "name": "参数",
+          "settings": {
+            "label": {
+              "label": "参数名称"
+            },
+            "value": {
+              "label": "参数值"
+            }
+          }
+        }
+      }
+    },
     "card-grid": {
       "name": "Card grid",
       "settings": {
