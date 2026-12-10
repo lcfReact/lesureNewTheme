@@ -5411,6 +5411,38 @@
         "feature_3_text": "A stable base keeps the bed from sliding while your dog steps in, circles, and lies down."
       }
     },
+    "media-columns": {
+      "name": "媒体分栏",
+      "blocks": {
+        "panel": {
+          "name": "板块",
+          "settings": {
+            "image": {
+              "label": "图片"
+            },
+            "video": {
+              "label": "视频"
+            },
+            "cover": {
+              "label": "封面",
+              "info": "视频播放前显示。未上传时使用图片。"
+            },
+            "title": {
+              "label": "标题",
+              "info": "显示在图片左上角。不填写则不显示。"
+            },
+            "text": {
+              "label": "正文",
+              "info": "显示在标题下方、图片左上角。不填写则不显示。"
+            }
+          }
+        }
+      },
+      "presets": {
+        "panel_title": "Easy to Clean",
+        "panel_text": "Cleaning day shouldn't feel like a project. The drum rinses clean under running water, and the base just needs a quick wipe."
+      }
+    },
     "card-grid": {
       "name": "Card grid",
       "settings": {

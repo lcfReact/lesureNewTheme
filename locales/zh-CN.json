@@ -61,6 +61,10 @@
       "progress": "卖点进度",
       "play_video": "播放视频"
     },
+    "media_columns": {
+      "play_video": "播放视频",
+      "pause_video": "暂停视频"
+    },
     "search": {
       "search": "Search",
       "reset_search": "Reset search",

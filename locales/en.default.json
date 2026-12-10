@@ -61,6 +61,10 @@
       "progress": "Feature progress",
       "play_video": "Play video"
     },
+    "media_columns": {
+      "play_video": "Play video",
+      "pause_video": "Pause video"
+    },
     "search": {
       "search": "Search",
       "reset_search": "Reset search",
