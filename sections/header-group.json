@@ -17,14 +17,14 @@
         "announcement_PxRghF": {
           "type": "announcement",
           "settings": {
-            "text": "&nbsp;🎁 Cyber Monday Spend & Save • Discounts Apply Automatically at Checkout →&nbsp;",
+            "text": "&nbsp;❤️Holiday Finds for the Pets We Call Family · Shop Now → &nbsp;",
             "link": "shopify://collections/weekly-sale"
           }
         },
         "announcement_promo": {
           "type": "announcement",
           "settings": {
-            "text": "&nbsp;FREE SHIPPING ON ALL ORDERS!",
+            "text": "Free Shipping on Orders Over $69 &nbsp;",
             "link": "shopify://collections/all"
           }
         }
