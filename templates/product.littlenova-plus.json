@@ -109,7 +109,9 @@
             "products": [
               "lesure-2-in-1-cat-tunnel-bed",
               "lesure-waterproof-puppy-blanket-for-dog-cat"
-            ]
+            ],
+            "card_background": "#ebe3ff",
+            "button_background": "#ffd73c"
           }
         },
         "inventory_N84rJV": {
@@ -190,7 +192,6 @@
         },
         "specs": {
           "type": "link",
-          "disabled": true,
           "settings": {
             "label": "Specs",
             "anchor_id": "specs"
@@ -227,8 +228,8 @@
         "slide_knW96X": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/A_323___1_5827c9fb-da1d-44f7-a10d-d44e3ca89abf.jpg",
-            "image_mobile": "shopify://shop_images/A_323_-10.jpg",
+            "image": "shopify://shop_images/1-banner.png",
+            "image_mobile": "shopify://shop_images/1-banner_8d420bc6-dc4a-4bc4-86e9-4a285b2ce810.png",
             "heading": "",
             "text": "",
             "button_label": "",
@@ -279,525 +280,118 @@
         "anchor_id": ""
       }
     },
-    "media_banner_slider_qMrhgD": {
-      "type": "media-banner-slider",
+    "scroll_product_features_MkUTWR": {
+      "type": "scroll-product-features",
       "blocks": {
-        "slide_c6GC3j": {
-          "type": "slide",
+        "feature_An4jwR": {
+          "type": "feature",
           "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-11_a1cb8501-8519-4b04-af49-972643f8a62e.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
+            "image": "shopify://shop_images/2-1.png",
+            "title": "21\" Extra-Wide Design",
+            "text": "Give your cat more space to turn around, dig, and stretch comfortably. No more feeling cramped when it's time to do their business."
           }
         },
-        "slide_PhmxEb": {
-          "type": "slide",
+        "feature_FFKCkj": {
+          "type": "feature",
           "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_5.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-15.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
+            "image": "shopify://shop_images/2-2.png",
+            "title": "Dual Odor Control",
+            "text": "Enjoy relaxing on the couch or spending time with your cat without unwanted litter box smells taking over your home."
           }
         },
-        "slide_dWMCjH": {
-          "type": "slide",
+        "feature_yaGcMp": {
+          "type": "feature",
           "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323_-08_edeb07bb-f0f7-4633-bab0-72fb15941318.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-16.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
+            "image": "shopify://shop_images/2-3.png",
+            "title": "Easy Maintenance",
+            "text": "Nobody wants cleanup to become a chore. Simply detach the drum and base to wipe away fur, dirt, and litter residue, or rinse them clean."
           }
         },
-        "slide_gpUKmj": {
-          "type": "slide",
+        "feature_Bridw8": {
+          "type": "feature",
           "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323_-09_36149ae8-867b-45d5-af91-431d25eaf659.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-23.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_UNUbxG": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323_1e5b107e-3d62-4af8-a7d3-3f17ccb6f887.jpg",
-            "mobile_image": "shopify://shop_images/A_323_e7495e3c-7c9a-4dee-9d7e-30da9c3a5818.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
+            "image": "shopify://shop_images/2-4.png",
+            "title": "Wide Compatibility",
+            "text": "From bentonite and mineral to tofu litter, enjoy more flexibility in choosing the litter that suits your cat best."
           }
         }
       },
       "block_order": [
-        "slide_c6GC3j",
-        "slide_PhmxEb",
-        "slide_dWMCjH",
-        "slide_gpUKmj",
-        "slide_UNUbxG"
+        "feature_An4jwR",
+        "feature_FFKCkj",
+        "feature_yaGcMp",
+        "feature_Bridw8"
       ],
-      "name": "t:sections.media-banner-slider.presets.name",
+      "name": "t:sections.scroll-product-features.name",
       "settings": {
-        "full_width": true,
         "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
+        "card_background": "#ede6fd",
+        "heading_color": "#171717",
+        "text_color": "#242424",
+        "progress_color": "#ffd73c",
+        "track_color": "#ffffff",
         "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
+        "padding_bottom": "m",
         "margin_top": "no-indent",
         "margin_bottom": "no-indent"
       }
     },
-    "media_banner_slider_fjmnBr": {
-      "type": "media-banner-slider",
+    "hero_image_LtftCg": {
+      "type": "hero-image",
       "blocks": {
-        "slide_aHLUMJ": {
+        "slide_nYhHaa": {
           "type": "slide",
           "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_2_d01cb751-93c3-4e11-ada9-0136ef13c805.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-12.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
+            "image": "shopify://shop_images/7_564f1053-c95b-498b-b6d3-c6772eff12c8.png",
+            "image_mobile": "shopify://shop_images/7_e8f4b53d-4e7a-409e-9ce8-3618428b91ac.png",
             "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_BD7Bej": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_6.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-18.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "slide_cqbByB": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_8_d4a82ff9-f1b6-49f9-a057-4c856ce018e6.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
+            "text": "",
+            "button_label": "",
+            "link": "",
+            "image_link": "",
+            "image_link_label": ""
           }
         }
       },
       "block_order": [
-        "slide_aHLUMJ",
-        "slide_BD7Bej",
-        "slide_cqbByB"
+        "slide_nYhHaa"
       ],
-      "name": "t:sections.media-banner-slider.presets.name",
+      "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "media_banner_slider_dUTX9h": {
-      "type": "media-banner-slider",
-      "blocks": {
-        "slide_ebJnDB": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_4_9bec22e3-cb53-4526-b558-018650de29f2.jpg",
-            "mobile_image": "shopify://shop_images/A_323_-14.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_ebJnDB"
-      ],
-      "name": "t:sections.media-banner-slider.presets.name",
-      "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "media_banner_slider_XU4nRA": {
-      "type": "media-banner-slider",
-      "blocks": {
-        "slide_EzgBNM": {
-          "type": "slide",
-          "settings": {
-            "show_background_media": true,
-            "image": "shopify://shop_images/A_323___1_3_d1292db8-ef2e-44ac-a638-106d33143c7e.jpg",
-            "overlay_opacity": 0,
-            "show_video": false,
-            "heading": "",
-            "heading_tag": "h2",
-            "heading_size": "h2",
-            "description": "",
-            "show_label": false,
-            "label_border_radius": "pill",
-            "label_text": "Label",
-            "label_count": 5,
-            "show_button": false,
-            "button_style": "primary",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_EzgBNM"
-      ],
-      "name": "t:sections.media-banner-slider.presets.name",
-      "settings": {
-        "full_width": true,
-        "color_scheme": "",
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "slide_image_position": "full_width_image",
-        "image_ratio_desktop": "adapt",
-        "image_ratio_mobile": "adapt",
-        "vertical_align_content": "top",
-        "rotating_text": "",
-        "color_scheme_rotating_text": "",
-        "rotating_text_vertical_align": "top",
-        "rotating_text_letter_spacing": 10.8,
-        "slide_color_scheme": "",
-        "enable_loop": true,
-        "enable_parallax": false,
-        "enable_pagination": true,
-        "show_nav_buttons": false,
-        "enable_autoplay": false,
-        "slider_stop_on_hover": false,
-        "slide_duration": 5,
-        "animation_type": "slide",
-        "controls_position": "center",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
-    },
-    "collapsible_content_QWr3Hx": {
-      "type": "collapsible-content",
-      "blocks": {
-        "accordion_j47PCH": {
-          "type": "accordion",
-          "settings": {
-            "question": "Is there a weight limit for Lesure litter box?",
-            "answer": "<p>Must be used with cats weighing at least 3.3 lbs (1.5 kg) and taller than 6 inches.<br/><br/></p>",
-            "opened": true
-          }
-        },
-        "accordion_8Qax64": {
-          "type": "accordion",
-          "settings": {
-            "question": "How does it keep my cat safe?",
-            "answer": "<p>Equipped with 6 sweeping infrared sensors for instant safety, day or night. The Pinch-Free Rotation System keeps gear movement within a safe angle, preventing pinching for a worry-free cat experience.</p>",
-            "opened": false
-          }
-        },
-        "accordion_W9TKJ8": {
-          "type": "accordion",
-          "settings": {
-            "question": "What types of cat litter should I use for Lesure litter box?",
-            "answer": "<p>Comes with two litter sifters: Vertical Strip Mesh for tofu/mixed litter, Butterfly Mesh for mineral/bentonite litter.</p>",
-            "opened": false
-          }
-        },
-        "accordion_J8WUh9": {
-          "type": "accordion",
-          "settings": {
-            "question": "How do I train my cat to use Lesure litter box?",
-            "answer": "<p>Most cats adapt easily, but some may need time to get used to the new litter box. Follow these tips to help your cat transition smoothly:</p><ol><li><strong>Place Side by Side: </strong>Keep the new litter box next to the old one. Allow your cat to use both for at least a week (longer if needed, depending on temperament).</li><li><strong>Mix in Familiar Litter: </strong>Add a small amount of old litter to the new box to create a familiar scent.</li><li><strong>Adjust Cleaning Frequency: </strong>Reduce cleaning of the old litter box, since cats prefer clean litter.</li><li><strong>Remove the Old Box: </strong>Once your cat consistently uses the new box, remove the old one.<br/><br/></li></ol>",
-            "opened": false
-          }
-        }
-      },
-      "block_order": [
-        "accordion_j47PCH",
-        "accordion_8Qax64",
-        "accordion_W9TKJ8",
-        "accordion_J8WUh9"
-      ],
-      "name": "t:sections.collapsible-content.name",
-      "settings": {
-        "color_scheme": "scheme-f7a6a688-0dfe-4af7-9043-ca3701954195",
-        "show_border_top": false,
-        "show_border_bottom": false,
-        "content_align": "center",
-        "animate_section_header_on_scroll": true,
-        "heading": "Frequently Asked Questions",
-        "heading_level": "h3",
-        "heading_size": "h3",
-        "description": "",
-        "question_size": "h6",
-        "padding_top": "l",
-        "padding_bottom": "l",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent",
-        "anchor_id": ""
-      }
-    },
-    "collections_list_dbR3nV": {
-      "type": "collections-list",
-      "blocks": {
-        "collection_item_xbX7y8": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "",
-            "title": "",
-            "card_url": "",
-            "image": "shopify://shop_images/1_96b8b7b7-eac2-4406-8872-1e05367825b1.png",
-            "image_position": "center",
-            "button_label": "SHOP BEDS"
-          }
-        },
-        "collection_item_wr8ALD": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "",
-            "title": "",
-            "card_url": "",
-            "image": "shopify://shop_images/2_199329b2-06ef-4b72-b1f8-c80e1c774b2f.png",
-            "image_position": "center",
-            "button_label": "SHOP SMART DEVICE"
-          }
-        },
-        "collection_item_f9M3Vh": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "",
-            "title": "",
-            "card_url": "",
-            "image": "shopify://shop_images/3_339b8eb2-6280-427a-b238-3c1c9947602a.png",
-            "image_position": "center",
-            "button_label": "SHOP TRAVEL GEAR"
-          }
-        },
-        "collection_item_XAFmb7": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "",
-            "title": "",
-            "card_url": "",
-            "image": "shopify://shop_images/4_72d95597-df8f-46a9-8699-c105cfd81916.png",
-            "image_position": "center",
-            "button_label": "SHOP HYGIENE ESSENTIALS"
-          }
-        }
-      },
-      "block_order": [
-        "collection_item_xbX7y8",
-        "collection_item_wr8ALD",
-        "collection_item_f9M3Vh",
-        "collection_item_XAFmb7"
-      ],
-      "name": "t:sections.collections-list.presets.name",
-      "settings": {
-        "color_scheme": "",
-        "animate_section_header_on_scroll": true,
-        "heading": "Human Inspired. Pet Perfected.",
-        "heading_size": "h2",
-        "heading_level": "h2",
-        "description": "",
-        "text_align": "center",
-        "heading_color": "#111111",
-        "heading_font_size": 32,
-        "heading_font_size_mobile": 24,
-        "heading_gap": 36,
-        "heading_gap_mobile": 20,
         "background_color": "#ffffff",
-        "button_color": "#f5d400",
+        "desktop_height": "adapt",
+        "desktop_custom_height": 0,
+        "mobile_height": "adapt",
+        "mobile_custom_height": 0,
+        "image_fit": "contain",
+        "image_fit_mobile": "inherit",
+        "image_position": "center",
+        "image_position_mobile": "center",
+        "overlay_opacity": 0,
+        "heading": "A softer place\nto land",
+        "heading_color": "#ffffff",
+        "heading_size": 5.6,
+        "heading_size_mobile": 2.8,
+        "text": "Room to stretch, support that stays, and a spot your pet will actually use.",
+        "text_color": "#ffffff",
+        "text_size": 1.8,
+        "text_size_mobile": 1.4,
+        "text_gap": 16,
+        "text_gap_mobile": 12,
+        "desktop_vertical": "middle",
+        "desktop_horizontal": "center",
+        "mobile_vertical": "middle",
+        "mobile_horizontal": "center",
+        "button_label": "",
+        "link": "",
+        "enable_image_link": true,
+        "image_link": "",
+        "image_link_label": "",
+        "button_background": "#f5d400",
         "button_text_color": "#171717",
-        "card_radius": 4,
-        "card_gap": 20,
-        "card_gap_mobile": 12,
-        "collections_column_count": "4",
-        "card_color_scheme": "",
-        "card_type": "primary",
-        "aspect_ratio": "portrait",
-        "object_fit": "cover",
-        "collections_titles_size": "h4",
-        "padding_top_desktop": 64,
-        "padding_bottom_desktop": 64,
-        "padding_top_mobile": 32,
-        "padding_bottom_mobile": 32,
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "anchor_id": ""
       }
     },
     "social-media": {
@@ -869,12 +463,8 @@
     "sticky_add_to_cart_qmPgiz",
     "product_anchor_nav",
     "hero_image_ebGrpw",
-    "media_banner_slider_qMrhgD",
-    "media_banner_slider_fjmnBr",
-    "media_banner_slider_dUTX9h",
-    "media_banner_slider_XU4nRA",
-    "collapsible_content_QWr3Hx",
-    "collections_list_dbR3nV",
+    "scroll_product_features_MkUTWR",
+    "hero_image_LtftCg",
     "social-media"
   ]
 }
