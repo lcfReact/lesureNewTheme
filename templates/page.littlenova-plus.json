@@ -334,15 +334,19 @@
         "feature_AB3B97": {
           "type": "feature",
           "settings": {
-            "title": "Support Where It Matters",
-            "text": "Cushioned support eases pressure on joints, so older dogs can settle in and stay comfortable."
+            "image": "shopify://shop_images/4-2.png",
+            "cover": "shopify://shop_images/4-2_1e7dab82-8932-4633-8cdc-f1a044aaf542.png",
+            "title": "Empty Less, Live More",
+            "text": "Most bins fill up in days. This one gives you up to 20. That’s 15 liters of not thinking about cat litter while you go about your life."
           }
         },
         "feature_3JPNFB": {
           "type": "feature",
           "settings": {
-            "title": "Stays in Place",
-            "text": "A stable base keeps the bed from sliding while your dog steps in, circles, and lies down."
+            "image": "shopify://shop_images/4-3.png",
+            "cover": "shopify://shop_images/4-3_4b2db727-0ded-4fae-9e6d-074b9c421960.png",
+            "title": "Smart App Control",
+            "text": "Away from home? Still keeping things under control."
           }
         }
       },
@@ -359,7 +363,7 @@
         "text_color": "#242424",
         "progress_color": "#ffd73c",
         "track_color": "#ffffff",
-        "padding_top": "m",
+        "padding_top": "no-indent",
         "padding_bottom": "m",
         "margin_top": "no-indent",
         "margin_bottom": "no-indent"
