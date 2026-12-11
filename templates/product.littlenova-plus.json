@@ -59,6 +59,7 @@
         },
         "dropdown_information_kn4a3k": {
           "type": "dropdown_information",
+          "disabled": true,
           "settings": {
             "heading": "Spacious Open-Top Design",
             "heading_tag": "h3",
@@ -68,6 +69,7 @@
         },
         "dropdown_information_kgUQkG": {
           "type": "dropdown_information",
+          "disabled": true,
           "settings": {
             "heading": "Multi-Cat Friendly",
             "heading_tag": "h3",
@@ -77,6 +79,7 @@
         },
         "dropdown_information_fN8k8c": {
           "type": "dropdown_information",
+          "disabled": true,
           "settings": {
             "heading": "Large Capacity and Filtered Waste",
             "heading_tag": "h3",
@@ -86,6 +89,7 @@
         },
         "dropdown_information_wbgYrB": {
           "type": "dropdown_information",
+          "disabled": true,
           "settings": {
             "heading": "Smart App Control",
             "heading_tag": "h3",
@@ -95,6 +99,7 @@
         },
         "dropdown_information_tYfaye": {
           "type": "dropdown_information",
+          "disabled": true,
           "settings": {
             "heading": "What's in the Box?",
             "heading_tag": "h3",
@@ -104,6 +109,7 @@
         },
         "you_may_also_like_tbUQAp": {
           "type": "you_may_also_like",
+          "disabled": true,
           "settings": {
             "heading": "You May Also Like",
             "products": [
