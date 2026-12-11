@@ -20,8 +20,8 @@
             "heading": "",
             "text": "",
             "button_label": "",
-            "link": "",
-            "image_link": "",
+            "link": "shopify://pages/2026holiday",
+            "image_link": "shopify://pages/2026holiday",
             "image_link_label": ""
           }
         },
@@ -114,7 +114,7 @@
         "mobile_vertical": "middle",
         "mobile_horizontal": "center",
         "button_label": "",
-        "link": "",
+        "link": "shopify://collections/all",
         "enable_image_link": true,
         "image_link": "shopify://collections/all",
         "image_link_label": "",
