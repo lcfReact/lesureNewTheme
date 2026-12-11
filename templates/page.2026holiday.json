@@ -149,8 +149,8 @@
       "type": "hero-image",
       "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "image": "shopify://shop_images/banner_4e028723-aad7-437a-80da-2da1598e6cde.png",
-        "image_mobile": "shopify://shop_images/banner_a3081740-c73d-4f6a-9112-9cf0fa6f1501.png",
+        "image": "shopify://shop_images/banner_66cdc583-6035-4f67-a4f9-d3563e4dc67e.png",
+        "image_mobile": "shopify://shop_images/banner_9d90c495-f77b-4ac6-93ad-ea10941efb45.png",
         "background_color": "",
         "desktop_height": "adapt",
         "desktop_custom_height": 0,
@@ -191,7 +191,7 @@
       "type": "hero-image",
       "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "image": "shopify://shop_images/2..png",
+        "image": "shopify://shop_images/sale_87ee50af-fc38-4a5b-87e8-a9409f58c5af.png",
         "image_mobile": "shopify://shop_images/2._379843d2-b4e0-4939-a2db-9b3c056016a3.png",
         "background_color": "",
         "desktop_height": "adapt",
