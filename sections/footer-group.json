@@ -68,7 +68,7 @@
             "link_5_url": "",
             "link_6_label": "",
             "link_6_url": "",
-            "default_open": true
+            "default_open": false
           }
         }
       },
@@ -103,13 +103,13 @@
         "social_4_url": "",
         "text_font": "bricolage_grotesque_n4",
         "font_size": 15,
-        "background_color": "#6a44ce",
-        "text_color": "#ffffff",
-        "padding_top": 72,
-        "padding_right": 32,
-        "padding_bottom": 28,
-        "padding_left": 32,
-        "padding_top_mobile": 16,
+        "background_color": "#ffffff",
+        "text_color": "#171717",
+        "padding_top": 48,
+        "padding_right": 80,
+        "padding_bottom": 20,
+        "padding_left": 80,
+        "padding_top_mobile": 28,
         "padding_right_mobile": 20,
         "padding_bottom_mobile": 16,
         "padding_left_mobile": 20,

@@ -141,14 +141,26 @@
       font-size: 26px;
       font-weight: 700;
       line-height: 1.15;
+      letter-spacing: -0.02em;
       text-align: center;
+      color: #1c1c1c;
+    }
+    .footer.footer--brand .footer-subscribe-form__text,
+    .footer.footer--brand .footer-subscribe-form-checkbox__label-text {
+      white-space: normal;
+    }
+    .footer.footer--brand .footer-subscribe-form-checkbox__label-text {
+      width: auto;
+      max-width: 100%;
     }
     .footer.footer--brand .footer-subscribe-form__text {
-      max-width: none;
-      margin: 0 0 18px;
-      font-size: 14px;
-      line-height: 1.45;
+      width: 88%;
+      max-width: 88%;
+      margin: 0 auto 18px;
+      font-size: 12px;
+      line-height: 1.5;
       text-align: center;
+      color: #1c1c1c;
     }
     .footer.footer--brand .footer-subscribe-form__main,
     .footer.footer--brand .footer-subscribe-form__inner,
@@ -162,27 +174,28 @@
       position: relative;
     }
     .footer.footer--brand .footer-subscribe-form__input {
-      min-height: 48px;
-      height: 48px;
-      padding: 0 44px 0 16px;
-      border: 0;
+      min-height: 52px;
+      height: 52px;
+      padding: 0 16px;
+      border: 1px solid #dedede;
       border-radius: 8px;
-      background: #f4f1ff;
-      font-size: 15px;
+      background: #fff;
+      font-size: 16px;
       font-weight: 500;
+      box-shadow: none;
     }
     .footer.footer--brand .footer-subscribe-form__input::placeholder {
-      color: #9b97ad;
+      color: #c9bce8;
+      opacity: 1;
+    }
+    .footer.footer--brand .footer-subscribe-form__input:hover,
+    .footer.footer--brand .footer-subscribe-form__input:focus,
+    .footer.footer--brand .footer-subscribe-form__input:focus-visible {
+      border: 1px solid #c8c8c8;
+      outline: none;
     }
     .footer.footer--brand .footer-subscribe-form__arrow {
-      top: 0;
-      right: 4px;
-      width: 40px;
-      height: 48px;
-    }
-    .footer.footer--brand .footer-subscribe-form__arrow .icon {
-      width: 18px;
-      height: 18px;
+      display: none;
     }
     .footer.footer--brand .footer-subscribe-form-checkbox {
       align-items: flex-start;
@@ -199,13 +212,15 @@
       min-height: 16px;
       margin-top: 1px;
       margin-right: 8px;
-      border-width: 1.5px;
-      border-radius: 3px;
+      border: 1px solid #d0d0d0;
+      border-radius: 2px;
+      background: #fff;
     }
     .footer.footer--brand .footer-subscribe-form-checkbox__label-text,
     .footer.footer--brand .footer-subscribe-form-checkbox__label-text a {
-      font-size: 12px;
-      line-height: 1.4;
+      color: #8a8a92;
+      font-size: 9px;
+      line-height: 1.45;
       text-align: left;
     }
     .footer.footer--brand .footer-subscribe-form-checkbox__label-text a {
@@ -234,7 +249,6 @@
     }
     .footer.footer--brand .footer-contact__line {
       margin: 0;
-      white-space: nowrap;
     }
     .footer.footer--brand .footer-contact__label {
       display: inline;
@@ -255,7 +269,7 @@
     .footer.footer--brand .footer-blocks > .accordion {
       margin: 0 !important;
       border: 0 !important;
-      border-top: 1px solid rgba(255, 255, 255, 0.35) !important;
+      border-top: 1px solid rgba(23, 23, 23, 0.12) !important;
     }
     .footer.footer--brand .footer-blocks > .accordion:last-of-type {
       border-bottom: 0 !important;
@@ -291,14 +305,14 @@
     }
     .footer.footer--brand .footer-block__details-content .list-menu__item--link {
       padding: 5px 0;
-      color: #fff;
+      color: #171717;
       font-size: 14px;
       line-height: 1.3;
       text-decoration: none;
     }
     .footer.footer--brand .footer-block__details-content .list-menu__item--link span {
       background-image: none;
-      color: #fff;
+      color: #171717;
       font-size: 14px;
     }
     .footer.footer--brand .footer-bottom {
@@ -309,7 +323,7 @@
       gap: 12px;
       margin-top: 14px;
       padding-top: 12px;
-      border-top: 1px solid rgba(255, 255, 255, 0.45);
+      border-top: 1px solid rgba(23, 23, 23, 0.12);
     }
     .footer.footer--brand .footer-bottom > .footer-policies.footer-policies,
     .footer.footer--brand .footer-bottom > .footer-copyright.footer-copyright {
@@ -912,11 +926,11 @@
               <div class="footer-brand__media">
                 {{
                   section.settings.brand_image_left
-                  | image_url: width: 800
+                  | image_url: width: 1200
                   | image_tag:
                     class: 'footer-brand__image',
-                    widths: '200, 400, 800',
-                    sizes: '240px',
+                    widths: '240, 480, 800, 1200',
+                    sizes: '420px',
                     alt: section.settings.brand_image_left.alt | default: shop.name
                 }}
               </div>
@@ -929,7 +943,7 @@
                   | image_tag:
                     class: 'footer-brand__image',
                     widths: '200, 400, 800',
-                    sizes: '240px',
+                    sizes: '280px',
                     alt: section.settings.brand_image_right.alt | default: shop.name
                 }}
               </div>
