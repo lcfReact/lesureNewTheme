@@ -364,77 +364,94 @@
         "progress_color": "#ffd73c",
         "track_color": "#ffffff",
         "padding_top": "no-indent",
-        "padding_bottom": "m",
+        "padding_bottom": "no-indent",
         "margin_top": "no-indent",
         "margin_bottom": "no-indent"
       }
     },
-    "image-carousel": {
-      "type": "image-carousel",
+    "compare_NxyDky": {
+      "type": "compare",
+      "name": "t:sections.compare.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "top_heading": "Come home to your cat, not the odors",
+        "heading": "",
+        "heading_size": "h4",
+        "heading_level": "h2",
+        "description": "",
+        "show_button": false,
+        "button_label": "Shop Now",
+        "button_style": "primary",
+        "button_link": "",
+        "layout_type": "image-on-the-right",
+        "desktop_aspect_ratio": "16/9",
+        "mobile_aspect_ratio": "16/9",
+        "overlay_opacity": 0,
+        "color_scheme_before": "",
+        "image_before": "shopify://shop_images/5-1.png",
+        "label_before": "",
+        "heading_before": "",
+        "heading_tag": "h3",
+        "heading_size_before": "h4",
+        "vertical_alignment_before": "top",
+        "color_scheme_after": "",
+        "image_after": "shopify://shop_images/5-2.png",
+        "label_after": "LitterNova Plus",
+        "heading_after": "Built-in dual odor control system&nbsp;",
+        "heading_tag_second": "h3",
+        "heading_size_after": "h4",
+        "vertical_alignment_after": "top",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "card_grid_FNGVXw": {
+      "type": "card-grid",
       "blocks": {
-        "block_1": {
-          "type": "image-carousel-slide",
+        "card_mWg8qW": {
+          "type": "card",
           "settings": {
-            "overlay_opacity": 0
+            "card_color_scheme": "",
+            "heading": "This is where your title goes",
+            "subheading": "This is where your subtitle goes",
+            "description": "Use this space to describe the purpose of this block, such as showcasing craftsmanship, product benefits, or an exclusive offer.",
+            "text_align": "left"
           }
         },
-        "block_2": {
-          "type": "image-carousel-slide",
+        "card_z7hFwA": {
+          "type": "card",
           "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_3": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_4": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_5": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
-          }
-        },
-        "block_6": {
-          "type": "image-carousel-slide",
-          "settings": {
-            "overlay_opacity": 0
+            "card_color_scheme": "",
+            "heading": "This is where your title goes",
+            "subheading": "This is where your subtitle goes",
+            "description": "Use this space to describe the purpose of this block, such as showcasing craftsmanship, product benefits, or an exclusive offer.",
+            "text_align": "left"
           }
         }
       },
       "block_order": [
-        "block_1",
-        "block_2",
-        "block_3",
-        "block_4",
-        "block_5",
-        "block_6"
+        "card_mWg8qW",
+        "card_z7hFwA"
       ],
-      "disabled": true,
+      "name": "t:sections.card-grid.name",
       "settings": {
         "main_color_scheme": "",
-        "show_border_top": true,
-        "show_border_bottom": false,
+        "enable_border_top": false,
+        "enable_border_bottom": false,
         "animate_section_header_on_scroll": true,
-        "subheading": "",
-        "heading": "",
-        "heading_size": "h2",
+        "heading": "Section heading",
         "heading_level": "h2",
+        "heading_size": "h2",
         "description": "",
         "text_align": "center",
-        "image_width": 216,
-        "mobile_image_ratio": "adapt",
-        "desktop_image_ratio": "adapt",
-        "speed_slider": 6,
-        "padding_top": "s",
-        "padding_bottom": "s",
+        "grid_count": 2,
+        "aspect_ratio": "portrait",
+        "object_fit": "cover",
+        "card_border_radius": "round",
+        "padding_top": "l",
+        "padding_bottom": "l",
         "margin_top": "no-indent",
         "margin_bottom": "no-indent"
       }
@@ -447,6 +464,7 @@
     "feature_grid_JrPgQY",
     "media_banner_slider_9ypqDX",
     "scroll_product_features_tRT44Q",
-    "image-carousel"
+    "compare_NxyDky",
+    "card_grid_FNGVXw"
   ]
 }
