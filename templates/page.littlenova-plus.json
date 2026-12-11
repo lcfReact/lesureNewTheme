@@ -516,118 +516,6 @@
         "margin_top": "no-indent",
         "margin_bottom": "no-indent"
       }
-    },
-    "product_specifications_KWB6Y8": {
-      "type": "product-specifications",
-      "blocks": {
-        "spec_eNtxrM": {
-          "type": "spec",
-          "settings": {
-            "label": "Model",
-            "value": "ACC-26-02"
-          }
-        },
-        "spec_3kRiDi": {
-          "type": "spec",
-          "settings": {
-            "label": "Overall Dimensions (WxDxH)",
-            "value": "29.18x20.51x22.83 in (665x521x580 mm)"
-          }
-        },
-        "spec_hXCzMG": {
-          "type": "spec",
-          "settings": {
-            "label": "Cat Size Requirements",
-            "value": "3.3–22 lb (1.5–10 kg) and taller than 5.9 in (15 cm)"
-          }
-        },
-        "spec_Xy3hxr": {
-          "type": "spec",
-          "settings": {
-            "label": "Drum Width",
-            "value": "21.25 in (54 cm)"
-          }
-        },
-        "spec_DCY4Xm": {
-          "type": "spec",
-          "settings": {
-            "label": "Pedal Height",
-            "value": "6.5 in (165 mm)"
-          }
-        },
-        "spec_cLUPNU": {
-          "type": "spec",
-          "settings": {
-            "label": "Net Weight",
-            "value": "Approx. 21 lb (9.5 kg)"
-          }
-        },
-        "spec_dqexzw": {
-          "type": "spec",
-          "settings": {
-            "label": "App Connection",
-            "value": "2.4GHz Wi-Fi"
-          }
-        },
-        "spec_qKtbHy": {
-          "type": "spec",
-          "settings": {
-            "label": "Rated Voltage",
-            "value": "12V — 1A"
-          }
-        },
-        "spec_qe4LJf": {
-          "type": "spec",
-          "settings": {
-            "label": "Materials",
-            "value": "PP, ABS"
-          }
-        },
-        "spec_riQL8X": {
-          "type": "spec",
-          "settings": {
-            "label": "Max Litter Capacity",
-            "value": "5 L"
-          }
-        },
-        "spec_eQtGMF": {
-          "type": "spec",
-          "settings": {
-            "label": "Waste Bin Capacity",
-            "value": "15 L"
-          }
-        },
-        "spec_tFPwaH": {
-          "type": "spec",
-          "settings": {
-            "label": "Operating Noise Level",
-            "value": "<35 dB"
-          }
-        }
-      },
-      "block_order": [
-        "spec_eNtxrM",
-        "spec_3kRiDi",
-        "spec_hXCzMG",
-        "spec_Xy3hxr",
-        "spec_DCY4Xm",
-        "spec_cLUPNU",
-        "spec_dqexzw",
-        "spec_qKtbHy",
-        "spec_qe4LJf",
-        "spec_riQL8X",
-        "spec_eQtGMF",
-        "spec_tFPwaH"
-      ],
-      "name": "t:sections.product-specifications.name",
-      "settings": {
-        "heading": "Specifications",
-        "color_scheme": "",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent",
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
-      }
     }
   },
   "order": [
@@ -639,7 +527,6 @@
     "scroll_product_features_tRT44Q",
     "compare_NxyDky",
     "card_grid_FNGVXw",
-    "media_banner_slider_KqhPT7",
-    "product_specifications_KWB6Y8"
+    "media_banner_slider_KqhPT7"
   ]
 }
