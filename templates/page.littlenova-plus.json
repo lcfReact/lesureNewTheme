@@ -232,7 +232,7 @@
       "name": "t:sections.feature-grid.name",
       "settings": {
         "color_scheme": "",
-        "padding_top": "m",
+        "padding_top": "l",
         "padding_bottom": "m",
         "margin_top": "no-indent",
         "margin_bottom": "no-indent"
@@ -414,9 +414,10 @@
           "type": "card",
           "settings": {
             "card_color_scheme": "",
-            "heading": "This is where your title goes",
-            "subheading": "This is where your subtitle goes",
-            "description": "Use this space to describe the purpose of this block, such as showcasing craftsmanship, product benefits, or an exclusive offer.",
+            "image": "shopify://shop_images/20261211-163728.gif",
+            "heading": "",
+            "subheading": "",
+            "description": "",
             "text_align": "left"
           }
         },
@@ -424,9 +425,10 @@
           "type": "card",
           "settings": {
             "card_color_scheme": "",
-            "heading": "This is where your title goes",
-            "subheading": "This is where your subtitle goes",
-            "description": "Use this space to describe the purpose of this block, such as showcasing craftsmanship, product benefits, or an exclusive offer.",
+            "image": "shopify://shop_images/6-2.png",
+            "heading": "",
+            "subheading": "",
+            "description": "",
             "text_align": "left"
           }
         }
@@ -441,17 +443,188 @@
         "enable_border_top": false,
         "enable_border_bottom": false,
         "animate_section_header_on_scroll": true,
-        "heading": "Section heading",
+        "heading": "",
         "heading_level": "h2",
         "heading_size": "h2",
         "description": "",
         "text_align": "center",
         "grid_count": 2,
-        "aspect_ratio": "portrait",
-        "object_fit": "cover",
+        "aspect_ratio": "adapt",
+        "object_fit": "contain",
         "card_border_radius": "round",
         "padding_top": "l",
         "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "media_banner_slider_KqhPT7": {
+      "type": "media-banner-slider",
+      "blocks": {
+        "slide_aTMCKL": {
+          "type": "slide",
+          "settings": {
+            "show_background_media": true,
+            "image": "shopify://shop_images/7_564f1053-c95b-498b-b6d3-c6772eff12c8.png",
+            "mobile_image": "shopify://shop_images/7_e8f4b53d-4e7a-409e-9ce8-3618428b91ac.png",
+            "overlay_opacity": 0,
+            "show_video": false,
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_size": "h2",
+            "description": "",
+            "show_label": false,
+            "label_border_radius": "pill",
+            "label_text": "",
+            "label_count": 5,
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_aTMCKL"
+      ],
+      "name": "t:sections.media-banner-slider.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "slide_image_position": "full_width_image",
+        "image_ratio_desktop": "adapt",
+        "image_ratio_mobile": "adapt",
+        "vertical_align_content": "top",
+        "rotating_text": "",
+        "color_scheme_rotating_text": "",
+        "rotating_text_vertical_align": "top",
+        "rotating_text_letter_spacing": 10.8,
+        "slide_color_scheme": "",
+        "enable_loop": true,
+        "enable_parallax": false,
+        "enable_pagination": true,
+        "show_nav_buttons": false,
+        "enable_autoplay": false,
+        "slider_stop_on_hover": false,
+        "slide_duration": 3,
+        "animation_type": "slide",
+        "controls_position": "center",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "product_specifications_KWB6Y8": {
+      "type": "product-specifications",
+      "blocks": {
+        "spec_eNtxrM": {
+          "type": "spec",
+          "settings": {
+            "label": "Model",
+            "value": "ACC-26-02"
+          }
+        },
+        "spec_3kRiDi": {
+          "type": "spec",
+          "settings": {
+            "label": "Overall Dimensions (WxDxH)",
+            "value": "29.18x20.51x22.83 in (665x521x580 mm)"
+          }
+        },
+        "spec_hXCzMG": {
+          "type": "spec",
+          "settings": {
+            "label": "Cat Size Requirements",
+            "value": "3.3–22 lb (1.5–10 kg) and taller than 5.9 in (15 cm)"
+          }
+        },
+        "spec_Xy3hxr": {
+          "type": "spec",
+          "settings": {
+            "label": "Drum Width",
+            "value": "21.25 in (54 cm)"
+          }
+        },
+        "spec_DCY4Xm": {
+          "type": "spec",
+          "settings": {
+            "label": "Pedal Height",
+            "value": "6.5 in (165 mm)"
+          }
+        },
+        "spec_cLUPNU": {
+          "type": "spec",
+          "settings": {
+            "label": "Net Weight",
+            "value": "Approx. 21 lb (9.5 kg)"
+          }
+        },
+        "spec_dqexzw": {
+          "type": "spec",
+          "settings": {
+            "label": "App Connection",
+            "value": "2.4GHz Wi-Fi"
+          }
+        },
+        "spec_qKtbHy": {
+          "type": "spec",
+          "settings": {
+            "label": "Rated Voltage",
+            "value": "12V — 1A"
+          }
+        },
+        "spec_qe4LJf": {
+          "type": "spec",
+          "settings": {
+            "label": "Materials",
+            "value": "PP, ABS"
+          }
+        },
+        "spec_riQL8X": {
+          "type": "spec",
+          "settings": {
+            "label": "Max Litter Capacity",
+            "value": "5 L"
+          }
+        },
+        "spec_eQtGMF": {
+          "type": "spec",
+          "settings": {
+            "label": "Waste Bin Capacity",
+            "value": "15 L"
+          }
+        },
+        "spec_tFPwaH": {
+          "type": "spec",
+          "settings": {
+            "label": "Operating Noise Level",
+            "value": "<35 dB"
+          }
+        }
+      },
+      "block_order": [
+        "spec_eNtxrM",
+        "spec_3kRiDi",
+        "spec_hXCzMG",
+        "spec_Xy3hxr",
+        "spec_DCY4Xm",
+        "spec_cLUPNU",
+        "spec_dqexzw",
+        "spec_qKtbHy",
+        "spec_qe4LJf",
+        "spec_riQL8X",
+        "spec_eQtGMF",
+        "spec_tFPwaH"
+      ],
+      "name": "t:sections.product-specifications.name",
+      "settings": {
+        "heading": "Specifications",
+        "color_scheme": "",
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
         "margin_top": "no-indent",
         "margin_bottom": "no-indent"
       }
@@ -465,6 +638,8 @@
     "media_banner_slider_9ypqDX",
     "scroll_product_features_tRT44Q",
     "compare_NxyDky",
-    "card_grid_FNGVXw"
+    "card_grid_FNGVXw",
+    "media_banner_slider_KqhPT7",
+    "product_specifications_KWB6Y8"
   ]
 }
