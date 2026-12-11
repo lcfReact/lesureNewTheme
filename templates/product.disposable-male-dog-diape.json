@@ -109,7 +109,9 @@
             "products": [
               "realortho",
               "lesure-waterproof-puppy-blanket-for-dog-cat"
-            ]
+            ],
+            "card_background": "#ebe3ff",
+            "button_background": "#ffd73c"
           }
         },
         "inventory_N84rJV": {
@@ -1190,92 +1192,24 @@
         "anchor_id": "FAQ"
       }
     },
-    "collections_list_dbR3nV": {
-      "type": "collections-list",
+    "179698033475c45037": {
+      "type": "apps",
       "blocks": {
-        "collection_item_xbX7y8": {
-          "type": "collection_item",
+        "judge_me_reviews_review_widget_zHmTAr": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
-            "collection": "",
-            "title": "",
-            "card_url": "",
-            "image": "shopify://shop_images/1_96b8b7b7-eac2-4406-8872-1e05367825b1.png",
-            "image_position": "center",
-            "button_label": "SHOP BEDS"
-          }
-        },
-        "collection_item_wr8ALD": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "",
-            "title": "",
-            "card_url": "",
-            "image": "shopify://shop_images/2_199329b2-06ef-4b72-b1f8-c80e1c774b2f.png",
-            "image_position": "center",
-            "button_label": "SHOP SMART DEVICE"
-          }
-        },
-        "collection_item_f9M3Vh": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "",
-            "title": "",
-            "card_url": "",
-            "image": "shopify://shop_images/3_339b8eb2-6280-427a-b238-3c1c9947602a.png",
-            "image_position": "center",
-            "button_label": "SHOP TRAVEL GEAR"
-          }
-        },
-        "collection_item_XAFmb7": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "",
-            "title": "",
-            "card_url": "",
-            "image": "shopify://shop_images/4_72d95597-df8f-46a9-8699-c105cfd81916.png",
-            "image_position": "center",
-            "button_label": "SHOP HYGIENE ESSENTIALS"
+            "review_data": "real_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
           }
         }
       },
       "block_order": [
-        "collection_item_xbX7y8",
-        "collection_item_wr8ALD",
-        "collection_item_f9M3Vh",
-        "collection_item_XAFmb7"
+        "judge_me_reviews_review_widget_zHmTAr"
       ],
-      "name": "t:sections.collections-list.presets.name",
       "settings": {
-        "color_scheme": "",
-        "animate_section_header_on_scroll": true,
-        "heading": "Human Inspired. Pet Perfected.",
-        "heading_size": "h2",
-        "heading_level": "h2",
-        "description": "",
-        "text_align": "center",
-        "heading_color": "#111111",
-        "heading_font_size": 32,
-        "heading_font_size_mobile": 24,
-        "heading_gap": 36,
-        "heading_gap_mobile": 20,
-        "background_color": "#ffffff",
-        "button_color": "#f5d400",
-        "button_text_color": "#171717",
-        "card_radius": 4,
-        "card_gap": 20,
-        "card_gap_mobile": 12,
-        "collections_column_count": "4",
-        "card_color_scheme": "",
-        "card_type": "primary",
-        "aspect_ratio": "portrait",
-        "object_fit": "cover",
-        "collections_titles_size": "h4",
-        "padding_top_desktop": 64,
-        "padding_bottom_desktop": 64,
-        "padding_top_mobile": 32,
-        "padding_bottom_mobile": 32,
-        "margin_top": "no-indent",
-        "margin_bottom": "no-indent"
+        "include_margins": true
       }
     },
     "social-media": {
@@ -1353,7 +1287,7 @@
     "media_banner_slider_GRC6gi",
     "features_table_yyErzP",
     "collapsible_content_QWr3Hx",
-    "collections_list_dbR3nV",
+    "179698033475c45037",
     "social-media"
   ]
 }
