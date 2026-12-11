@@ -80,6 +80,25 @@ img-comparison-slider.rendered [slot=second] {
   width: 100%;
   text-align: center;
 }
+.compare h2.compare__top-heading {
+  margin: 0 0 20px;
+  color: #171717;
+  font-family: var(--font-heading-family);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-transform: none;
+}
+@media screen and (min-width: 990px) {
+  .compare h2.compare__top-heading {
+    margin-bottom: 28px;
+    font-size: 40px;
+    line-height: 1.15;
+  }
+}
 .compare__description {
   max-width: 41.4rem;
   width: 100%;

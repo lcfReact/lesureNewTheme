@@ -5871,6 +5871,10 @@
         "header__main": {
           "content": "Main options"
         },
+        "top_heading": {
+          "label": "标题",
+          "info": "显示在对比图上方。"
+        },
         "header__image": {
           "content": "Layout options"
         },

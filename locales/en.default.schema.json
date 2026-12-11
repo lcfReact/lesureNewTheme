@@ -5871,6 +5871,10 @@
         "header__main": {
           "content": "Main options"
         },
+        "top_heading": {
+          "label": "Title",
+          "info": "Shown above the comparison."
+        },
         "header__image": {
           "content": "Layout options"
         },

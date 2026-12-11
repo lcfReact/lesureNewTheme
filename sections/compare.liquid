@@ -141,6 +141,11 @@
 {% endif %}
 
 <section class="compare section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} background">
+  {%- if section.settings.top_heading != blank -%}
+    <div class="container">
+      <h2 class="compare__top-heading">{{ section.settings.top_heading }}</h2>
+    </div>
+  {%- endif -%}
   <div class="compare-wrapper compare-wrapper--{{ section.settings.layout_type }} container">
     <div class="compare__media">
     <div
@@ -492,6 +497,12 @@
       "id": "color_scheme",
       "default": "background-1",
       "label": "t:sections.all.color_scheme.label"
+    },
+    {
+      "type": "text",
+      "id": "top_heading",
+      "label": "t:sections.compare.settings.top_heading.label",
+      "info": "t:sections.compare.settings.top_heading.info"
     },
     {
       "type": "textarea",
