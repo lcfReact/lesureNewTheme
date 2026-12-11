@@ -671,6 +671,26 @@
         "anchor_id": ""
       }
     },
+    "1796980382f32352be": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_CBkAjx": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "real_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_CBkAjx"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
     "17965474930b2e95b7": {
       "type": "apps",
       "blocks": {
@@ -766,6 +786,7 @@
     "media_banner_slider_9CN3e3",
     "media_banner_slider_MAB3ke",
     "collapsible_content_QWr3Hx",
+    "1796980382f32352be",
     "17965474930b2e95b7",
     "social-media"
   ]
