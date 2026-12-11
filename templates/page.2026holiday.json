@@ -238,7 +238,7 @@
             "collection": "cat",
             "title": "",
             "card_url": "",
-            "image": "shopify://shop_images/3.cats.png",
+            "image": "shopify://shop_images/1_5534d253-73db-4b9e-9219-7bd5053d40d1.png",
             "image_position": "center",
             "button_label": "View Collection"
           }
@@ -249,7 +249,7 @@
             "collection": "dog",
             "title": "",
             "card_url": "",
-            "image": "shopify://shop_images/4.dogs.png",
+            "image": "shopify://shop_images/2_942c5b99-57cc-4952-bd17-4bb1f00ceff8.png",
             "image_position": "center",
             "button_label": "View Collection"
           }
@@ -341,7 +341,7 @@
         "column_XdbfHa": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Lesure-Bundle-01-Sharp.png",
+            "image": "shopify://shop_images/3_4499919e-e6eb-450d-aae8-6786611289aa.png",
             "link": "shopify://products/the-cozy-rest-set-1",
             "title": ""
           }
@@ -349,7 +349,7 @@
         "column_apq9EE": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Lesure-Bundle-02-Sharp.png",
+            "image": "shopify://shop_images/4_57c3e55c-297e-45ba-883e-7dedea18ea73.png",
             "link": "shopify://products/the-sofa-companion-set",
             "title": ""
           }
@@ -357,7 +357,7 @@
         "column_Kr3MwN": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Lesure-Bundle-03-Sharp.png",
+            "image": "shopify://shop_images/5_bfb956cb-fafa-4508-9bcc-d41996651312.png",
             "link": "shopify://products/the-cat-hideaway-set",
             "title": ""
           }
@@ -403,8 +403,8 @@
       "type": "hero-image",
       "name": "t:sections.hero-image.presets.name",
       "settings": {
-        "image": "shopify://shop_images/banner_b6b0bb9c-675d-4023-8562-49b8dc36e25b.png",
-        "image_mobile": "shopify://shop_images/banner_5d06c32f-5b6c-4c85-8293-b5731622c3bb.png",
+        "image": "shopify://shop_images/6_3f47084f-73b1-4a21-a87b-5e0bd9093321.png",
+        "image_mobile": "shopify://shop_images/6_f1697673-6b37-438f-a550-ef8ed5e86492.png",
         "background_color": "",
         "desktop_height": "adapt",
         "desktop_custom_height": 0,
@@ -453,7 +453,7 @@
             "description": "The science behind the support. The difference in their rest.",
             "show_button": true,
             "button_label": "EXPLORE THE SCIENCE",
-            "button_link": "",
+            "button_link": "shopify://pages/realortho-standard",
             "button_style": "primary"
           }
         }
